@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "version": "1.0.322",
+      "date": "2026-12-04",
+      "notes": [
+        "feat: automation sends Up for 0 %/0\u00c2\u00b0, OSB1_INIT for the captured OSB selection",
+        "feat: Touch BuCo sun tracking mode, bench --swap/--cmd-file, run 4 notes",
+        "feat: backups carry the BuCo ESP32 version, MoCo IDs and gateway settings",
+        "feat: adopt Touch BuCo bus behaviour (IB+ gap, UMC order, OSB1_INIT)",
+        "docs: real Touch BuCo run - sensor time works, IB+ is a 12 V powered bus",
+        "feat: publish manuals as GitHub release assets instead of git files",
+        "feat: publish the user manuals on the flasher site for download"
+      ]
+    },
+    {
+      "version": "1.0.315",
+      "date": "2026-12-01",
+      "notes": [
+        "feat: Switch Config shows each grouping as a coloured output bar",
+        "feat: send every IB+ telegram twice with the same counter, like Touch BuCo",
+        "docs: Touch BuCo Demo capture results (double send, per-zone all, wind, switch config, sun)"
+      ]
+    }
+  ]
+}
