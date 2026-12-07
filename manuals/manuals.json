@@ -1,0 +1,37 @@
+{
+  "version": "1.0.324",
+  "manuals": [
+    {
+      "lang": "cs",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-cs-1.0.324.html"
+    },
+    {
+      "lang": "de",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-de-1.0.324.html"
+    },
+    {
+      "lang": "en",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-en-1.0.324.html"
+    },
+    {
+      "lang": "fr",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-fr-1.0.324.html"
+    },
+    {
+      "lang": "hr",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-hr-1.0.324.html"
+    },
+    {
+      "lang": "hu",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-hu-1.0.324.html"
+    },
+    {
+      "lang": "pl",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-pl-1.0.324.html"
+    },
+    {
+      "lang": "sk",
+      "html": "https://github.com/globus2008/buco-esp32-flasher/releases/download/manuals/buco-manual-sk-1.0.324.html"
+    }
+  ]
+}
