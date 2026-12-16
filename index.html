@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUCO ESP32 - Firmware Installer</title>
+    <script type="module" src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js"></script>
+    <style>
+        :root { color-scheme: light; }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #1f2937;
+            line-height: 1.55;
+        }
+        .wrap { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+        .header-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+        h1 { font-size: 1.6rem; margin: 0 0 4px; }
+        .subtitle { color: #6b7280; margin: 0 0 28px; }
+        .lang-switch { display: flex; gap: 4px; flex-wrap: wrap; }
+        .lang-switch button {
+            border: 1px solid #d1d5db;
+            background: #fff;
+            border-radius: 6px;
+            padding: 4px 9px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: #4b5563;
+            cursor: pointer;
+        }
+        .lang-switch button.active {
+            background: #1f2937;
+            border-color: #1f2937;
+            color: #fff;
+        }
+        .card {
+            background: #fff;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            padding: 20px 24px;
+            margin-bottom: 20px;
+        }
+        .card h2 { font-size: 1.05rem; margin: 0 0 12px; }
+        ol { margin: 0; padding-left: 22px; }
+        li { margin-bottom: 8px; }
+        li:last-child { margin-bottom: 0; }
+        .install-area { text-align: center; padding: 28px 24px; }
+        code {
+            background: #eef1f4;
+            border-radius: 4px;
+            padding: 1px 6px;
+            font-family: Consolas, Menlo, monospace;
+            font-size: 0.9em;
+        }
+        .note { font-size: 0.88rem; color: #6b7280; margin-top: 12px; }
+        .warn {
+            background: #fff7ed;
+            border: 1px solid #fed7aa;
+            border-radius: 8px;
+            padding: 10px 14px;
+            font-size: 0.9rem;
+            margin-top: 14px;
+        }
+        .changelog-entry { margin-bottom: 18px; }
+        .changelog-entry:last-child { margin-bottom: 0; }
+        .changelog-entry h3 { font-size: 0.95rem; margin: 0 0 6px; }
+        .changelog-entry h3 .date { font-weight: normal; color: #6b7280; font-size: 0.85rem; }
+        .changelog-entry ul { margin: 0; padding-left: 20px; }
+        .changelog-entry li { margin-bottom: 4px; font-size: 0.92rem; }
+        .changelog-entry summary { cursor: pointer; }
+        .changelog-entry summary:hover { color: #1f2937; }
+        .changelog-entry .note-body {
+            white-space: pre-wrap;
+            margin: 6px 0 0 4px;
+            padding: 8px 12px;
+            background: #f9fafb;
+            border-left: 3px solid #e5e7eb;
+            font-size: 0.85rem;
+            color: #374151;
+        }
+        .more-btn {
+            display: block;
+            margin: 14px auto 0;
+            border: 1px solid #d1d5db;
+            background: #fff;
+            border-radius: 6px;
+            padding: 8px 16px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: #1f2937;
+            cursor: pointer;
+        }
+        .more-btn:hover { background: #f3f4f6; }
+        .manual-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+        .manual-list li { margin: 0; }
+        .manual-list a {
+            display: inline-block;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            padding: 6px 12px;
+            font-size: 0.9rem;
+            color: #1f2937;
+            text-decoration: none;
+        }
+        .manual-list a:hover { background: #f3f4f6; }
+        .manual-list a.current { border-color: #2563eb; font-weight: 600; }
+        .manual-list .pdf { font-size: 0.8rem; color: #6b7280; margin-left: 4px; }
+        .disclaimer-text {
+            max-height: 340px;
+            overflow-y: auto;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+            padding: 4px 16px;
+            background: #f9fafb;
+            font-size: 0.85rem;
+            color: #374151;
+        }
+        .disclaimer-text h3 { font-size: 0.95rem; }
+        .disclaimer-accept {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            margin-top: 14px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .disclaimer-accept input { margin-top: 4px; width: 18px; height: 18px; flex-shrink: 0; }
+        .disclaimer-accept.disabled { color: #9ca3af; cursor: not-allowed; }
+        .install-locked {
+            background: #f3f4f6;
+            border: 1px dashed #d1d5db;
+            border-radius: 8px;
+            padding: 14px;
+            color: #4b5563;
+            font-size: 0.92rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="wrap">
+        <div class="header-row">
+            <h1>BUCO ESP32 &mdash; Firmware Installer</h1>
+            <div class="lang-switch" id="lang-switch"></div>
+        </div>
+        <p class="subtitle" data-i18n="subtitle"></p>
+
+        <div class="card">
+            <h2 data-i18n="reqTitle"></h2>
+            <ol>
+                <li data-i18n="req1"></li>
+                <li data-i18n="req2"></li>
+                <li data-i18n="req3"></li>
+            </ol>
+        </div>
+
+        <!-- Disclaimer gate: the text is the same canonical file the device shows
+             (data/legal/, synced into legal/ by scripts/publish_flasher.py). It must be
+             scrolled to the end and accepted on every visit before the install button
+             appears - deliberately not remembered in localStorage. -->
+        <div class="card" id="disclaimer-card">
+            <h2 data-i18n="disclaimerTitle"></h2>
+            <p class="note" style="margin-top:0;" data-i18n="disclaimerIntro"></p>
+            <div class="disclaimer-text" id="disclaimer-text" tabindex="0"></div>
+            <p class="note" id="disclaimer-scroll-hint" data-i18n="disclaimerScrollHint"></p>
+            <label class="disclaimer-accept disabled" id="disclaimer-accept-label">
+                <input type="checkbox" id="disclaimer-accept" disabled>
+                <span data-i18n="disclaimerAccept"></span>
+            </label>
+        </div>
+
+        <div class="card install-area">
+            <h2 data-i18n="installTitle"></h2>
+            <p data-i18n="installIntro"></p>
+            <div class="install-locked" id="install-locked" data-i18n="installLocked"></div>
+            <div id="install-button-wrap" hidden>
+                <esp-web-install-button manifest="manifest.json"></esp-web-install-button>
+            </div>
+            <p class="note" data-i18n="installNote"></p>
+            <div class="warn" data-i18n="installWarn"></div>
+        </div>
+
+        <div class="card">
+            <h2 data-i18n="afterTitle"></h2>
+            <ol>
+                <li data-i18n="after1"></li>
+                <li data-i18n="after2"></li>
+            </ol>
+        </div>
+
+        <div class="card">
+            <h2 data-i18n="updatesTitle"></h2>
+            <ol>
+                <li data-i18n="upd1"></li>
+                <li data-i18n="upd2"></li>
+            </ol>
+        </div>
+
+        <div class="card" id="manuals">
+            <h2 data-i18n="manualsTitle"></h2>
+            <p data-i18n="manualsIntro"></p>
+            <ul class="manual-list" id="manual-list"></ul>
+            <p class="note" id="manuals-version" style="display:none;"><span data-i18n="manualsVersionLabel"></span> <span id="manuals-version-value"></span></p>
+            <p class="note" id="manuals-unavailable" style="display:none;" data-i18n="manualsUnavailable"></p>
+        </div>
+
+        <div class="card" id="changelog-card">
+            <h2 data-i18n="changelogTitle"></h2>
+            <p class="note"><span data-i18n="currentVersionLabel"></span> <span id="changelog-version-value"></span></p>
+            <div id="changelog-list"></div>
+            <p class="note" id="changelog-unavailable" style="display:none;" data-i18n="changelogUnavailable"></p>
+            <button type="button" id="changelog-more-btn" class="more-btn" style="display:none;" data-i18n="showMoreButton"></button>
+        </div>
+    </div>
+
+    <script>
+        // Same 8 languages as the device web UI (data/i18n/).
+        // Values may contain trusted static HTML (links, <code>); applied via
+        // innerHTML - fine for a fully static page with no user input.
+        const DRIVERS = '<a href="https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers" target="_blank" rel="noopener">CP210x</a>, <a href="https://www.wch-ic.com/downloads/CH341SER_ZIP.html" target="_blank" rel="noopener">CH340</a>';
+        const AP_URL = '<code>http://192.168.4.1</code>';
+        const MDNS_URL = '<code>http://buco-esp32.local</code>';
+
+        const I18N = {
+            en: {
+                subtitle: "Gateway firmware for the ERQOS EQSP32 controller: Somfy products over IB+, SDN and TaHoma, with BACnet, KNX, Modbus and Home Assistant interfaces",
+                reqTitle: 'Requirements',
+                req1: '<strong>Google Chrome</strong> or <strong>Microsoft Edge</strong> browser (Firefox and Safari do not support USB flashing).',
+                req2: 'A <strong>USB cable</strong> connecting the EQSP32 to this computer.',
+                req3: 'If no serial port appears after connecting, install the USB driver: ' + DRIVERS + '.',
+                installTitle: 'Install Firmware',
+                installIntro: 'Connect the device via USB, then click the button and select the serial port.',
+                installNote: 'The installation takes about 5 minutes (the installer window may say 2 minutes). Do not disconnect the device.',
+                installWarn: 'In the installer window, leave <strong>Erase device</strong> unticked and click Next. Installing the firmware then replaces only the device\'s current configuration: Load/Save backups and stored credentials (user accounts, Wi-Fi, e-mail, TaHoma) stay on the device. After the update, restore the configuration with Settings &rarr; Options &rarr; Load/Save &rarr; Load. Ticking <strong>Erase device</strong> deletes everything, the backups included. Devices with firmware older than this release lose their backups once - use Copy to computer first.',
+                afterTitle: 'After Installation',
+                after1: 'The device starts its own Wi-Fi access point &mdash; connect to it and open ' + AP_URL + ', or connect the device to your LAN via Ethernet and open ' + MDNS_URL + '.',
+                after2: 'Configure your zones and sensors in the web interface.',
+                updatesTitle: 'Future Updates',
+                upd1: "Later firmware versions are installed the same way: over USB from this page. This updates the firmware and the web interface together.",
+                upd2: "The device shows whether a newer version exists under Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware.",
+                changelogTitle: 'Changelog',
+                currentVersionLabel: 'Current version:',
+                showMoreButton: 'Show more',
+                changelogUnavailable: 'Changelog is currently unavailable.',
+                manualsTitle: "User Manual",
+                manualsIntro: "The user manual describes every page of the device's web interface. Click a language to download it; the file opens in any web browser and can be printed to PDF.",
+                manualsVersionLabel: "Manual version:",
+                manualsUnavailable: "The manual is currently unavailable.",
+                disclaimerTitle: "Disclaimer",
+                disclaimerIntro: "Please read the disclaimer before installing the firmware.",
+                disclaimerScrollHint: "Scroll to the end of the text to be able to accept it.",
+                disclaimerAccept: "I have read the disclaimer above and I accept it.",
+                installLocked: "The installation becomes available once you accept the disclaimer above.",
+                disclaimerLoadFailed: "The disclaimer could not be loaded - reload the page. The firmware cannot be installed without it.",
+                disclaimerFallback: "This text is not available in your language - the English version applies."
+            },
+            cs: {
+                subtitle: "Firmware brány pro kontrolér ERQOS EQSP32: výrobky Somfy přes IB+, SDN a TaHoma, s rozhraními BACnet, KNX, Modbus a Home Assistant",
+                reqTitle: 'Požadavky',
+                req1: 'Prohlížeč <strong>Google Chrome</strong> nebo <strong>Microsoft Edge</strong> (Firefox a Safari flashování přes USB nepodporují).',
+                req2: '<strong>USB kabel</strong> propojující EQSP32 s tímto počítačem.',
+                req3: 'Pokud se po připojení nezobrazí žádný sériový port, nainstalujte USB ovladač: ' + DRIVERS + '.',
+                installTitle: 'Instalace firmwaru',
+                installIntro: 'Připojte zařízení přes USB, klikněte na tlačítko a vyberte sériový port.',
+                installNote: 'Instalace trvá přibližně 5 minut (okno instalátoru může uvádět 2 minuty). Zařízení neodpojujte.',
+                installWarn: 'V okně instalátoru nechte <strong>Erase device</strong> nezaškrtnuté a klikněte na Next. Instalace firmwaru pak nahradí jen současnou konfiguraci zařízení: zálohy Load/Save a uložené přihlašovací údaje (uživatelské účty, Wi-Fi, e-mail, TaHoma) v zařízení zůstanou. Po aktualizaci obnovte konfiguraci pomocí Settings &rarr; Options &rarr; Load/Save &rarr; Load. Zaškrtnuté <strong>Erase device</strong> smaže vše včetně záloh. Zařízení s firmwarem starším než toto vydání o zálohy jednou přijdou - nejdřív použijte Copy to computer.',
+                afterTitle: 'Po instalaci',
+                after1: 'Zařízení vytvoří vlastní Wi-Fi přístupový bod &mdash; připojte se k němu a otevřete ' + AP_URL + ', nebo připojte zařízení do sítě přes Ethernet a otevřete ' + MDNS_URL + '.',
+                after2: 'Ve webovém rozhraní nastavte zóny a senzory.',
+                updatesTitle: 'Budoucí aktualizace',
+                upd1: "Další verze firmwaru se instalují stejně: přes USB z této stránky. Aktualizuje se tím firmware i webové rozhraní zároveň.",
+                upd2: "Zda existuje novější verze, zobrazí zařízení v Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware.",
+                changelogTitle: 'Historie změn',
+                currentVersionLabel: 'Aktuální verze:',
+                showMoreButton: 'Zobrazit další',
+                changelogUnavailable: 'Historie změn je momentálně nedostupná.',
+                manualsTitle: "Uživatelský návod",
+                manualsIntro: "Návod popisuje všechny stránky webového rozhraní zařízení. Kliknutím na jazyk ho stáhnete; soubor se otevře v libovolném webovém prohlížeči a lze ho vytisknout do PDF.",
+                manualsVersionLabel: "Verze návodu:",
+                manualsUnavailable: "Návod momentálně není k dispozici.",
+                disclaimerTitle: "Prohlášení o vyloučení odpovědnosti",
+                disclaimerIntro: "Před instalací firmwaru si prosím přečtěte prohlášení o vyloučení odpovědnosti.",
+                disclaimerScrollHint: "Text dočtěte až do konce, pak ho bude možné odsouhlasit.",
+                disclaimerAccept: "Přečetl(a) jsem výše uvedené prohlášení a souhlasím s ním.",
+                installLocked: "Instalace bude dostupná po odsouhlasení prohlášení výše.",
+                disclaimerLoadFailed: "Prohlášení se nepodařilo načíst - obnovte stránku. Bez něj nelze firmware nainstalovat.",
+                disclaimerFallback: "Tento text není k dispozici ve vašem jazyce - platí anglická verze."
+            },
+            de: {
+                subtitle: "Gateway-Firmware für den Controller ERQOS EQSP32: Somfy-Produkte über IB+, SDN und TaHoma, mit Schnittstellen für BACnet, KNX, Modbus und Home Assistant",
+                reqTitle: 'Voraussetzungen',
+                req1: '<strong>Google Chrome</strong> oder <strong>Microsoft Edge</strong> Browser (Firefox und Safari unterstützen kein USB-Flashen).',
+                req2: 'Ein <strong>USB-Kabel</strong>, das den EQSP32 mit diesem Computer verbindet.',
+                req3: 'Falls nach dem Anschließen kein serieller Port erscheint, installieren Sie den USB-Treiber: ' + DRIVERS + '.',
+                installTitle: 'Firmware installieren',
+                installIntro: 'Verbinden Sie das Gerät per USB, klicken Sie auf die Schaltfläche und wählen Sie den seriellen Port.',
+                installNote: 'Die Installation dauert etwa 5 Minuten (das Installationsfenster nennt eventuell 2 Minuten). Trennen Sie das Gerät nicht.',
+                installWarn: 'Lassen Sie im Installationsfenster <strong>Erase device</strong> deaktiviert und klicken Sie auf Next. Die Installation ersetzt dann nur die aktuelle Konfiguration des Geräts: Load/Save-Sicherungen und gespeicherte Zugangsdaten (Benutzerkonten, WLAN, E-Mail, TaHoma) bleiben auf dem Gerät. Stellen Sie die Konfiguration nach dem Update mit Settings &rarr; Options &rarr; Load/Save &rarr; Load wieder her. Ein aktiviertes <strong>Erase device</strong> löscht alles, auch die Sicherungen. Geräte mit einer älteren Firmware als dieser Version verlieren ihre Sicherungen einmalig - verwenden Sie vorher Copy to computer.',
+                afterTitle: 'Nach der Installation',
+                after1: 'Das Gerät startet einen eigenen WLAN-Zugangspunkt &mdash; verbinden Sie sich damit und öffnen Sie ' + AP_URL + ', oder verbinden Sie das Gerät per Ethernet mit Ihrem Netzwerk und öffnen Sie ' + MDNS_URL + '.',
+                after2: 'Konfigurieren Sie Zonen und Sensoren in der Weboberfläche.',
+                updatesTitle: 'Zukünftige Updates',
+                upd1: "Spätere Firmware-Versionen werden genauso installiert: per USB über diese Seite. Dabei werden Firmware und Weboberfläche gemeinsam aktualisiert.",
+                upd2: "Ob eine neuere Version verfügbar ist, zeigt das Gerät unter Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware.",
+                changelogTitle: 'Änderungsprotokoll',
+                currentVersionLabel: 'Aktuelle Version:',
+                showMoreButton: 'Mehr anzeigen',
+                changelogUnavailable: 'Das Änderungsprotokoll ist derzeit nicht verfügbar.',
+                manualsTitle: "Benutzerhandbuch",
+                manualsIntro: "Das Handbuch beschreibt alle Seiten der Weboberfläche des Geräts. Klicken Sie auf eine Sprache, um es herunterzuladen; die Datei öffnet sich in jedem Webbrowser und lässt sich als PDF drucken.",
+                manualsVersionLabel: "Version des Handbuchs:",
+                manualsUnavailable: "Das Handbuch ist derzeit nicht verfügbar.",
+                disclaimerTitle: "Haftungsausschluss",
+                disclaimerIntro: "Bitte lesen Sie den Haftungsausschluss, bevor Sie die Firmware installieren.",
+                disclaimerScrollHint: "Scrollen Sie bis zum Ende des Textes, um ihn akzeptieren zu können.",
+                disclaimerAccept: "Ich habe den obigen Haftungsausschluss gelesen und akzeptiere ihn.",
+                installLocked: "Die Installation wird verfügbar, sobald Sie den obigen Haftungsausschluss akzeptieren.",
+                disclaimerLoadFailed: "Der Haftungsausschluss konnte nicht geladen werden - laden Sie die Seite neu. Ohne ihn kann die Firmware nicht installiert werden.",
+                disclaimerFallback: "Dieser Text ist in Ihrer Sprache nicht verfügbar - es gilt die englische Fassung."
+            },
+            fr: {
+                subtitle: "Firmware de passerelle pour le contrôleur ERQOS EQSP32 : produits Somfy via IB+, SDN et TaHoma, avec interfaces BACnet, KNX, Modbus et Home Assistant",
+                reqTitle: 'Prérequis',
+                req1: 'Navigateur <strong>Google Chrome</strong> ou <strong>Microsoft Edge</strong> (Firefox et Safari ne prennent pas en charge le flashage USB).',
+                req2: 'Un <strong>câble USB</strong> reliant l\'EQSP32 à cet ordinateur.',
+                req3: 'Si aucun port série n\'apparaît après la connexion, installez le pilote USB : ' + DRIVERS + '.',
+                installTitle: 'Installer le micrologiciel',
+                installIntro: 'Connectez l\'appareil en USB, cliquez sur le bouton et sélectionnez le port série.',
+                installNote: 'L\'installation dure environ 5 minutes (la fenêtre de l\'installateur peut indiquer 2 minutes). Ne débranchez pas l\'appareil.',
+                installWarn: 'Dans la fenêtre de l\'installateur, laissez <strong>Erase device</strong> décoché et cliquez sur Next. L\'installation remplace alors seulement la configuration actuelle de l\'appareil : les sauvegardes Load/Save et les identifiants enregistrés (comptes utilisateur, Wi-Fi, e-mail, TaHoma) restent sur l\'appareil. Après la mise à jour, restaurez la configuration avec Settings &rarr; Options &rarr; Load/Save &rarr; Load. Cocher <strong>Erase device</strong> efface tout, sauvegardes comprises. Les appareils dont le firmware est antérieur à cette version perdent leurs sauvegardes une fois - utilisez d\'abord Copy to computer.',
+                afterTitle: 'Après l\'installation',
+                after1: 'L\'appareil crée son propre point d\'accès Wi-Fi &mdash; connectez-vous-y et ouvrez ' + AP_URL + ', ou reliez l\'appareil à votre réseau en Ethernet et ouvrez ' + MDNS_URL + '.',
+                after2: 'Configurez les zones et les capteurs dans l\'interface web.',
+                updatesTitle: 'Mises à jour futures',
+                upd1: "Les versions ultérieures du firmware s'installent de la même manière : en USB depuis cette page. Le firmware et l'interface web sont ainsi mis à jour ensemble.",
+                upd2: "L'appareil indique si une version plus récente existe sous Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware.",
+                changelogTitle: 'Journal des modifications',
+                currentVersionLabel: 'Version actuelle :',
+                showMoreButton: 'Afficher plus',
+                changelogUnavailable: 'Le journal des modifications est actuellement indisponible.',
+                manualsTitle: "Manuel d'utilisation",
+                manualsIntro: "Le manuel décrit toutes les pages de l'interface web de l'appareil. Cliquez sur une langue pour le télécharger ; le fichier s'ouvre dans n'importe quel navigateur web et peut être imprimé en PDF.",
+                manualsVersionLabel: "Version du manuel :",
+                manualsUnavailable: "Le manuel n'est pas disponible pour le moment.",
+                disclaimerTitle: "Clause de non-responsabilité",
+                disclaimerIntro: "Veuillez lire la clause de non-responsabilité avant d'installer le firmware.",
+                disclaimerScrollHint: "Faites défiler le texte jusqu'à la fin pour pouvoir l'accepter.",
+                disclaimerAccept: "J'ai lu la clause de non-responsabilité ci-dessus et je l'accepte.",
+                installLocked: "L'installation sera disponible dès que vous aurez accepté la clause ci-dessus.",
+                disclaimerLoadFailed: "La clause n'a pas pu être chargée - rechargez la page. Le firmware ne peut pas être installé sans elle.",
+                disclaimerFallback: "Ce texte n'est pas disponible dans votre langue - la version anglaise fait foi."
+            },
+            hr: {
+                subtitle: "Firmware pristupnika za kontroler ERQOS EQSP32: Somfy proizvodi preko IB+, SDN i TaHoma, sa sučeljima BACnet, KNX, Modbus i Home Assistant",
+                reqTitle: 'Preduvjeti',
+                req1: 'Preglednik <strong>Google Chrome</strong> ili <strong>Microsoft Edge</strong> (Firefox i Safari ne podržavaju USB flashanje).',
+                req2: '<strong>USB kabel</strong> koji povezuje EQSP32 s ovim računalom.',
+                req3: 'Ako se nakon spajanja ne pojavi serijski port, instalirajte USB upravljački program: ' + DRIVERS + '.',
+                installTitle: 'Instalacija firmwarea',
+                installIntro: 'Spojite uređaj USB kabelom, kliknite gumb i odaberite serijski port.',
+                installNote: 'Instalacija traje oko 5 minuta (prozor instalacijskog programa može navesti 2 minute). Ne odspajajte uređaj.',
+                installWarn: 'U prozoru instalacijskog programa ostavite <strong>Erase device</strong> neoznačeno i kliknite Next. Instalacija tada zamjenjuje samo trenutačnu konfiguraciju uređaja: sigurnosne kopije Load/Save i spremljeni pristupni podaci (korisnički računi, Wi-Fi, e-pošta, TaHoma) ostaju na uređaju. Nakon ažuriranja vratite konfiguraciju pomoću Settings &rarr; Options &rarr; Load/Save &rarr; Load. Označeno <strong>Erase device</strong> briše sve, uključujući sigurnosne kopije. Uređaji s firmwareom starijim od ovog izdanja jednom gube sigurnosne kopije - prvo upotrijebite Copy to computer.',
+                afterTitle: 'Nakon instalacije',
+                after1: 'Uređaj pokreće vlastitu Wi-Fi pristupnu točku &mdash; spojite se na nju i otvorite ' + AP_URL + ', ili spojite uređaj na mrežu Ethernetom i otvorite ' + MDNS_URL + '.',
+                after2: 'Konfigurirajte zone i senzore u web sučelju.',
+                updatesTitle: 'Buduća ažuriranja',
+                upd1: "Kasnije verzije firmwarea instaliraju se na isti način: preko USB-a s ove stranice. Time se zajedno ažuriraju firmware i web sučelje.",
+                upd2: "Postoji li novija verzija, uređaj prikazuje u Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware.",
+                changelogTitle: 'Povijest promjena',
+                currentVersionLabel: 'Trenutna verzija:',
+                showMoreButton: 'Prikaži više',
+                changelogUnavailable: 'Povijest promjena trenutno nije dostupna.',
+                manualsTitle: "Korisnički priručnik",
+                manualsIntro: "Priručnik opisuje sve stranice web sučelja uređaja. Kliknite na jezik za preuzimanje; datoteka se otvara u bilo kojem web pregledniku i može se ispisati u PDF.",
+                manualsVersionLabel: "Verzija priručnika:",
+                manualsUnavailable: "Priručnik trenutno nije dostupan.",
+                disclaimerTitle: "Izjava o odricanju od odgovornosti",
+                disclaimerIntro: "Prije instalacije firmvera pročitajte izjavu o odricanju od odgovornosti.",
+                disclaimerScrollHint: "Pomaknite tekst do kraja kako biste ga mogli prihvatiti.",
+                disclaimerAccept: "Pročitao/la sam gornju izjavu i prihvaćam je.",
+                installLocked: "Instalacija postaje dostupna nakon što prihvatite gornju izjavu.",
+                disclaimerLoadFailed: "Izjavu nije bilo moguće učitati - ponovno učitajte stranicu. Bez nje se firmver ne može instalirati.",
+                disclaimerFallback: "Ovaj tekst nije dostupan na vašem jeziku - vrijedi engleska verzija."
+            },
+            hu: {
+                subtitle: "Átjáró firmware az ERQOS EQSP32 vezérlőhöz: Somfy termékek IB+, SDN és TaHoma útján, BACnet, KNX, Modbus és Home Assistant interfészekkel",
+                reqTitle: 'Követelmények',
+                req1: '<strong>Google Chrome</strong> vagy <strong>Microsoft Edge</strong> böngésző (a Firefox és a Safari nem támogatja az USB-s programozást).',
+                req2: 'Az EQSP32-t ehhez a számítógéphez csatlakoztató <strong>USB-kábel</strong>.',
+                req3: 'Ha csatlakoztatás után nem jelenik meg soros port, telepítse az USB-illesztőprogramot: ' + DRIVERS + '.',
+                installTitle: 'Firmware telepítése',
+                installIntro: 'Csatlakoztassa az eszközt USB-n, majd kattintson a gombra, és válassza ki a soros portot.',
+                installNote: 'A telepítés kb. 5 percig tart (a telepítő ablaka 2 percet írhat). Ne válassza le az eszközt.',
+                installWarn: 'A telepítő ablakában hagyja bejelöletlenül az <strong>Erase device</strong> lehetőséget, és kattintson a Next gombra. A telepítés ekkor csak az eszköz jelenlegi konfigurációját cseréli le: a Betöltés/Mentés biztonsági mentései és a tárolt hozzáférési adatok (felhasználói fiókok, Wi-Fi, e-mail, TaHoma) az eszközön maradnak. A frissítés után állítsa vissza a konfigurációt a Beállítások &rarr; Opciók &rarr; Betöltés/Mentés &rarr; Betöltés funkcióval. A bejelölt <strong>Erase device</strong> mindent töröl, a mentéseket is. Az ennél régebbi firmware-rel rendelkező eszközök egyszer elveszítik a mentéseiket - előbb használja a Másolás számítógépre funkciót.',
+                afterTitle: 'Telepítés után',
+                after1: 'Az eszköz saját Wi-Fi hozzáférési pontot indít &mdash; csatlakozzon hozzá, és nyissa meg a ' + AP_URL + ' címet, vagy csatlakoztassa az eszközt Etherneten a helyi hálózathoz, és nyissa meg a ' + MDNS_URL + ' címet.',
+                after2: 'Állítsa be a zónákat és az érzékelőket a webes felületen.',
+                updatesTitle: 'Későbbi frissítések',
+                upd1: "A későbbi firmware-verziók ugyanígy telepíthetők: USB-n keresztül erről az oldalról. Ez a firmware-t és a webes felületet egyszerre frissíti.",
+                upd2: "Hogy van-e újabb verzió, azt az eszköz a Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware menüben mutatja.",
+                changelogTitle: 'Változásnapló',
+                currentVersionLabel: 'Jelenlegi verzió:',
+                showMoreButton: 'Továbbiak',
+                changelogUnavailable: 'A változásnapló jelenleg nem érhető el.',
+                manualsTitle: "Felhasználói kézikönyv",
+                manualsIntro: "A kézikönyv az eszköz webes felületének összes oldalát bemutatja. A letöltéshez kattintson egy nyelvre; a fájl bármely webböngészőben megnyílik, és PDF-be nyomtatható.",
+                manualsVersionLabel: "A kézikönyv verziója:",
+                manualsUnavailable: "A kézikönyv jelenleg nem érhető el.",
+                disclaimerTitle: "Felelősségkizáró nyilatkozat",
+                disclaimerIntro: "A firmware telepítése előtt kérjük, olvassa el a felelősségkizáró nyilatkozatot.",
+                disclaimerScrollHint: "Görgessen a szöveg végéig, hogy elfogadhassa.",
+                disclaimerAccept: "Elolvastam a fenti nyilatkozatot, és elfogadom.",
+                installLocked: "A telepítés a fenti nyilatkozat elfogadása után válik elérhetővé.",
+                disclaimerLoadFailed: "A nyilatkozatot nem sikerült betölteni - töltse újra az oldalt. Nélküle a firmware nem telepíthető.",
+                disclaimerFallback: "Ez a szöveg nem érhető el az Ön nyelvén - az angol változat az irányadó."
+            },
+            pl: {
+                subtitle: "Oprogramowanie bramy dla sterownika ERQOS EQSP32: produkty Somfy przez IB+, SDN i TaHoma, z interfejsami BACnet, KNX, Modbus i Home Assistant",
+                reqTitle: 'Wymagania',
+                req1: 'Przeglądarka <strong>Google Chrome</strong> lub <strong>Microsoft Edge</strong> (Firefox i Safari nie obsługują flashowania przez USB).',
+                req2: '<strong>Kabel USB</strong> łączący EQSP32 z tym komputerem.',
+                req3: 'Jeśli po podłączeniu nie pojawi się port szeregowy, zainstaluj sterownik USB: ' + DRIVERS + '.',
+                installTitle: 'Instalacja oprogramowania',
+                installIntro: 'Podłącz urządzenie przez USB, kliknij przycisk i wybierz port szeregowy.',
+                installNote: 'Instalacja trwa około 5 minut (okno instalatora może podawać 2 minuty). Nie odłączaj urządzenia.',
+                installWarn: 'W oknie instalatora pozostaw <strong>Erase device</strong> niezaznaczone i kliknij Next. Instalacja zastąpi wtedy tylko bieżącą konfigurację urządzenia: kopie zapasowe Load/Save i zapisane dane logowania (konta użytkowników, Wi-Fi, e-mail, TaHoma) pozostaną w urządzeniu. Po aktualizacji przywróć konfigurację za pomocą Settings &rarr; Options &rarr; Load/Save &rarr; Load. Zaznaczenie <strong>Erase device</strong> usuwa wszystko, także kopie zapasowe. Urządzenia z firmware starszym niż to wydanie jednorazowo tracą kopie zapasowe - najpierw użyj Copy to computer.',
+                afterTitle: 'Po instalacji',
+                after1: 'Urządzenie uruchamia własny punkt dostępowy Wi-Fi &mdash; połącz się z nim i otwórz ' + AP_URL + ', lub podłącz urządzenie do sieci przez Ethernet i otwórz ' + MDNS_URL + '.',
+                after2: 'Skonfiguruj strefy i czujniki w interfejsie webowym.',
+                updatesTitle: 'Przyszłe aktualizacje',
+                upd1: "Kolejne wersje oprogramowania instaluje się tak samo: przez USB z tej strony. Aktualizuje to jednocześnie oprogramowanie i interfejs webowy.",
+                upd2: "Czy dostępna jest nowsza wersja, urządzenie pokazuje w Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware.",
+                changelogTitle: 'Historia zmian',
+                currentVersionLabel: 'Aktualna wersja:',
+                showMoreButton: 'Pokaż więcej',
+                changelogUnavailable: 'Historia zmian jest obecnie niedostępna.',
+                manualsTitle: "Instrukcja obsługi",
+                manualsIntro: "Instrukcja opisuje wszystkie strony interfejsu webowego urządzenia. Kliknij język, aby ją pobrać; plik otwiera się w dowolnej przeglądarce i można go wydrukować do PDF.",
+                manualsVersionLabel: "Wersja instrukcji:",
+                manualsUnavailable: "Instrukcja jest obecnie niedostępna.",
+                disclaimerTitle: "Wyłączenie odpowiedzialności",
+                disclaimerIntro: "Przed instalacją oprogramowania układowego przeczytaj oświadczenie o wyłączeniu odpowiedzialności.",
+                disclaimerScrollHint: "Przewiń tekst do końca, aby móc go zaakceptować.",
+                disclaimerAccept: "Przeczytałem(-am) powyższe oświadczenie i je akceptuję.",
+                installLocked: "Instalacja będzie dostępna po zaakceptowaniu powyższego oświadczenia.",
+                disclaimerLoadFailed: "Nie udało się wczytać oświadczenia - odśwież stronę. Bez niego nie można zainstalować oprogramowania.",
+                disclaimerFallback: "Ten tekst nie jest dostępny w Twoim języku - obowiązuje wersja angielska."
+            },
+            sk: {
+                subtitle: "Firmvér brány pre riadiaci systém ERQOS EQSP32: výrobky Somfy cez IB+, SDN a TaHoma, s rozhraniami BACnet, KNX, Modbus a Home Assistant",
+                reqTitle: 'Požiadavky',
+                req1: 'Prehliadač <strong>Google Chrome</strong> alebo <strong>Microsoft Edge</strong> (Firefox a Safari programovanie cez USB nepodporujú).',
+                req2: '<strong>USB kábel</strong> spájajúci EQSP32 s týmto počítačom.',
+                req3: 'Ak sa po pripojení nezobrazí sériový port, nainštalujte ovládač USB: ' + DRIVERS + '.',
+                installTitle: 'Inštalácia firmvéru',
+                installIntro: 'Pripojte zariadenie cez USB, potom kliknite na tlačidlo a vyberte sériový port.',
+                installNote: 'Inštalácia trvá približne 5 minút (okno inštalátora môže uvádzať 2 minúty). Zariadenie neodpájajte.',
+                installWarn: 'V okne inštalátora nechajte <strong>Erase device</strong> nezaškrtnuté a kliknite na Next. Inštalácia firmvéru potom nahradí len súčasnú konfiguráciu zariadenia: zálohy Načítať/Uložiť a uložené prihlasovacie údaje (používateľské účty, Wi-Fi, e-mail, TaHoma) zostanú v zariadení. Po aktualizácii obnovte konfiguráciu pomocou Nastavenia &rarr; Možnosti &rarr; Načítať/Uložiť &rarr; Načítať. Zaškrtnuté <strong>Erase device</strong> zmaže všetko vrátane záloh. Zariadenia s firmvérom starším ako toto vydanie o zálohy raz prídu - najprv použite Kopírovať do počítača.',
+                afterTitle: 'Po inštalácii',
+                after1: 'Zariadenie spustí vlastný prístupový bod Wi-Fi &mdash; pripojte sa k nemu a otvorte ' + AP_URL + ', alebo pripojte zariadenie do siete LAN cez Ethernet a otvorte ' + MDNS_URL + '.',
+                after2: 'Nastavte zóny a snímače vo webovom rozhraní.',
+                updatesTitle: 'Budúce aktualizácie',
+                upd1: "Ďalšie verzie firmvéru sa inštalujú rovnako: cez USB z tejto stránky. Aktualizuje sa tým firmvér aj webové rozhranie zároveň.",
+                upd2: "Či existuje novšia verzia, zobrazí zariadenie v Settings &rarr; Options &rarr; System Settings &rarr; Update Firmware.",
+                changelogTitle: 'Zoznam zmien',
+                currentVersionLabel: 'Aktuálna verzia:',
+                showMoreButton: 'Zobraziť viac',
+                changelogUnavailable: 'Zoznam zmien momentálne nie je k dispozícii.',
+                manualsTitle: "Používateľský návod",
+                manualsIntro: "Návod opisuje všetky stránky webového rozhrania zariadenia. Kliknutím na jazyk ho stiahnete; súbor sa otvorí v ľubovoľnom webovom prehliadači a dá sa vytlačiť do PDF.",
+                manualsVersionLabel: "Verzia návodu:",
+                manualsUnavailable: "Návod momentálne nie je k dispozícii.",
+                disclaimerTitle: "Vyhlásenie o vylúčení zodpovednosti",
+                disclaimerIntro: "Pred inštaláciou firmvéru si prosím prečítajte vyhlásenie o vylúčení zodpovednosti.",
+                disclaimerScrollHint: "Text dočítajte až do konca, potom ho bude možné odsúhlasiť.",
+                disclaimerAccept: "Prečítal(a) som vyššie uvedené vyhlásenie a súhlasím s ním.",
+                installLocked: "Inštalácia bude dostupná po odsúhlasení vyhlásenia vyššie.",
+                disclaimerLoadFailed: "Vyhlásenie sa nepodarilo načítať - obnovte stránku. Bez neho nie je možné firmvér nainštalovať.",
+                disclaimerFallback: "Tento text nie je k dispozícii vo vašom jazyku - platí anglická verzia."
+            }
+        };
+
+        const LANGS = ['en', 'cs', 'de', 'fr', 'hr', 'hu', 'pl', 'sk'];
+
+        function detectLang() {
+            const saved = localStorage.getItem('flasher-lang');
+            if (saved && LANGS.includes(saved)) return saved;
+            const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+            return LANGS.includes(nav) ? nav : 'en';
+        }
+
+        // Disclaimer languages published under legal/ (LEGAL_FILES in
+        // scripts/publish_flasher.py) - today all of LANGS; a language added
+        // later without its own text falls back to English with a note.
+        const DISCLAIMER_LANGS = ['en', 'cs', 'de', 'fr', 'hr', 'hu', 'pl', 'sk'];
+        let disclaimerLang = null;
+
+        function disclaimerReachedEnd() {
+            const box = document.getElementById('disclaimer-text');
+            return box.scrollTop + box.clientHeight >= box.scrollHeight - 8;
+        }
+
+        function updateDisclaimerGate() {
+            const box = document.getElementById('disclaimer-text');
+            const cb = document.getElementById('disclaimer-accept');
+            const label = document.getElementById('disclaimer-accept-label');
+            const loaded = box.dataset.loaded === '1';
+            if (loaded && disclaimerReachedEnd()) {
+                cb.disabled = false;
+                label.classList.remove('disabled');
+                document.getElementById('disclaimer-scroll-hint').style.display = 'none';
+            }
+            const accepted = cb.checked && !cb.disabled;
+            document.getElementById('install-button-wrap').hidden = !accepted;
+            document.getElementById('install-locked').style.display = accepted ? 'none' : '';
+        }
+
+        function loadDisclaimer(lang) {
+            const fileLang = DISCLAIMER_LANGS.includes(lang) ? lang : 'en';
+            if (lang === disclaimerLang) return;
+            disclaimerLang = lang;
+            const box = document.getElementById('disclaimer-text');
+            fetch('legal/disclaimer-' + fileLang + '.html', { cache: 'no-cache' })
+                .then((r) => {
+                    if (!r.ok) throw new Error('disclaimer ' + r.status);
+                    return r.text();
+                })
+                .then((html) => {
+                    if (disclaimerLang !== lang) return; // a newer language won
+                    // Same-origin file from this repo's own legal/ folder (trusted).
+                    const fallback = fileLang !== lang
+                        ? '<p><em>' + I18N[lang].disclaimerFallback + '</em></p>' : '';
+                    box.innerHTML = fallback + html;
+                    box.dataset.loaded = '1';
+                    updateDisclaimerGate();
+                })
+                .catch(() => {
+                    box.dataset.loaded = '0';
+                    box.innerHTML = '<p style="color:#b91c1c;">' + I18N[lang].disclaimerLoadFailed + '</p>';
+                    disclaimerLang = null;
+                    updateDisclaimerGate();
+                });
+        }
+
+        document.getElementById('disclaimer-text').addEventListener('scroll', updateDisclaimerGate);
+        document.getElementById('disclaimer-accept').addEventListener('change', updateDisclaimerGate);
+        window.addEventListener('resize', updateDisclaimerGate);
+
+        function applyLang(lang) {
+            const dict = I18N[lang];
+            document.documentElement.lang = lang;
+            document.querySelectorAll('[data-i18n]').forEach((el) => {
+                const value = dict[el.getAttribute('data-i18n')];
+                if (value !== undefined) el.innerHTML = value;
+            });
+            document.querySelectorAll('#lang-switch button').forEach((btn) => {
+                btn.classList.toggle('active', btn.dataset.lang === lang);
+            });
+            localStorage.setItem('flasher-lang', lang);
+            loadDisclaimer(lang);
+            renderManuals();
+        }
+
+        const switchEl = document.getElementById('lang-switch');
+        LANGS.forEach((lang) => {
+            const btn = document.createElement('button');
+            btn.textContent = lang.toUpperCase();
+            btn.dataset.lang = lang;
+            btn.addEventListener('click', () => applyLang(lang));
+            switchEl.appendChild(btn);
+        });
+
+        // User manuals: manuals/manuals.json is written by
+        // scripts/publish_manuals.py ({version, manuals: [{lang, html, pdf?}]});
+        // html/pdf are download URLs of the repo's `manuals` GitHub release
+        // (the files are release assets, not in git). GitHub serves them as
+        // attachments, so a click downloads the file.
+        // Shown in their own language's name; the page language comes first.
+        const MANUAL_LANG_NAMES = {
+            en: 'English', cs: 'Čeština', de: 'Deutsch', fr: 'Français',
+            hr: 'Hrvatski', hu: 'Magyar', pl: 'Polski', sk: 'Slovenčina'
+        };
+        let manualsData = null;
+
+        // Only links into this project's GitHub repository are rendered.
+        function manualUrl(url) {
+            return (typeof url === 'string' && url.indexOf('https://github.com/') === 0) ? url : null;
+        }
+
+        function renderManuals() {
+            if (!manualsData) return;
+            const current = document.documentElement.lang;
+            const list = (manualsData.manuals || [])
+                .filter((m) => manualUrl(m.html))
+                .sort((a, b) => (a.lang === current ? -1 : 0) - (b.lang === current ? -1 : 0));
+            document.getElementById('manual-list').innerHTML = list.map((m) => {
+                const name = escapeHtml(MANUAL_LANG_NAMES[m.lang] || String(m.lang).toUpperCase());
+                const cls = m.lang === current ? ' class="current"' : '';
+                let html = '<li><a' + cls + ' href="' + escapeHtml(manualUrl(m.html)) + '">' + name + '</a>';
+                if (manualUrl(m.pdf)) {
+                    html += '<a class="pdf" href="' + escapeHtml(manualUrl(m.pdf)) + '">PDF</a>';
+                }
+                return html + '</li>';
+            }).join('');
+            const version = manualsData.version || '';
+            document.getElementById('manuals-version-value').textContent = version;
+            document.getElementById('manuals-version').style.display = version ? '' : 'none';
+        }
+
+        fetch('manuals/manuals.json', { cache: 'no-cache' })
+            .then((r) => {
+                if (!r.ok) throw new Error('manuals fetch failed');
+                return r.json();
+            })
+            .then((data) => {
+                manualsData = data || { manuals: [] };
+                if (!(manualsData.manuals || []).length) throw new Error('no manuals');
+                renderManuals();
+            })
+            .catch(() => {
+                manualsData = null;
+                document.getElementById('manuals-unavailable').style.display = '';
+            });
+
+        applyLang(detectLang());
+
+        // Changelog: changelog-full.json is the unbounded counterpart to the
+        // small changelog.json the device firmware itself reads (that one
+        // stays capped at 10 notes total for the device's fixed 4KB parse
+        // buffer - see CLAUDE.md's "Firmware distribution" section and
+        // scripts/publish_flasher.py). Fetched from this same GitHub Pages
+        // origin, so there's no CORS concern. Shown newest-first, revealed
+        // one release at a time initially and 25 more per click - a long
+        // history never dumps onto the page all at once.
+        const CHANGELOG_FIRST_BATCH = 1;
+        const CHANGELOG_PAGE_SIZE = 25;
+        let changelogEntries = [];
+        let changelogShown = 0;
+
+        function escapeHtml(str) {
+            return String(str).replace(/[&<>"']/g, (c) => ({
+                '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
+            })[c]);
+        }
+
+        // A note is either the current {summary, body} shape or a legacy
+        // plain string (older already-published entries) - normalize both,
+        // mirroring scripts/changelog_notes.py's note_summary()/note_body().
+        function noteSummary(note) {
+            return (note && typeof note === 'object') ? (note.summary || '') : String(note);
+        }
+        function noteBody(note) {
+            return (note && typeof note === 'object') ? (note.body || '') : '';
+        }
+
+        // A body renders as a native <details>/<summary> - expandable on
+        // click, no extra JS needed beyond this string build.
+        function renderNote(note) {
+            const summary = escapeHtml(noteSummary(note));
+            const body = noteBody(note);
+            if (!body) return '<li>' + summary + '</li>';
+            return '<li><details><summary>' + summary + '</summary><div class="note-body">' +
+                escapeHtml(body) + '</div></details></li>';
+        }
+
+        function renderChangelogList() {
+            document.getElementById('changelog-list').innerHTML = changelogEntries
+                .slice(0, changelogShown)
+                .map((entry) => {
+                    const notes = (entry.notes || []).map(renderNote).join('');
+                    return '<div class="changelog-entry"><h3>v' + escapeHtml(entry.version) +
+                        ' <span class="date">&mdash; ' + escapeHtml(entry.date) + '</span></h3><ul>' +
+                        notes + '</ul></div>';
+                })
+                .join('');
+            document.getElementById('changelog-more-btn').style.display =
+                changelogShown < changelogEntries.length ? '' : 'none';
+        }
+
+        document.getElementById('changelog-more-btn').addEventListener('click', () => {
+            changelogShown = Math.min(changelogShown + CHANGELOG_PAGE_SIZE, changelogEntries.length);
+            renderChangelogList();
+        });
+
+        fetch('manifest.json')
+            .then((r) => r.json())
+            .then((data) => {
+                document.getElementById('changelog-version-value').textContent = data.version || '';
+            })
+            .catch(() => {});
+
+        fetch('changelog-full.json')
+            .then((r) => {
+                if (!r.ok) throw new Error('changelog fetch failed');
+                return r.json();
+            })
+            .then((data) => {
+                changelogEntries = (data && data.entries) || [];
+                changelogShown = Math.min(CHANGELOG_FIRST_BATCH, changelogEntries.length);
+                renderChangelogList();
+            })
+            .catch(() => {
+                document.getElementById('changelog-unavailable').style.display = '';
+            });
+    </script>
+</body>
+</html>

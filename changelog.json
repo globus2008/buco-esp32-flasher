@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "version": "1.0.358",
+      "date": "2026-12-16",
+      "notes": [
+        "feat: Timer can send Up, Down or My Position 1/2, not only a position",
+        "feat: virtual wind, rain and temperature sensors for Test Mode",
+        "feat: detect EQSP32CE and lock RS485 port 2 to Not used"
+      ]
+    },
+    {
+      "version": "1.0.355",
+      "date": "2026-12-15",
+      "notes": [
+        "feat: translation CSV export/import uses semicolons, opens directly in Excel",
+        "feat: require 68 KB of free memory so the web UI opens reliably",
+        "feat: save weekly schedules one file per zone, fix dusk/dawn location",
+        "feat: Operating manual page (Options) - print the installation's manual from the device",
+        "feat: project name field in the installation manual generator",
+        "feat: record changes of Security functions in the Event log",
+        "feat: rename Load/Save backups (pencil next to the name)"
+      ]
+    }
+  ]
+}
