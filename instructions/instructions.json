@@ -1,0 +1,255 @@
+{
+  "categories": [
+    {
+      "id": "SEN",
+      "titles": {
+        "en": "Sensors",
+        "cs": "Čidla",
+        "de": "Sensoren",
+        "fr": "Capteurs",
+        "hr": "Senzori",
+        "hu": "Érzékelők",
+        "pl": "Czujniki",
+        "sk": "Snímače"
+      }
+    },
+    {
+      "id": "MOCO",
+      "titles": {
+        "en": "Motor controllers",
+        "cs": "Motor kontrolery",
+        "de": "Motorsteuerungen",
+        "fr": "Contrôleurs moteur",
+        "hr": "Upravljači motora",
+        "hu": "Motorvezérlők",
+        "pl": "Sterowniki silników",
+        "sk": "Motorové kontroléry"
+      }
+    },
+    {
+      "id": "WIRE",
+      "titles": {
+        "en": "Wiring examples",
+        "cs": "Příklady zapojení",
+        "de": "Anschlussbeispiele",
+        "fr": "Exemples de câblage",
+        "hr": "Primjeri spajanja",
+        "hu": "Bekötési példák",
+        "pl": "Przykłady połączeń",
+        "sk": "Príklady zapojenia"
+      }
+    },
+    {
+      "id": "GW",
+      "titles": {
+        "en": "Gateways",
+        "cs": "Brány",
+        "de": "Gateways",
+        "fr": "Passerelles",
+        "hr": "Pristupnici",
+        "hu": "Átjárók",
+        "pl": "Bramki",
+        "sk": "Brány"
+      }
+    },
+    {
+      "id": "TAH",
+      "titles": {
+        "en": "TaHoma",
+        "cs": "TaHoma",
+        "de": "TaHoma",
+        "fr": "TaHoma",
+        "hr": "TaHoma",
+        "hu": "TaHoma",
+        "pl": "TaHoma",
+        "sk": "TaHoma"
+      }
+    }
+  ],
+  "instructions": [
+    {
+      "id": "BCESP-SEN-01",
+      "category": "SEN",
+      "titles": {
+        "en": "Connecting the animeo Compact Sensor (9015047)",
+        "cs": "Připojení animeo Compact Sensor (9015047)",
+        "de": "Anschluss des animeo Compact Sensor (9015047)",
+        "fr": "Raccordement de l'animeo Compact Sensor (9015047)",
+        "hr": "Spajanje senzora animeo Compact Sensor (9015047)",
+        "hu": "Az animeo Compact Sensor (9015047) csatlakoztatása",
+        "pl": "Podłączenie czujnika animeo Compact Sensor (9015047)",
+        "sk": "Pripojenie animeo Compact Sensor (9015047)"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-SEN-01_animeo-Compact-Sensor-9015047_en.pdf",
+          "size": 36798,
+          "date": "2026-12-22",
+          "sha256": "1ea084251dc81210a83093aa6fed54129e997f1b2555d757344701b291f9e892"
+        }
+      ]
+    },
+    {
+      "id": "BCESP-SEN-02",
+      "category": "SEN",
+      "titles": {
+        "en": "Connecting the Soliris Sensor WT (9154080)",
+        "cs": "Připojení Soliris Sensor WT (9154080)",
+        "de": "Anschluss des Soliris Sensor WT (9154080)",
+        "fr": "Raccordement du Soliris Sensor WT (9154080)",
+        "hr": "Spajanje senzora Soliris Sensor WT (9154080)",
+        "hu": "A Soliris Sensor WT (9154080) csatlakoztatása",
+        "pl": "Podłączenie czujnika Soliris Sensor WT (9154080)",
+        "sk": "Pripojenie Soliris Sensor WT (9154080)"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-SEN-02_Soliris-Sensor-WT-9154080_en.pdf",
+          "size": 37197,
+          "date": "2026-12-22",
+          "sha256": "0d1bcb3126ffb32f5d13d9234693daffa86704046153b827819ea771b47c512e"
+        }
+      ]
+    },
+    {
+      "id": "BCESP-SEN-03",
+      "category": "SEN",
+      "titles": {
+        "en": "Connecting the Thies WSC11 weather station",
+        "cs": "Připojení meteostanice Thies WSC11",
+        "de": "Anschluss der Wetterstation Thies WSC11",
+        "fr": "Raccordement de la station météo Thies WSC11",
+        "hr": "Spajanje meteorološke stanice Thies WSC11",
+        "hu": "A Thies WSC11 időjárás-állomás csatlakoztatása",
+        "pl": "Podłączenie stacji pogodowej Thies WSC11",
+        "sk": "Pripojenie meteostanice Thies WSC11"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-SEN-03_Thies-WSC11-weather-station_en.pdf",
+          "size": 41694,
+          "date": "2026-12-22",
+          "sha256": "d4ba1a22413a70ff67c85b1d07c7799d6f9e1c00dadcfc643ae22bae903c66bb"
+        }
+      ]
+    },
+    {
+      "id": "BCESP-MOCO-01",
+      "category": "MOCO",
+      "titles": {
+        "en": "RS485 between MoCo 4 AC/DC/DCE motor controllers",
+        "cs": "RS485 mezi motor kontrolery MoCo 4 AC/DC/DCE",
+        "de": "RS485 zwischen den Motorsteuerungen MoCo 4 AC/DC/DCE",
+        "fr": "RS485 entre les contrôleurs moteur MoCo 4 AC/DC/DCE",
+        "hr": "RS485 između upravljača motora MoCo 4 AC/DC/DCE",
+        "hu": "RS485 a MoCo 4 AC/DC/DCE motorvezérlők között",
+        "pl": "RS485 między sterownikami silników MoCo 4 AC/DC/DCE",
+        "sk": "RS485 medzi motorovými kontrolérmi MoCo 4 AC/DC/DCE"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-MOCO-01_RS485-between-MoCo-4-AC-DC-DCE_en.pdf",
+          "size": 66430,
+          "date": "2026-12-22",
+          "sha256": "428e259cc80999d2b402ae01c22477386e127268ab945ab5aee3a68724f3e66a"
+        }
+      ]
+    },
+    {
+      "id": "BCESP-WIRE-01",
+      "category": "WIRE",
+      "titles": {
+        "en": "Control of part of the installation, for example an apartment",
+        "cs": "Ovládání části instalace, například bytu",
+        "de": "Steuerung eines Teils der Anlage, zum Beispiel einer Wohnung",
+        "fr": "Commande d'une partie de l'installation, par exemple un appartement",
+        "hr": "Upravljanje dijelom instalacije, na primjer stanom",
+        "hu": "A telepítés egy részének vezérlése, például egy lakásé",
+        "pl": "Sterowanie częścią instalacji, na przykład mieszkaniem",
+        "sk": "Ovládanie časti inštalácie, napríklad bytu"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-WIRE-01_control-of-part-of-installation_en.pdf",
+          "size": 51187,
+          "date": "2026-12-22",
+          "sha256": "7b2592335d8120aff56a7256bd746c590f9383fe5ffe12b8fc3622a13b67d3b2"
+        }
+      ]
+    },
+    {
+      "id": "BCESP-GW-01",
+      "category": "GW",
+      "titles": {
+        "en": "How to test the BACnet gateway",
+        "cs": "Jak otestovat bránu BACnet",
+        "de": "So testen Sie das BACnet-Gateway",
+        "fr": "Comment tester la passerelle BACnet",
+        "hr": "Kako testirati BACnet pristupnik",
+        "hu": "A BACnet átjáró tesztelése",
+        "pl": "Jak przetestować bramkę BACnet",
+        "sk": "Ako otestovať bránu BACnet"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-GW-01_how-to-test-BACnet-gateway_en.pdf",
+          "size": 288277,
+          "date": "2026-12-22",
+          "sha256": "724c49b54c665912186cc87ee4b7a53a8b8a9b8a2216882564a82ff11956f90a"
+        }
+      ]
+    },
+    {
+      "id": "BCESP-GW-02",
+      "category": "GW",
+      "titles": {
+        "en": "How to test the KNX gateway",
+        "cs": "Jak otestovat bránu KNX",
+        "de": "So testen Sie das KNX-Gateway",
+        "fr": "Comment tester la passerelle KNX",
+        "hr": "Kako testirati KNX pristupnik",
+        "hu": "A KNX átjáró tesztelése",
+        "pl": "Jak przetestować bramkę KNX",
+        "sk": "Ako otestovať bránu KNX"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-GW-02_how-to-test-KNX-gateway_en.pdf",
+          "size": 278715,
+          "date": "2026-12-22",
+          "sha256": "32b63f2bc49bbaafdad617e5157c13df87044936614d81200bcbd324279921b6"
+        }
+      ]
+    },
+    {
+      "id": "BCESP-TAH-01",
+      "category": "TAH",
+      "titles": {
+        "en": "io motors via TaHoma and a BACnet gateway",
+        "cs": "Motory io přes TaHoma a bránu BACnet",
+        "de": "io-Motoren über TaHoma und ein BACnet-Gateway",
+        "fr": "Moteurs io via TaHoma et une passerelle BACnet",
+        "hr": "io motori preko TaHoma i BACnet pristupnika",
+        "hu": "io motorok TaHoma és BACnet átjáró útján",
+        "pl": "Silniki io przez TaHoma i bramkę BACnet",
+        "sk": "Motory io cez TaHoma a bránu BACnet"
+      },
+      "files": [
+        {
+          "lang": "en",
+          "url": "https://github.com/globus2008/buco-esp32-flasher/releases/download/instructions/BCESP-TAH-01_io-motors-via-TaHoma-and-BACnet_en.pdf",
+          "size": 478178,
+          "date": "2026-12-22",
+          "sha256": "811d1e9457765fd2202f4fd011f5fc02d887abf066bd7754337571f77b946fbe"
+        }
+      ]
+    }
+  ]
+}

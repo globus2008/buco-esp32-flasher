@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "version": "1.0.367",
+      "date": "2026-12-24",
+      "notes": [
+        "fix: silence core 3 / C++20 deprecation warnings",
+        "build: use public EQSP32_Lite 2.0.0 from the PlatformIO registry"
+      ]
+    },
+    {
+      "version": "1.0.365",
+      "date": "2026-12-22",
+      "notes": [
+        "feat: publish GW-01/02 and TAH-01 instructions; instructions step in the release pipeline",
+        "feat: zones/areas and TaHoma pictures on the flasher About tab",
+        "feat: installation instructions on the flasher page",
+        "feat: flasher page tabs, About BuCo ESP32, topology and demo",
+        "feat: Load/Save carousel and Touch BuCo file names",
+        "feat: correct a MoCo ID and send one record from the MoCo ID page",
+        "feat: search field on the MoCo ID page"
+      ]
+    },
+    {
+      "version": "1.0.358",
+      "date": "2026-12-16",
+      "notes": [
+        "feat: Timer can send Up, Down or My Position 1/2, not only a position"
+      ]
+    }
+  ]
+}
