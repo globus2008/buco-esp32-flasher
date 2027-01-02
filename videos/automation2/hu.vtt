@@ -1,0 +1,147 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:11.750
+Ez a videó az előzőek folytatása: a firmware
+telepítve, a zónák megadva, a szél és a nap beállítva.
+
+00:00:11.800 --> 00:00:15.150
+Most az időautomatikát állítjuk be.
+
+00:00:15.233 --> 00:00:22.650
+Az épület 13 zónára van osztva. Ennek
+okait az Installation videóból ismerjük.
+
+00:00:22.700 --> 00:00:31.483
+Ezek közül kettő érvényes a földszintre: a tér
+eltérő használata és a zsaluziák eltérő magassága.
+
+00:00:31.567 --> 00:00:40.983
+Az emeleteken irodák vannak. Napnyugtakor a zsaluziák
+lemennek, hogy senki ne lásson be, reggel pedig felmennek.
+
+00:00:41.033 --> 00:00:49.483
+A Z9 zóna az épületüzemeltetés. Helyiségeibe ne
+lehessen belátni, ezért a zsaluziák lent maradnak.
+
+00:00:49.533 --> 00:00:57.883
+Az üzleteknek ennek ellenkezője kell. A kivilágított
+kirakat éjjel vonzza a vevőket, a zsaluziák fent vannak.
+
+00:00:57.933 --> 00:01:05.417
+A programot a napnyugta és a napkelte indítja.
+Így az időpontok az év során maguktól változnak.
+
+00:01:08.100 --> 00:01:14.617
+Az időzítő két módot kínál. A Single
+Event egyetlen parancsot küld, és ennyi.
+
+00:01:14.667 --> 00:01:21.850
+Az On Time és az Off Time egy időszakot
+határoz meg. Közöttük az időzítő végig aktív.
+
+00:01:21.900 --> 00:01:27.650
+Éjjel erős szél támad, és a védelem
+mindkét zsaluziát felhúzza.
+
+00:01:27.700 --> 00:01:37.117
+A szél után csak az aktív időzítőjű zsaluzia megy le
+újra. Ezért választjuk az On Time és Off Time módot.
+
+00:01:37.200 --> 00:01:43.617
+Az irodákkal, a Z1 zónával kezdünk.
+Kapcsolja be a funkciót az Enable jelölővel.
+
+00:01:43.667 --> 00:01:48.950
+Az első parancs az On Time. Válassza a
+Dusk, vagyis a napnyugta lehetőséget.
+
+00:01:49.000 --> 00:01:55.383
+A zsaluzia 100 %-ra megy le, a lamellák 90°-ra záródnak.
+
+00:01:55.433 --> 00:02:00.617
+A második parancs az Off Time,
+Dawn, vagyis napkelte időpontban.
+
+00:02:00.667 --> 00:02:07.083
+Válassza a Standard Position lehetőséget.
+Alapértéke 0 % és 0°, a zsaluzia tehát felmegy.
+
+00:02:07.133 --> 00:02:20.283
+Másolja a hétfőt a többi napra a COPY gombbal.
+
+00:02:20.367 --> 00:02:48.750
+A Z10 zóna üzleténél az On Time és az Off Time is Standard
+Position legyen. Az időzítő egész éjjel fent tartja a zsaluziákat.
+
+00:02:51.433 --> 00:03:09.017
+Másolja a programot a Z1-ből a többi irodába és a Z9-be.
+
+00:03:09.067 --> 00:03:22.417
+Ezután a Z10-ből a többi üzletbe.
+
+00:03:22.467 --> 00:03:33.417
+Az Enable is átmásolódott. Ellenőrizze, hogy
+a funkció minden zónában be van-e kapcsolva.
+
+00:03:33.500 --> 00:03:44.317
+A Z9 zónában a zsaluziák reggel ne menjenek fel. Módosítsa
+a zóna Standard Position értékét 100 %-ra és 0°-ra.
+
+00:03:44.367 --> 00:03:53.017
+Reggel csak a lamellák nyílnak ki. Ugyanezt a pozíciót
+használja most a napautomatika is, ha a nap eltűnik.
+
+00:03:53.067 --> 00:03:57.317
+Mentse el a beállításokat.
+
+00:04:00.000 --> 00:04:10.550
+A napautomatika védi az épületet a túlmelegedéstől. Az irodákban
+dolgozók azonban maguk is szeretnék vezérelni a zsaluziákat.
+
+00:04:10.600 --> 00:04:20.250
+A kompromisszum a Comfort mód. Ha megnyomja a helyi nyomógombot,
+a nap és az időzítő már nem mozgatja ezeket a zsaluziákat.
+
+00:04:20.300 --> 00:04:25.650
+A szélvédelem mindig működik, kivétel nélkül.
+
+00:04:25.733 --> 00:04:33.583
+Az Energy - Mode oldalon válassza a Comfort
+módot. A mód elküldése azonnal megtörténik.
+
+00:04:33.633 --> 00:04:48.283
+Állítsa be ugyanígy az összes többi zónát.
+
+00:04:48.333 --> 00:04:56.550
+A másik három módot a súgó
+ismerteti. Nyissa meg a kérdőjellel.
+
+00:04:59.533 --> 00:05:07.417
+A zsaluziáknak vissza is kell térniük az
+automatikához. Erre szolgál a Reset to Auto.
+
+00:05:07.500 --> 00:05:19.783
+Az irodák általában 7:00 és 17:00 között működnek.
+A visszatérést állítsa 6:00-ra és 18:00-ra.
+
+00:05:19.833 --> 00:05:33.650
+Az Update Position/Angle hatására a zsaluzia
+azonnal az éppen érvényes pozícióba áll.
+
+00:05:33.700 --> 00:06:03.950
+Másolja ezt a többi napra, majd a Z2–Z8 irodákba.
+
+00:06:04.033 --> 00:06:43.917
+Az üzletek tovább tartanak nyitva. A
+visszatérést állítsa 6:00-ra és 23:00-ra.
+
+00:06:43.967 --> 00:07:13.550
+Az épületüzemeltetésnél, a Z9-ben, a zsaluziák
+napkeltekor és napnyugtakor térnek vissza.
+
+00:07:13.600 --> 00:07:17.283
+Végül mentsen el mindent a Save gombbal.
+
+00:07:17.367 --> 00:07:24.250
+Kész. Minden térnek saját programja van, és a
+zsaluziák továbbra is vezérelhetők helyben.

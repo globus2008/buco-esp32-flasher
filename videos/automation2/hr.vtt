@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:11.750
+Ovaj video nastavlja se na prethodne: firmware je
+instaliran, zone definirane, vjetar i sunce postavljeni.
+
+00:00:11.800 --> 00:00:15.150
+Sada postavljamo vremensku automatiku.
+
+00:00:15.233 --> 00:00:22.650
+Zgrada je podijeljena u 13 zona.
+Razloge znamo iz videa Installation.
+
+00:00:22.700 --> 00:00:31.483
+Za prizemlje vrijede dva: drukčija namjena
+prostora i drukčija visina žaluzina.
+
+00:00:31.567 --> 00:00:40.983
+Na katovima su uredi. Sa zalaskom sunca žaluzine se
+spuštaju da nitko ne vidi unutra, a ujutro se podižu.
+
+00:00:41.033 --> 00:00:49.483
+U zoni Z9 je uprava zgrade. U njezine prostorije
+ne smije se vidjeti, zato žaluzine ostaju dolje.
+
+00:00:49.533 --> 00:00:57.883
+Trgovine trebaju suprotno. Osvijetljeni izlog
+noću treba privlačiti kupce, pa su žaluzine gore.
+
+00:00:57.933 --> 00:01:05.417
+Program pokreću zalazak i izlazak sunca. Tako
+se vremena tijekom godine mijenjaju sama.
+
+00:01:08.100 --> 00:01:14.617
+Timer nudi dva načina. Single Event
+pošalje jednu naredbu i to je sve.
+
+00:01:14.667 --> 00:01:21.850
+On Time i Off Time određuju razdoblje.
+Između njih je timer stalno aktivan.
+
+00:01:21.900 --> 00:01:27.650
+Noću dođe jak vjetar i zaštita podigne obje žaluzine.
+
+00:01:27.700 --> 00:01:37.117
+Nakon vjetra ponovno se spušta samo žaluzina s
+aktivnim timerom. Zato biramo On Time i Off Time.
+
+00:01:37.200 --> 00:01:43.617
+Počinjemo s uredima, zonom Z1.
+Funkciju uključite pomoću Enable.
+
+00:01:43.667 --> 00:01:48.950
+Prva naredba je On Time. Odaberite
+Dusk, to jest zalazak sunca.
+
+00:01:49.000 --> 00:01:55.383
+Žaluzina se spušta na 100 %, a lamele se zatvaraju na 90°.
+
+00:01:55.433 --> 00:02:00.617
+Druga naredba je Off Time u vrijeme
+Dawn, to jest izlazak sunca.
+
+00:02:00.667 --> 00:02:07.083
+Odaberite Standard Position. Zadano
+je 0 % i 0°, pa se žaluzina podiže.
+
+00:02:07.133 --> 00:02:20.283
+Ponedjeljak kopirajte u ostale dane tipkom COPY.
+
+00:02:20.367 --> 00:02:48.750
+Za trgovinu u zoni Z10 odaberite Standard Position za On
+Time i Off Time. Timer cijelu noć drži žaluzine gore.
+
+00:02:51.433 --> 00:03:09.017
+Program iz Z1 kopirajte u ostale urede i u Z9.
+
+00:03:09.067 --> 00:03:22.417
+Zatim iz Z10 u ostale trgovine.
+
+00:03:22.467 --> 00:03:33.417
+Kopiran je i Enable. Provjerite je
+li funkcija uključena u svakoj zoni.
+
+00:03:33.500 --> 00:03:44.317
+U zoni Z9 žaluzine se ujutro ne trebaju podizati.
+Promijenite njezinu Standard Position na 100 % i 0°.
+
+00:03:44.367 --> 00:03:53.017
+Ujutro se otvaraju samo lamele. Isti položaj sada
+koristi i sunčana automatika kad sunce zađe.
+
+00:03:53.067 --> 00:03:57.317
+Spremite postavke.
+
+00:04:00.000 --> 00:04:10.550
+Sunčana automatika štiti zgradu od pregrijavanja. No
+ljudi u uredima žele i sami upravljati žaluzinama.
+
+00:04:10.600 --> 00:04:20.250
+Kompromis je način Comfort. Čim pritisnete lokalno
+tipkalo, sunce i timer više ne pomiču te žaluzine.
+
+00:04:20.300 --> 00:04:25.650
+Zaštita od vjetra djeluje uvijek, bez iznimke.
+
+00:04:25.733 --> 00:04:33.583
+Na stranici Energy - Mode odaberite
+Comfort. Način se šalje odmah.
+
+00:04:33.633 --> 00:04:48.283
+Isto postavite i u svim ostalim zonama.
+
+00:04:48.333 --> 00:04:56.550
+Ostala tri načina opisana su u pomoći. Otvorite je upitnikom.
+
+00:04:59.533 --> 00:05:07.417
+Žaluzine se moraju i vratiti u automatski
+način. Tome služi Reset to Auto.
+
+00:05:07.500 --> 00:05:19.783
+Uredi obično rade od 7:00 do 17:00.
+Povratak postavite na 6:00 i 18:00.
+
+00:05:19.833 --> 00:05:33.650
+Uz Update Position/Angle žaluzina odmah
+zauzima položaj koji trenutačno vrijedi.
+
+00:05:33.700 --> 00:06:03.950
+Kopirajte to u ostale dane, a zatim u urede Z2 do Z8.
+
+00:06:04.033 --> 00:06:43.917
+Trgovine su dulje otvorene.
+Povratak postavite na 6:00 i 23:00.
+
+00:06:43.967 --> 00:07:13.550
+U upravi zgrade, Z9, žaluzine se
+vraćaju s izlaskom i zalaskom sunca.
+
+00:07:13.600 --> 00:07:17.283
+Na kraju sve spremite tipkom Save.
+
+00:07:17.367 --> 00:07:24.250
+Gotovo. Svaki prostor ima svoj program, a
+ljudi i dalje mogu sami upravljati žaluzinama.

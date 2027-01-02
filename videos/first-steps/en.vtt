@@ -1,0 +1,182 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.283
+BuCo ESP32 runs on the EQSP32 controller. Buy
+it directly from its manufacturer at erqos.com.
+
+00:00:09.333 --> 00:00:13.617
+Open "Products" in the menu.
+
+00:00:13.667 --> 00:00:20.483
+Choose EQSP32RE, the version with two RS485 ports.
+If it is not in the shop yet, choose EQSP32CE.
+
+00:00:20.533 --> 00:00:31.550
+Put it into the cart and open the cart.
+
+00:00:31.600 --> 00:00:34.250
+One piece is in the cart.
+
+00:00:34.300 --> 00:00:44.883
+Choose "Postal Shipping | EU Warehouse"
+and click "Proceed to Checkout".
+
+00:00:44.933 --> 00:00:52.517
+Fill in "Billing Details". The
+data in this video are invented.
+
+00:00:52.567 --> 00:01:05.683
+Important: write into "Order notes" that you are
+ordering the EQSP32RE version with 2 RS485 ports.
+
+00:01:05.733 --> 00:01:13.050
+Choose how to pay, place the order and pay for
+it. The payment is not shown in this video.
+
+00:01:15.733 --> 00:01:23.217
+When the EQSP32 arrives, connect its USB-C port to your
+computer with a USB cable that also transfers data.
+
+00:01:23.267 --> 00:01:28.850
+The 24 V supply is not needed for the
+installation. The USB cable is enough.
+
+00:01:28.933 --> 00:01:36.350
+Open the page of BuCo ESP32 in Google Chrome or
+Microsoft Edge and go to "Install firmware".
+
+00:01:36.400 --> 00:01:43.650
+Read the disclaimer to its end and
+accept it. Only then can you install.
+
+00:01:43.700 --> 00:01:50.650
+Start the installation, choose the USB serial
+port of the EQSP32 and click "Connect".
+
+00:01:50.700 --> 00:02:00.450
+Click "Install BUCO ESP32", then "Next" and
+"Install". "Erase device" can stay unticked.
+
+00:02:00.500 --> 00:02:10.883
+The installation takes a few minutes. Do not unplug
+the cable and keep this window visible all the time.
+
+00:02:10.933 --> 00:02:15.983
+The firmware is installed. Now you can unplug the USB cable.
+
+00:02:18.667 --> 00:02:25.017
+How to wire BuCo ESP32? The tab "Wiring
+diagram" draws it from your answers.
+
+00:02:25.067 --> 00:02:29.417
+Our example: wired motors (WT) with a 230 V AC supply.
+
+00:02:29.467 --> 00:02:35.483
+The motor cables go to the ceiling, to
+Motor Controllers for 4 motors each.
+
+00:02:35.533 --> 00:02:43.350
+Enter the number of blinds and floors. One Motor Controller
+is enough in the drawing, the others are wired the same way.
+
+00:02:43.400 --> 00:02:49.650
+For wind, sun, rain and temperature the
+page chooses the animeo Compact Sensor.
+
+00:02:49.700 --> 00:02:56.850
+Write the name of the project and of the author.
+
+00:02:56.900 --> 00:03:13.750
+The drawing shows every terminal and cable,
+and a list of the parts with order numbers.
+
+00:03:13.800 --> 00:03:20.517
+Click "Print / save as PDF" and save the
+drawing. For AutoCAD there is a DXF file.
+
+00:03:20.600 --> 00:03:26.583
+The saved file opens straight from your computer.
+
+00:03:30.267 --> 00:03:33.683
+What do the symbols of the drawing stand for?
+
+00:03:33.733 --> 00:03:38.383
+The 24 V DC power supply feeds the
+EQSP32 and the weather sensor.
+
+00:03:38.433 --> 00:03:45.450
+The EQSP32 with BuCo ESP32. This wiring needs both
+RS485 ports of the EQSP32RE; the EQSP32CE has only one.
+
+00:03:45.500 --> 00:03:51.550
+The animeo Compact Sensor measures sun,
+wind, rain and temperature on the roof.
+
+00:03:51.600 --> 00:03:58.117
+The Motor Controller switches 4 motors. It gets
+its commands from BuCo ESP32 over the IB+ bus.
+
+00:03:58.167 --> 00:04:04.383
+To it belong the motors of the blinds and a
+Smoove Uno WT push-button for each of them.
+
+00:04:04.433 --> 00:04:11.850
+In the building: supply and EQSP32 in the switchboard,
+Motor Controller above the ceiling, sensor on the roof.
+
+00:04:11.900 --> 00:04:18.783
+230 V goes to the power supply and to the Motor
+Controller. Only a qualified electrician may connect it!
+
+00:04:18.833 --> 00:04:26.117
+24 V DC goes to the EQSP32 and to the sensor. The sensor
+sends its values over RS485 (terminals 485A and 485B).
+
+00:04:26.167 --> 00:04:32.183
+From CANH and CANL the IB+ bus goes to the
+Motor Controller and on to the next ones.
+
+00:04:32.233 --> 00:04:39.183
+Every push-button and every motor has
+its own cable to the Motor Controller.
+
+00:04:39.233 --> 00:04:46.883
+This was a small, simplified installation. Real buildings
+have more Motor Controllers, all connected in the same way.
+
+00:04:49.667 --> 00:04:56.917
+There are two ways to BuCo ESP32. The first: connect your
+computer or phone to the Wi-Fi network "BuCo-ESP32".
+
+00:04:56.967 --> 00:05:01.450
+Then open the address http://192.168.4.1 in the browser.
+
+00:05:01.500 --> 00:05:09.017
+The second: connect the EQSP32 with a network cable
+to a router. Its DHCP server gives it an IP address.
+
+00:05:09.067 --> 00:05:15.417
+You have to know this address. The router
+shows it in its list of connected devices.
+
+00:05:15.467 --> 00:05:20.717
+Or simply enter http://buco-esp32.local/
+instead of the IP address.
+
+00:05:20.800 --> 00:05:26.083
+BuCo ESP32 answers. At its first start choose your language.
+
+00:05:26.133 --> 00:05:32.050
+Read the disclaimer here too and accept it.
+
+00:05:32.100 --> 00:05:37.750
+Choose what BuCo ESP32 controls. For
+the wiring in this video it is IB+.
+
+00:05:37.800 --> 00:05:43.083
+BuCo ESP32 is running. The Setup Wizard
+leads you through the basic settings.
+
+00:05:43.133 --> 00:05:51.383
+Now BuCo ESP32 has to be set up for your building so that it works
+properly. The manuals are on its page under "Documentation".

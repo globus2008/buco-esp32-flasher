@@ -1,0 +1,181 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.283
+BuCo ESP32 działa na urządzeniu EQSP32. Kup
+je bezpośrednio u producenta na erqos.com.
+
+00:00:09.333 --> 00:00:13.617
+Otwórz w menu „Products”.
+
+00:00:13.667 --> 00:00:20.483
+Wybierz EQSP32RE, wersję z dwoma portami RS485. Jeśli
+nie ma jej jeszcze w sklepie, wybierz EQSP32CE.
+
+00:00:20.533 --> 00:00:31.550
+Włóż je do koszyka i otwórz koszyk.
+
+00:00:31.600 --> 00:00:34.250
+W koszyku jest jedna sztuka.
+
+00:00:34.300 --> 00:00:44.883
+Wybierz „Postal Shipping | EU Warehouse”
+i kliknij „Proceed to Checkout”.
+
+00:00:44.933 --> 00:00:52.517
+Wypełnij „Billing Details”. Dane w tym filmie są zmyślone.
+
+00:00:52.567 --> 00:01:05.683
+Ważne: w „Order notes” napisz, że zamawiasz
+wersję EQSP32RE z 2 portami RS485.
+
+00:01:05.733 --> 00:01:13.050
+Wybierz sposób płatności, złóż zamówienie
+i zapłać. Płatności film już nie pokazuje.
+
+00:01:15.733 --> 00:01:23.217
+Gdy EQSP32 dotrze, połącz jego złącze USB-C z
+komputerem kablem USB, który przesyła także dane.
+
+00:01:23.267 --> 00:01:28.850
+Zasilanie 24 V nie jest potrzebne
+do instalacji. Wystarczy kabel USB.
+
+00:01:28.933 --> 00:01:36.350
+Otwórz stronę BuCo ESP32 w Google Chrome lub
+Microsoft Edge i przejdź do „Install firmware”.
+
+00:01:36.400 --> 00:01:43.650
+Przeczytaj oświadczenie do końca i zaakceptuj
+je. Dopiero wtedy można instalować.
+
+00:01:43.700 --> 00:01:50.650
+Uruchom instalację, wybierz port szeregowy
+USB urządzenia EQSP32 i kliknij „Connect”.
+
+00:01:50.700 --> 00:02:00.450
+Kliknij „Install BUCO ESP32”, potem „Next” i
+„Install”. „Erase device” pozostaw niezaznaczone.
+
+00:02:00.500 --> 00:02:10.883
+Instalacja trwa kilka minut. Nie odłączaj kabla,
+a to okno niech będzie cały czas widoczne.
+
+00:02:10.933 --> 00:02:15.983
+Firmware jest zainstalowany. Teraz możesz odłączyć kabel USB.
+
+00:02:18.667 --> 00:02:25.017
+Jak podłączyć BuCo ESP32? Zakładka „Wiring
+diagram” rysuje schemat według Twoich odpowiedzi.
+
+00:02:25.067 --> 00:02:29.417
+Nasz przykład: silniki przewodowe (WT) z zasilaniem 230 V AC.
+
+00:02:29.467 --> 00:02:35.483
+Kable silników prowadzą do sufitu, do
+sterowników Motor Controller po 4 silniki.
+
+00:02:35.533 --> 00:02:43.350
+Podaj liczbę żaluzji i pięter. Na schemacie wystarczy
+jeden Motor Controller, pozostałe łączy się tak samo.
+
+00:02:43.400 --> 00:02:49.650
+Dla wiatru, słońca, deszczu i temperatury
+strona wybiera animeo Compact Sensor.
+
+00:02:49.700 --> 00:02:56.850
+Wpisz nazwę projektu i autora.
+
+00:02:56.900 --> 00:03:13.750
+Schemat pokazuje każdy zacisk i kabel oraz
+listę produktów z numerami katalogowymi.
+
+00:03:13.800 --> 00:03:20.517
+Kliknij „Print / save as PDF” i zapisz
+schemat. Dla AutoCAD jest plik DXF.
+
+00:03:20.600 --> 00:03:26.583
+Zapisany plik otworzysz bezpośrednio na komputerze.
+
+00:03:30.267 --> 00:03:33.683
+Co oznaczają symbole na schemacie?
+
+00:03:33.733 --> 00:03:38.383
+Zasilacz 24 V DC zasila EQSP32 i czujnik pogodowy.
+
+00:03:38.433 --> 00:03:45.450
+EQSP32 z BuCo ESP32. To połączenie wymaga obu portów
+RS485 wersji EQSP32RE; EQSP32CE ma tylko jeden.
+
+00:03:45.500 --> 00:03:51.550
+Animeo Compact Sensor mierzy na dachu
+słońce, wiatr, deszcz i temperaturę.
+
+00:03:51.600 --> 00:03:58.117
+Motor Controller steruje 4 silnikami.
+Polecenia dostaje z BuCo ESP32 magistralą IB+.
+
+00:03:58.167 --> 00:04:04.383
+Należą do niego silniki żaluzji i dla
+każdego z nich przycisk Smoove Uno WT.
+
+00:04:04.433 --> 00:04:11.850
+W budynku: zasilacz i EQSP32 w rozdzielnicy,
+Motor Controller nad sufitem, czujnik na dachu.
+
+00:04:11.900 --> 00:04:18.783
+230 V prowadzi do zasilacza i Motor Controllera.
+Podłączyć je może tylko uprawniony elektryk!
+
+00:04:18.833 --> 00:04:26.117
+24 V DC prowadzi do EQSP32 i czujnika. Czujnik
+wysyła wartości przez RS485 (zaciski 485A i 485B).
+
+00:04:26.167 --> 00:04:32.183
+Z zacisków CANH i CANL magistrala IB+ prowadzi
+do Motor Controllera i dalej do kolejnych.
+
+00:04:32.233 --> 00:04:39.183
+Każdy przycisk i każdy silnik ma
+własny kabel do Motor Controllera.
+
+00:04:39.233 --> 00:04:46.883
+To była mała, uproszczona instalacja. W prawdziwych budynkach
+jest więcej Motor Controllerów, łączonych tak samo.
+
+00:04:49.667 --> 00:04:56.917
+Do BuCo ESP32 prowadzą dwie drogi. Pierwsza: połącz
+komputer lub telefon z siecią Wi-Fi „BuCo-ESP32”.
+
+00:04:56.967 --> 00:05:01.450
+Następnie otwórz w przeglądarce adres http://192.168.4.1.
+
+00:05:01.500 --> 00:05:09.017
+Druga: połącz EQSP32 kablem sieciowym z routerem.
+Jego serwer DHCP przydzieli mu adres IP.
+
+00:05:09.067 --> 00:05:15.417
+Ten adres trzeba znać. Router pokazuje
+go na liście podłączonych urządzeń.
+
+00:05:15.467 --> 00:05:20.717
+Albo zamiast adresu IP wpisz po
+prostu http://buco-esp32.local/.
+
+00:05:20.800 --> 00:05:26.083
+BuCo ESP32 odpowiada. Przy pierwszym
+uruchomieniu wybierz język.
+
+00:05:26.133 --> 00:05:32.050
+Tutaj też przeczytaj oświadczenie i zaakceptuj je.
+
+00:05:32.100 --> 00:05:37.750
+Wybierz, czym steruje BuCo ESP32. Dla
+połączenia z tego filmu jest to IB+.
+
+00:05:37.800 --> 00:05:43.083
+BuCo ESP32 działa. Setup Wizard przeprowadzi
+Cię przez podstawowe ustawienia.
+
+00:05:43.133 --> 00:05:51.383
+Teraz trzeba ustawić BuCo ESP32 dla Twojego budynku, aby
+działał prawidłowo. Instrukcje są na stronie w „Documentation”.

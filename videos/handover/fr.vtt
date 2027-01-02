@@ -1,0 +1,231 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.750
+Cette vidéo fait suite aux précédentes : l’EQSP32RE
+a son firmware et BuCo ESP32 compte 13 zones.
+
+00:00:10.800 --> 00:00:14.483
+Le vent, le soleil et la minuterie sont réglés.
+
+00:00:14.567 --> 00:00:23.117
+L’utilisateur veut commander tous les commerces du
+rez-de-chaussée, zones Z10 à Z13, avec un seul bouton de groupe.
+
+00:00:23.167 --> 00:00:29.283
+Une Area le permet : un groupe de
+zones avec une commande commune.
+
+00:00:29.367 --> 00:00:35.117
+Gardez l’Area prédéfinie « All
+Zones » et ajoutez-en une autre.
+
+00:00:35.167 --> 00:00:46.383
+Nommez-la et cochez les zones Z10 à Z13.
+
+00:00:46.433 --> 00:00:50.483
+Enregistrez avec Save.
+
+00:00:53.167 --> 00:01:01.283
+Les commerces seront commandés de deux façons :
+par un bouton filaire au mur et par téléphone.
+
+00:01:01.367 --> 00:01:11.417
+Commençons par le bouton. Attribuez à
+DIO11 l’Area Shops et la commande Up.
+
+00:01:11.467 --> 00:01:17.983
+DIO12 reçoit la même Area et la commande Down.
+
+00:01:18.033 --> 00:01:25.417
+DIO9 et DIO10 restent prédéfinis
+pour le bouton de tout le bâtiment.
+
+00:01:25.500 --> 00:01:34.517
+Le câblage se trouve dans l’onglet
+« Wiring diagram » de cette page.
+
+00:01:34.567 --> 00:01:44.750
+Notre installation : la M13 avec sa Supply Box et deux boutons
+de groupe, un pour tout le bâtiment et un pour les commerces.
+
+00:01:44.800 --> 00:01:57.650
+Le schéma montre le bouton de tout le bâtiment sur DIO9 et DIO10.
+Raccordez celui des commerces de même, sur DIO11 et DIO12.
+
+00:02:00.333 --> 00:02:09.117
+Passons au téléphone. Le propriétaire des commerces
+reçoit son propre compte pour ne commander que sa partie.
+
+00:02:09.167 --> 00:02:14.917
+Dans le bâtiment, un téléphone connecté au même réseau suffit.
+
+00:02:14.967 --> 00:02:24.383
+Ailleurs, il faut une connexion Internet et un accès
+VPN sécurisé. L’administrateur réseau le configure.
+
+00:02:24.433 --> 00:02:34.917
+Aucun compte cloud. La sécurité est entièrement entre les mains
+du propriétaire du bâtiment, un atout face aux cyberattaques.
+
+00:02:35.000 --> 00:02:49.983
+Créez d’abord le compte de l’administrateur.
+
+00:02:50.033 --> 00:02:57.550
+L’administrateur peut toujours utiliser toutes
+les fonctions. Ce compte ne peut pas être limité.
+
+00:02:57.600 --> 00:03:03.650
+Activez ensuite User Management.
+Désormais, chacun doit se connecter.
+
+00:03:03.700 --> 00:03:13.350
+Sans e-mail, un mot de passe oublié ne peut pas être réinitialisé.
+Nous réglons cette sécurité importante à l’étape suivante.
+
+00:03:13.400 --> 00:03:25.183
+Ajoutez un compte pour le propriétaire
+des commerces, avec le rôle User.
+
+00:03:25.233 --> 00:03:36.450
+Donnez au compte l’accès aux zones
+Z10 à Z13 et à l’Area Shops.
+
+00:03:36.500 --> 00:03:47.483
+Dans l’onglet Functions, laissez les fonctions d’exploitation
+autorisées. Celles de sécurité, comme le vent, restent verrouillées.
+
+00:03:47.533 --> 00:03:51.450
+Cliquez sur « Configure Email Notification ».
+
+00:03:51.533 --> 00:03:59.017
+Activez la notification et saisissez votre
+adresse. BuCo ESP32 y signale aussi les défauts.
+
+00:03:59.067 --> 00:04:10.217
+Saisissez le serveur de messagerie et ses identifiants.
+Votre fournisseur d’e-mail vous les communique.
+
+00:04:10.267 --> 00:04:18.217
+Essayez avec SEND TEST EMAIL. L’appareil
+a besoin pour cela d’un accès à Internet.
+
+00:04:18.267 --> 00:04:22.383
+Une fois l’e-mail arrivé, enregistrez avec Save.
+
+00:04:25.067 --> 00:04:31.217
+Essayons le compte du propriétaire sur un téléphone.
+
+00:04:31.267 --> 00:04:35.483
+Le propriétaire ne voit que ses zones Z10 à Z13.
+
+00:04:35.533 --> 00:04:41.817
+Le menu ne contient pas Settings :
+rien ne peut être modifié par erreur.
+
+00:04:41.867 --> 00:04:53.850
+Dans Area Control, une pression abaisse
+les stores de tous les commerces.
+
+00:04:53.900 --> 00:05:03.350
+Et une autre les remonte.
+
+00:05:03.400 --> 00:05:12.683
+Sur la page My Zones, le propriétaire peut désactiver et
+activer les fonctions autorisées de ses zones, ici le soleil.
+
+00:05:12.733 --> 00:05:18.783
+La protection contre le vent n’y figure pas
+: le propriétaire ne peut pas la désactiver.
+
+00:05:18.833 --> 00:05:25.183
+Chaque modification est inscrite dans
+l’Event log avec le nom. Déconnectons-nous.
+
+00:05:27.867 --> 00:05:43.083
+De nouveau connecté en administrateur,
+enregistrez une sauvegarde dans BuCo ESP32.
+
+00:05:43.133 --> 00:05:48.550
+Copiez-la ensuite sur votre ordinateur
+et conservez-la hors de l’appareil.
+
+00:05:48.600 --> 00:05:56.317
+Par sécurité, les comptes et mots de passe ne sont
+pas dans la sauvegarde. Ils restent dans l’appareil.
+
+00:05:56.400 --> 00:06:04.683
+BuCo ESP32 crée aussi le manuel d’utilisation
+pour l’utilisateur. Saisissez le nom du projet.
+
+00:06:04.733 --> 00:06:11.017
+Il ne décrit que les fonctions utilisées
+ici, avec les valeurs que vous avez réglées.
+
+00:06:11.067 --> 00:06:16.283
+Imprimez-le ou enregistrez-le en PDF,
+puis remettez-le à l’utilisateur.
+
+00:06:16.367 --> 00:06:24.617
+Le même manuel est créé dans l’onglet « User manual
+» de cette page. Insérez le fichier de sauvegarde.
+
+00:06:24.667 --> 00:06:30.317
+Ici, il contient aussi des images. Le
+fichier reste sur votre ordinateur.
+
+00:06:30.367 --> 00:06:39.683
+Plus bas se trouve aussi le manuel général. Il décrit toutes
+les fonctions, mais sans les valeurs de votre installation.
+
+00:06:42.367 --> 00:06:48.717
+Les réglages sont terminés. Vérifiez que
+toutes les fonctions réagissent comme demandé.
+
+00:06:48.767 --> 00:06:57.183
+Test Mode accélère la journée : elle dure 24
+minutes. Réduisez aussi les temporisations.
+
+00:06:57.233 --> 00:07:02.883
+Chargez la météo de votre lieu.
+Les capteurs simulés la suivent.
+
+00:07:02.933 --> 00:07:09.650
+Choisissez une journée ensoleillée. Nous commençons
+la veille pour voir aussi le coucher du soleil.
+
+00:07:09.700 --> 00:07:17.050
+Le test actionne les vrais stores. Assurez-vous
+que rien ne les gêne, puis lancez-le.
+
+00:07:17.133 --> 00:07:32.050
+Coucher du soleil : les stores des bureaux et de la gestion
+du bâtiment descendent. Ceux des commerces restent ouverts.
+
+00:07:32.100 --> 00:07:43.750
+Lever du soleil : les bureaux remontent.
+En zone Z9, seules les lames s’ouvrent.
+
+00:07:43.800 --> 00:07:52.683
+Le soleil éclaire le côté est. Après la
+temporisation, seules les zones au soleil descendent.
+
+00:07:52.733 --> 00:08:02.683
+Le soleil passe au sud. Les zones est s’ouvrent de nouveau.
+
+00:08:02.733 --> 00:08:20.183
+L’après-midi, c’est au tour du côté ouest, Z4 et Z10.
+
+00:08:20.233 --> 00:08:32.650
+Le soir, la minuterie reprend la main.
+
+00:08:32.700 --> 00:08:39.283
+Chaque action figure dans Log - Event,
+avec l’heure simulée et la source Test.
+
+00:08:39.333 --> 00:08:47.383
+Terminez le test avec Stop Test Mode. Vous
+pouvez essayer de même une journée venteuse.
+
+00:08:47.467 --> 00:08:53.817
+Si le test s’est déroulé comme
+prévu, l’installation est terminée.

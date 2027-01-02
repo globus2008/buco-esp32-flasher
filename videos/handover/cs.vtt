@@ -1,0 +1,218 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.750
+Video navazuje na předchozí díly: EQSP32RE má
+nahraný firmware a v BuCo ESP32 je 13 zón.
+
+00:00:10.800 --> 00:00:14.483
+Nastavená je větrná, sluneční i časová automatika.
+
+00:00:14.567 --> 00:00:23.117
+Uživatel chce celou obchodní část v 1.NP, zóny
+Z10 až Z13, ovládat jedním skupinovým tlačítkem.
+
+00:00:23.167 --> 00:00:29.283
+Umožní mu to Area: skupina zón se společným ovládáním.
+
+00:00:29.367 --> 00:00:35.117
+Předvolenou „All Zones“ ponechte a přidejte další Area.
+
+00:00:35.167 --> 00:00:46.383
+Pojmenujte ji a zaškrtněte zóny Z10 až Z13.
+
+00:00:46.433 --> 00:00:50.483
+Změnu uložte pomocí Save.
+
+00:00:53.167 --> 00:01:01.283
+Obchody se budou ovládat dvěma způsoby:
+drátovým tlačítkem na stěně a telefonem.
+
+00:01:01.367 --> 00:01:11.417
+Začneme tlačítkem. Vstupu DIO11
+přiřaďte Area Shops a příkaz Up.
+
+00:01:11.467 --> 00:01:17.983
+Vstup DIO12 dostane stejnou Area a příkaz Down.
+
+00:01:18.033 --> 00:01:25.417
+DIO9 a DIO10 zůstávají předvolené pro tlačítko celé budovy.
+
+00:01:25.500 --> 00:01:34.517
+Zapojení najdete v záložce „Wiring diagram“ na této stránce.
+
+00:01:34.567 --> 00:01:44.750
+Naše instalace: M13 se Supply Boxem a dvě skupinová
+tlačítka, jedno pro celou budovu a druhé pro obchody.
+
+00:01:44.800 --> 00:01:57.650
+Výkres ukazuje jedno z nich: tlačítko celé budovy na DIO9 a
+DIO10. Tlačítko obchodů zapojte stejně, jen na DIO11 a DIO12.
+
+00:02:00.333 --> 00:02:09.117
+Teď telefon. Majitel obchodů dostane
+vlastní účet, aby ovládal jen svou část.
+
+00:02:09.167 --> 00:02:14.917
+V budově stačí telefon připojený do stejné sítě.
+
+00:02:14.967 --> 00:02:24.383
+Odjinud je potřeba připojení k internetu a
+zabezpečený přístup VPN. Nastaví ho správce sítě.
+
+00:02:24.433 --> 00:02:34.917
+Nepoužívá se žádný cloudový účet. Zabezpečení má plně v rukou
+majitel budovy, což je v době hackerských útoků velká výhoda.
+
+00:02:35.000 --> 00:02:49.983
+Nejdřív vytvořte účet administrátora.
+
+00:02:50.033 --> 00:02:57.550
+Administrátor smí vždy používat všechny
+funkce. Jeho účet nelze omezit.
+
+00:02:57.600 --> 00:03:03.650
+Potom zapněte User Management. Od
+této chvíle se každý musí přihlásit.
+
+00:03:03.700 --> 00:03:13.350
+Bez e-mailu nelze zapomenuté heslo obnovit. Je to důležitá
+pojistka proti ztrátě přístupu, nastavíme ji ve druhém kroku.
+
+00:03:13.400 --> 00:03:25.183
+Přidejte účet pro majitele obchodů v roli User.
+
+00:03:25.233 --> 00:03:36.450
+Účtu povolte zóny Z10 až Z13 a Area Shops.
+
+00:03:36.500 --> 00:03:47.483
+Na záložce Functions ponechte povolené provozní funkce.
+Bezpečnostní, například vítr, zůstanou pro tento účet zamčené.
+
+00:03:47.533 --> 00:03:51.450
+Teď klikněte na „Configure Email Notification“.
+
+00:03:51.533 --> 00:03:59.017
+Zapněte oznámení a zadejte svou adresu.
+BuCo ESP32 na ni hlásí i poruchy.
+
+00:03:59.067 --> 00:04:10.217
+Zadejte poštovní server a přihlašovací údaje.
+Dostanete je od poskytovatele e-mailu.
+
+00:04:10.267 --> 00:04:18.217
+Vyzkoušejte to tlačítkem SEND TEST EMAIL.
+Přístroj k tomu potřebuje přístup k internetu.
+
+00:04:18.267 --> 00:04:22.383
+Když e-mail dorazí, nastavení uložte pomocí Save.
+
+00:04:25.067 --> 00:04:31.217
+Účet majitele obchodů vyzkoušíme na telefonu.
+
+00:04:31.267 --> 00:04:35.483
+Majitel vidí jen své zóny Z10 až Z13.
+
+00:04:35.533 --> 00:04:41.817
+V nabídce chybí Settings, takže nemůže nic omylem přenastavit.
+
+00:04:41.867 --> 00:04:53.850
+V Area Control spustí jedním klepnutím žaluzie všech obchodů.
+
+00:04:53.900 --> 00:05:03.350
+A jedním klepnutím je zase vytáhne.
+
+00:05:03.400 --> 00:05:12.683
+Na stránce My Zones smí ve svých zónách vypínat
+a zapínat povolené funkce, tady slunce.
+
+00:05:12.733 --> 00:05:18.783
+Ochrana proti větru v seznamu není, vypnout ji tedy nemůže.
+
+00:05:18.833 --> 00:05:25.183
+Každá změna se zapíše do Event logu
+i se jménem. Teď se odhlásíme.
+
+00:05:27.867 --> 00:05:43.083
+Opět přihlášeni jako administrátor
+uložte zálohu do BuCo ESP32.
+
+00:05:43.133 --> 00:05:48.550
+Potom ji zkopírujte do počítače a uschovejte mimo přístroj.
+
+00:05:48.600 --> 00:05:56.317
+Účty a hesla v záloze z bezpečnostních
+důvodů nejsou. Zůstávají v přístroji.
+
+00:05:56.400 --> 00:06:04.683
+BuCo ESP32 vytvoří také návod k obsluze
+pro uživatele. Zadejte název projektu.
+
+00:06:04.733 --> 00:06:11.017
+Popisuje jen použité funkce, a to
+s hodnotami, které jste nastavili.
+
+00:06:11.067 --> 00:06:16.283
+Vytiskněte ho nebo uložte jako PDF a předejte uživateli.
+
+00:06:16.367 --> 00:06:24.617
+Stejný návod vytvoříte i v záložce „User manual“
+na této stránce. Vložte soubor se zálohou.
+
+00:06:24.667 --> 00:06:30.317
+Tady obsahuje i obrázky. Soubor zůstává ve vašem počítači.
+
+00:06:30.367 --> 00:06:39.683
+Níže je i obecný návod. Popisuje všechny
+funkce, ale bez hodnot vaší instalace.
+
+00:06:42.367 --> 00:06:48.717
+Nastavení je hotové. Teď ověřte, že všechny
+funkce reagují, jak bylo požadováno.
+
+00:06:48.767 --> 00:06:57.183
+Test Mode přehraje den zrychleně: jeden
+den trvá 24 minut. Zkraťte i prodlevy.
+
+00:06:57.233 --> 00:07:02.883
+Načtěte počasí svého místa. Řídí se jím simulovaná čidla.
+
+00:07:02.933 --> 00:07:09.650
+Zvolte slunečný den. Začneme už večer
+předtím, abychom viděli i západ slunce.
+
+00:07:09.700 --> 00:07:17.050
+Test pohybuje skutečnými žaluziemi. Ujistěte
+se, že jim nic nepřekáží, a spusťte ho.
+
+00:07:17.133 --> 00:07:32.050
+Západ slunce: žaluzie kanceláří a správy
+budovy sjedou. Obchody zůstávají odkryté.
+
+00:07:32.100 --> 00:07:43.750
+Východ slunce: kanceláře vyjedou.
+V zóně Z9 se jen otevřou lamely.
+
+00:07:43.800 --> 00:07:52.683
+Slunce svítí na východní stranu. Po
+prodlevě sjedou jen osluněné zóny.
+
+00:07:52.733 --> 00:08:02.683
+Slunce se posouvá k jihu. Východní zóny se zase otevřou.
+
+00:08:02.733 --> 00:08:20.183
+Odpoledne přijde na řadu západní strana, zóny Z4 a Z10.
+
+00:08:20.233 --> 00:08:32.650
+Večer zase převezme řízení časovač.
+
+00:08:32.700 --> 00:08:39.283
+Každá akce je zapsaná v Log - Event,
+se simulovaným časem a zdrojem Test.
+
+00:08:39.333 --> 00:08:47.383
+Test ukončete pomocí Stop Test Mode.
+Stejně můžete vyzkoušet i větrný den.
+
+00:08:47.467 --> 00:08:53.817
+Pokud test odpovídá požadavkům, můžete
+svou práci považovat za hotovou.

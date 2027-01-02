@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+Video nadväzuje na predchádzajúce diely. EQSP32RE
+už má nahraný firmvér a v BuCo ESP32 je 13 zón.
+
+00:00:09.767 --> 00:00:17.950
+S viacerými zónami sa lepšie pracuje, keď každej pridelíte jej
+vlastnosti. Funkcie si z nich potom samy predvyplnia hodnoty.
+
+00:00:18.000 --> 00:00:24.417
+Vytvorte orientácie zón. Všetkých
+osem svetových strán sa pridá naraz.
+
+00:00:24.467 --> 00:00:36.050
+Pridajte podlažia 1, 2 a 3.
+
+00:00:36.133 --> 00:00:44.383
+Každej zóne zaškrtnite orientáciu a podlažie.
+Orientáciu odčítate z pôdorysu: kam fasáda smeruje.
+
+00:00:44.433 --> 00:00:48.817
+Zóna môže byť vo viacerých podlažiach, ako táto.
+
+00:00:48.867 --> 00:01:06.150
+Rovnako pokračujte pri ostatných zónach.
+
+00:01:08.833 --> 00:01:18.150
+Vyberte meteostanicu M13 a uložte.
+
+00:01:18.233 --> 00:01:27.250
+M13 má 8 snímačov slnka. Ak je namontovaná podľa návodu, značkou N na
+sever, mieri snímač 1 na sever, snímač 2 na severovýchod a tak ďalej.
+
+00:01:27.300 --> 00:01:33.183
+Svetovú stranu nájdete priamo v názve
+snímača, napríklad M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+Na stožiari na streche máme snímač vetra a smerovku. Zapnite
+Wind aj Wind Direction. Jediný snímač sa priradí sám.
+
+00:01:44.867 --> 00:01:52.683
+Limit rýchlosti vetra zvoľte podľa odporúčania
+výrobcu, umiestnenia a veľkosti žalúzie.
+
+00:01:52.733 --> 00:02:01.550
+Oneskorenia môžu byť v zónach rôzne, aby sa motory nerozbehli
+všetky naraz. Pri vetre však nechajte oneskorenie zapnutia krátke.
+
+00:02:01.600 --> 00:02:08.950
+Pre vietor, ktorý fúka proti
+fasáde, platí vlastný, nižší limit.
+
+00:02:09.000 --> 00:02:14.650
+Ochranný uhol je už predvolený,
+pretože zóna má zadanú orientáciu.
+
+00:02:14.733 --> 00:02:22.250
+Azimut je uhol od severu v smere hodinových ručičiek:
+sever 0°, východ 90°, juh 180°, západ 270°.
+
+00:02:22.300 --> 00:02:29.250
+Fasáda Z1 smeruje na východ, teda 90°. Na
+každú stranu pridáme 80°: od 10° do 170°.
+
+00:02:29.300 --> 00:02:43.083
+Ak fúka vietor z tohto výseku, platí nižší
+limit. Z ostatných smerov platí všeobecný limit.
+
+00:02:43.133 --> 00:02:50.983
+Pri severnej fasáde prechádza uhol cez sever,
+preto je začiatok väčší ako koniec: 280° až 80°.
+
+00:02:51.067 --> 00:02:59.950
+Tu sa nastavuje, čo sa stane pri silnom vetre. Asi necháte
+predvolenú hodnotu: žalúzia vyjde do bezpečia schránky.
+
+00:03:00.000 --> 00:03:16.483
+Ostatné zóny nastavíte skopírovaním. Ochranný uhol sa
+nekopíruje, každá zóna dostane svoj podľa orientácie.
+
+00:03:16.533 --> 00:03:27.750
+Zóna Z3 na severe má 280° až 80°.
+
+00:03:30.433 --> 00:03:36.717
+Zapnite slnečnú automatiku.
+
+00:03:36.767 --> 00:03:45.250
+Aby sme v zime využili solárny ohrev, zablokujeme slnečnú
+automatiku od októbra do marca. Pobeží od apríla do septembra.
+
+00:03:45.300 --> 00:03:50.117
+Zóna smeruje na východ, vyberte preto snímač s označením E.
+
+00:03:50.167 --> 00:04:09.650
+V každej zóne vyberte snímač podľa jej orientácie.
+
+00:04:09.700 --> 00:04:14.850
+Tu môžete nechať predvolené hodnoty.
+
+00:04:14.900 --> 00:04:23.850
+Zvoľte, čo má žalúzia urobiť, keď svieti slnko. Sun Tracking
+nakláňa lamely počas dňa podľa azimutu slnka, dátumu a času.
+
+00:04:23.900 --> 00:04:28.850
+Orientácia je už predvolená podľa vlastností zóny.
+
+00:04:28.900 --> 00:04:37.950
+Sun Tracking vyžaduje presne odladený čas naklápania, Start Delay Time
+a Backslash. Možno preto dáte prednosť pevnej polohe 100 % a 45°.
+
+00:04:38.000 --> 00:04:47.017
+Keď slnko zájde, žalúzie sa vytiahnu. Standard Position
+možno zmeniť v nastavení, predvolená je 0 % a 0°.
+
+00:04:47.067 --> 00:04:51.850
+Aj tu je rozsah predvolený podľa orientácie.
+
+00:04:51.933 --> 00:05:06.283
+Slnko svieti do okien len z tohto výseku: orientácia fasády
+mínus 80° a plus 80°. Mimo neho automatika žalúzie nespustí.
+
+00:05:06.367 --> 00:05:09.850
+Elevation Angle môžete nechať bez zmeny.
+
+00:05:09.900 --> 00:05:18.083
+Ak je k dispozícii 3D model budovy, môžete aktivovať
+Shadow Management. Tejto téme sa venuje samostatné video.
+
+00:05:20.767 --> 00:05:36.383
+Nastavenie slnka skopírujte do ostatných zón.
+Vybrané snímače aj uhly každej fasády zostanú.
+
+00:05:36.433 --> 00:05:49.517
+Zóna Z4 má svoj snímač aj svoj rozsah.
+
+00:05:49.567 --> 00:05:53.683
+Nakoniec všetko uložte.
+
+00:05:53.767 --> 00:06:00.050
+Vietor a slnko sú nastavené. Ďalšie
+automatické funkcie ukáže ďalšie video.

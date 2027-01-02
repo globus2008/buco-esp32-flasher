@@ -1,0 +1,209 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.517
+A Shadow Management nyitva hagyja a zsaluziákat, amíg az
+ablakuk árnyékban van. A videó a beállítását mutatja be.
+
+00:00:10.567 --> 00:00:18.217
+A BuCo ESP32 oldalán nyissa meg a „Building model” lapot,
+és válassza ki az épület IFC-fájlját. A fájl a gépén marad.
+
+00:00:18.267 --> 00:00:25.150
+Az oldal magától megtalálja az ablakokat.
+Húzással forgathatja az épületet.
+
+00:00:25.200 --> 00:00:34.183
+Hagyja ki, amin nincs zsaluzia: itt a
+legalsó pincét, a tetőt és az attikát.
+
+00:00:34.233 --> 00:00:40.950
+640 motor marad. Ez becslés: ellenőrizze
+az ablaktípusokat és a mérethatárokat.
+
+00:00:41.000 --> 00:00:52.917
+Válasszon egy napot, és játssza le. A sárga
+ablakokra süt a nap, a zöldek árnyékban vannak.
+
+00:00:55.600 --> 00:01:02.617
+Ellenőrizze a térképen a helyzetet és az északi irányt,
+majd hagyja jóvá. A térképet a videó nem mutatja.
+
+00:01:02.667 --> 00:01:09.417
+Ezután töltse be a környező épületeket az OpenStreetMapből.
+Javítsa a becsültként jelölt magasságokat.
+
+00:01:09.467 --> 00:01:30.550
+A szomszédok is árnyékot vetnek. Ez télen a
+legfontosabb, amikor alacsonyan jár a nap.
+
+00:01:30.600 --> 00:01:38.217
+Most kérjen javaslatot a zónákra. A BuCo ESP32
+legfeljebb 32 zónát kezel, itt 16-ot használunk.
+
+00:01:38.267 --> 00:01:46.683
+Minden szín egy zóna: azonos irányú, hasonló árnyékú ablakok.
+
+00:01:46.733 --> 00:01:54.650
+A kiválasztott zóna teljes éve látható. A sárga
+azt jelenti, hogy legalább egy ablakát éri a nap.
+
+00:01:54.700 --> 00:02:01.817
+A zónákat átnevezheti, összevonhatja vagy feloszthatja.
+Válassza ki a végterméket, és hagyja jóvá a zónákat.
+
+00:02:01.900 --> 00:02:09.583
+A „Facade views (PDF)” papírra teszi a zónákat. A
+nyomtatási ablakban válassza a Mentés PDF-ként lehetőséget.
+
+00:02:09.667 --> 00:02:15.717
+A dokumentum minden homlokzatot megmutat az
+ablakokkal és a motorok számával szintenként.
+
+00:02:15.767 --> 00:02:23.717
+Az ablakban lévő szám a zónája. A helyszínen
+ezek alapján ossza fel az épületet zónákra.
+
+00:02:23.767 --> 00:02:29.950
+Ennek menetét az „Üzembe helyezés” videó mutatja
+be. A hivatkozás a videó alatt található.
+
+00:02:32.633 --> 00:02:38.283
+Következik a „Wiring diagram” lap. A
+rajz minden válasz után megváltozik.
+
+00:02:38.333 --> 00:02:45.650
+230 V AC motorok, a Motor Controllerek az
+álmennyezetben, mindegyiken négy motor.
+
+00:02:45.700 --> 00:02:53.417
+Írja be a motorok számát: 640. Ez tartalékkal
+176 vezérlő. Az épület többszintes.
+
+00:02:53.467 --> 00:02:59.183
+Egy IB+ busz 100 vezérlőt bír. Az oldal
+ezért hozzáad egy IB/IB+ Repeatert.
+
+00:02:59.233 --> 00:03:05.183
+Jelölje be a „Wind direction” lehetőséget:
+ekkor az M13 időjárás-állomás kerül a rajzra.
+
+00:03:05.233 --> 00:03:11.717
+Négy szélérzékelő: egy az M13-ban, három
+további Soliris a BuCo ESP32 bemenetein.
+
+00:03:11.767 --> 00:03:16.350
+Adja hozzá az időjárás-állomás túlfeszültség-védelmét.
+
+00:03:16.400 --> 00:03:34.117
+Nagyítva minden kapocs látható. Az alkatrészlista alul
+van. A rajz a rendszer egy jellemző részét mutatja.
+
+00:03:34.167 --> 00:03:40.117
+A rajzot mentse AutoCAD-hez, nyomtassa ki, vagy mentse PDF-be.
+
+00:03:40.167 --> 00:03:46.750
+A „Share link” a rajzra mutató hivatkozást másol.
+Küldje el egy kollégának vagy az ügyfélnek.
+
+00:03:46.833 --> 00:03:52.650
+A hivatkozás ugyanezt a rajzot nyitja
+meg az összes válasszal, és folytatható.
+
+00:03:52.733 --> 00:03:58.617
+A „Settings file for BuCo ESP32” egy
+fájlban egyesíti az épületet és a bekötést.
+
+00:03:58.667 --> 00:04:07.250
+Az ablak azt is felsorolja, mi a teendő
+még a helyszínen. Mentse a fájlt.
+
+00:04:09.933 --> 00:04:16.283
+Ez a BuCo ESP32 az importálás előtt. A PC-s
+változatot használjuk; az eszköz oldalai ugyanezek.
+
+00:04:16.333 --> 00:04:24.150
+Nyissa meg: Settings - Options - Load/Save, Computer
+lap, majd nyomja meg a „Copy from computer” gombot.
+
+00:04:24.200 --> 00:04:30.550
+Olvassa el, mi cserélődik ki, és hagyja jóvá.
+A fájl most biztonsági mentésként van tárolva.
+
+00:04:30.600 --> 00:04:37.517
+Térjen vissza a Backups lapra, és nyomja
+meg a Load gombot. A BuCo ESP32 újraindul.
+
+00:04:37.567 --> 00:04:42.283
+Mind a 16 zóna itt van a nevével,
+érzékelőivel és árnyékadataival.
+
+00:04:42.333 --> 00:04:51.150
+Még egyetlen funkció sincs bekapcsolva. Nyissa meg:
+Comfort - Sun, és kapcsolja be a Sun funkciót.
+
+00:04:51.200 --> 00:04:57.783
+A Sun ON mondja meg, hová álljanak a zsaluziák
+napsütésben: 100 % le, a lamellák 45 fokban.
+
+00:04:57.833 --> 00:05:04.650
+A Sun OFF mondja meg, mi történjen, ha a nap elmegy.
+Standard Position esetén a zsaluziák újra nyitnak.
+
+00:05:04.700 --> 00:05:10.883
+A Shadow Management képernyő mutatja,
+mikor éri ma a nap ezt a zónát.
+
+00:05:10.933 --> 00:05:20.350
+Tegye ugyanezt minden zónában.
+
+00:05:20.400 --> 00:05:23.050
+Ezután nyomja meg a Save gombot.
+
+00:05:23.100 --> 00:05:32.750
+A Test Mode gyorsítva játszik le egy napot.
+Valódi eszközön a valódi termékeket mozgatja.
+
+00:05:32.800 --> 00:05:37.817
+Töltse be a helyszín időjárását. A
+szimulált érzékelők ezt követik.
+
+00:05:37.867 --> 00:05:44.450
+Válassza ki a napot és a kezdő időpontot. Egy
+napos március 21-ét veszünk, reggel 6 órától.
+
+00:05:47.133 --> 00:05:52.317
+Indítsa el a tesztet. Balra az
+épületmodell, jobbra a BuCo ESP32.
+
+00:05:52.367 --> 00:05:59.850
+Mindkettő ugyanazt az időt mutatja. A videóhoz a bal
+oldali időt mi állítottuk; a két oldal nincs összekötve.
+
+00:05:59.900 --> 00:06:07.950
+Felkel a nap, és először a keleti oldalt
+éri el. Még gyenge, ezért a BuCo ESP32 vár.
+
+00:06:08.000 --> 00:06:21.083
+Most már elég erős. A késleltetés
+után csak a napos zónák záródnak.
+
+00:06:21.133 --> 00:06:39.850
+A napérzékelő nem látja a homlokzat árnyékát. A Shadow
+Management ismeri, és nyitva hagyja az árnyékos zónákat.
+
+00:06:39.900 --> 00:06:56.717
+A nap továbbhalad. Az immár árnyékos zónák újra kinyílnak.
+
+00:06:56.767 --> 00:07:17.350
+Délután a nyugati oldalt süti a nap.
+
+00:07:17.400 --> 00:07:34.817
+A nap lenyugszik, és az utolsó zónák is kinyílnak.
+
+00:07:34.867 --> 00:07:40.917
+Minden zóna a saját napsütését követte, az
+egész épületben egyetlen időjárás-állomással.
+
+00:07:40.967 --> 00:07:49.917
+A helyszínen: termékek ellenőrzése, futási idők megadása,
+motorok zónákhoz rendelése, a Wind bekapcsolása határértékekkel.

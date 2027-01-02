@@ -1,0 +1,210 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.517
+Shadow Management zostawia żaluzje otwarte, dopóki ich
+okna są w cieniu. Ten film pokazuje, jak go ustawić.
+
+00:00:10.567 --> 00:00:18.217
+Na stronie BuCo ESP32 otwórz „Building model” i wybierz
+plik IFC budynku. Plik pozostaje na Twoim komputerze.
+
+00:00:18.267 --> 00:00:25.150
+Strona sama znajduje okna. Przeciągnij, aby obrócić budynek.
+
+00:00:25.200 --> 00:00:34.183
+Pomiń to, co nie ma żaluzji: tutaj
+najniższą piwnicę, dach i attykę.
+
+00:00:34.233 --> 00:00:40.950
+Pozostaje 640 napędów. To szacunek:
+sprawdź typy okien i limity wymiarów.
+
+00:00:41.000 --> 00:00:52.917
+Wybierz dzień i odtwórz go. Żółte
+okna są w słońcu, zielone w cieniu.
+
+00:00:55.600 --> 00:01:02.617
+Sprawdź położenie i północ na mapie i
+potwierdź. W tym filmie nie pokazujemy mapy.
+
+00:01:02.667 --> 00:01:09.417
+Następnie wczytaj budynki w pobliżu z OpenStreetMap.
+Popraw wysokości oznaczone jako szacunkowe.
+
+00:01:09.467 --> 00:01:30.550
+Sąsiednie budynki też rzucają cień. Najważniejsze
+jest to zimą, gdy słońce jest nisko.
+
+00:01:30.600 --> 00:01:38.217
+Teraz niech strona zaproponuje strefy.
+BuCo ESP32 ma ich do 32, tutaj używamy 16.
+
+00:01:38.267 --> 00:01:46.683
+Każdy kolor to jedna strefa: okna o
+tym samym kierunku i podobnym cieniu.
+
+00:01:46.733 --> 00:01:54.650
+Dla wybranej strefy widać cały rok. Żółty oznacza,
+że słońce dociera do co najmniej jednego jej okna.
+
+00:01:54.700 --> 00:02:01.817
+Strefy można zmienić nazwą, połączyć lub podzielić.
+Wybierz produkt końcowy i zatwierdź strefy.
+
+00:02:01.900 --> 00:02:09.583
+„Facade views (PDF)” przenosi strefy na papier.
+W oknie drukowania wybierz Zapisz jako PDF.
+
+00:02:09.667 --> 00:02:15.717
+Dokument pokazuje każdą elewację z oknami
+i liczbą napędów na każdej kondygnacji.
+
+00:02:15.767 --> 00:02:23.717
+Numer w oknie to jego strefa. Według tych
+numerów podzielisz budynek na strefy na budowie.
+
+00:02:23.767 --> 00:02:29.950
+Jak to zrobić, pokazuje film „Uruchomienie”.
+Link znajduje się pod tym filmem.
+
+00:02:32.633 --> 00:02:38.283
+Następnie karta „Wiring diagram”. Rysunek
+zmienia się po każdej odpowiedzi.
+
+00:02:38.333 --> 00:02:45.650
+Napędy 230 V AC, Motor Controllery w suficie
+podwieszanym, po cztery napędy na każdym.
+
+00:02:45.700 --> 00:02:53.417
+Wpisz liczbę napędów: 640. To z rezerwą
+176 sterowników. Budynek ma kilka pięter.
+
+00:02:53.467 --> 00:02:59.183
+Jedna magistrala IB+ obsługuje 100 sterowników.
+Strona dodaje więc IB/IB+ Repeater.
+
+00:02:59.233 --> 00:03:05.183
+Zaznacz „Wind direction”, a
+zostanie użyta stacja pogodowa M13.
+
+00:03:05.233 --> 00:03:11.717
+Cztery czujniki wiatru: jeden w M13, trzy
+kolejne to Soliris na wejściach BuCo ESP32.
+
+00:03:11.767 --> 00:03:16.350
+Dodaj ochronę przepięciową stacji pogodowej.
+
+00:03:16.400 --> 00:03:34.117
+Po powiększeniu widać każdy zacisk. Lista części
+jest na dole. Rysunek pokazuje typową część systemu.
+
+00:03:34.167 --> 00:03:40.117
+Zapisz rysunek dla AutoCAD, wydrukuj go lub zapisz jako PDF.
+
+00:03:40.167 --> 00:03:46.750
+„Share link” kopiuje link do tego rysunku.
+Wyślij go współpracownikowi lub klientowi.
+
+00:03:46.833 --> 00:03:52.650
+Link otwiera ten sam rysunek ze wszystkimi
+odpowiedziami i można go kontynuować.
+
+00:03:52.733 --> 00:03:58.617
+„Settings file for BuCo ESP32” łączy
+budynek i okablowanie w jednym pliku.
+
+00:03:58.667 --> 00:04:07.250
+Okno podaje też, co pozostało do
+zrobienia na budowie. Zapisz plik.
+
+00:04:09.933 --> 00:04:16.283
+To BuCo ESP32 przed importem. Używamy
+wersji na PC; urządzenie ma te same strony.
+
+00:04:16.333 --> 00:04:24.150
+Otwórz Settings - Options - Load/Save, kartę
+Computer, i naciśnij „Copy from computer”.
+
+00:04:24.200 --> 00:04:30.550
+Przeczytaj, co zostanie zastąpione, i potwierdź.
+Plik jest teraz zapisany jako kopia zapasowa.
+
+00:04:30.600 --> 00:04:37.517
+Wróć do Backups i naciśnij Load.
+BuCo ESP32 uruchomi się ponownie.
+
+00:04:37.567 --> 00:04:42.283
+Jest tu wszystkie 16 stref z
+nazwami, czujnikami i danymi cienia.
+
+00:04:42.333 --> 00:04:51.150
+Żadna funkcja nie jest jeszcze włączona.
+Otwórz Comfort - Sun i włącz Sun.
+
+00:04:51.200 --> 00:04:57.783
+Sun ON określa, dokąd jadą żaluzje, gdy pojawi się
+słońce: 100 % w dół, lamele pod kątem 45 stopni.
+
+00:04:57.833 --> 00:05:04.650
+Sun OFF określa, co się dzieje, gdy słońce odejdzie.
+Przy Standard Position żaluzje znów się otwierają.
+
+00:05:04.700 --> 00:05:10.883
+Ekran Shadow Management pokazuje, kiedy
+dziś słońce dociera do tej strefy.
+
+00:05:10.933 --> 00:05:20.350
+Zrób to samo w każdej strefie.
+
+00:05:20.400 --> 00:05:23.050
+Następnie naciśnij Save.
+
+00:05:23.100 --> 00:05:32.750
+Test Mode odtwarza dzień w przyspieszeniu. W
+prawdziwym urządzeniu porusza prawdziwymi produktami.
+
+00:05:32.800 --> 00:05:37.817
+Wczytaj pogodę dla swojego miejsca.
+Symulowane czujniki podążają za nią.
+
+00:05:37.867 --> 00:05:44.450
+Wybierz dzień i godzinę startu.
+Bierzemy słoneczny 21 marca od 6 rano.
+
+00:05:47.133 --> 00:05:52.317
+Uruchom test. Po lewej jest model
+budynku, po prawej BuCo ESP32.
+
+00:05:52.367 --> 00:05:59.850
+Obie strony pokazują ten sam czas. Na potrzeby filmu
+ustawialiśmy czas po lewej; strony nie są połączone.
+
+00:05:59.900 --> 00:06:07.950
+Słońce wschodzi i najpierw dociera do strony
+wschodniej. Jest jeszcze słabe, więc BuCo ESP32 czeka.
+
+00:06:08.000 --> 00:06:21.083
+Teraz jest wystarczająco jasno. Po czasie
+opóźnienia zamykają się tylko strefy w słońcu.
+
+00:06:21.133 --> 00:06:39.850
+Czujnik słońca nie widzi cienia na elewacji. Shadow
+Management go zna i zostawia zacienione strefy otwarte.
+
+00:06:39.900 --> 00:06:56.717
+Słońce wędruje dalej. Strefy, które są
+teraz w cieniu, znów się otwierają.
+
+00:06:56.767 --> 00:07:17.350
+Po południu słońce jest po stronie zachodniej.
+
+00:07:17.400 --> 00:07:34.817
+Słońce zachodzi i otwierają się ostatnie strefy.
+
+00:07:34.867 --> 00:07:40.917
+Każda strefa podążała za swoim słońcem, z
+jedną stacją pogodową dla całego budynku.
+
+00:07:40.967 --> 00:07:49.917
+Na budowie: sprawdź produkty, wpisz czasy ruchu,
+przypisz napędy do stref i włącz Wind z limitami.

@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+Video navazuje na předchozí díly. EQSP32RE už
+má nahraný firmware a v BuCo ESP32 je 13 zón.
+
+00:00:09.767 --> 00:00:17.950
+S více zónami se lépe pracuje, když každé přidělíte její
+vlastnosti. Funkce si z nich pak samy předvyplní hodnoty.
+
+00:00:18.000 --> 00:00:24.417
+Vytvořte orientace zón. Všech osm
+světových stran se přidá najednou.
+
+00:00:24.467 --> 00:00:36.050
+Přidejte podlaží 1, 2 a 3.
+
+00:00:36.133 --> 00:00:44.383
+Každé zóně zaškrtněte orientaci a podlaží.
+Orientaci odečtete z půdorysu: kam fasáda směřuje.
+
+00:00:44.433 --> 00:00:48.817
+Zóna může být ve více podlažích, jako tady.
+
+00:00:48.867 --> 00:01:06.150
+Stejně pokračujte u ostatních zón.
+
+00:01:08.833 --> 00:01:18.150
+Vyberte meteostanici M13 a uložte.
+
+00:01:18.233 --> 00:01:27.250
+M13 má 8 čidel slunce. Je-li namontovaná podle návodu, značkou N k
+severu, míří čidlo 1 na sever, čidlo 2 na severovýchod a tak dál.
+
+00:01:27.300 --> 00:01:33.183
+Světovou stranu najdete přímo v názvu
+čidla, například M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+Na stožáru na střeše máme čidlo větru a směrovku. Zapněte Wind
+on/off i Wind Direction on/off. Jediné čidlo se přiřadí samo.
+
+00:01:44.867 --> 00:01:52.683
+Limit rychlosti větru zvolte podle doporučení
+výrobce, umístění a velikosti žaluzie.
+
+00:01:52.733 --> 00:02:01.550
+Prodlevy můžete upravit, třeba v každé zóně jinak, aby se motory
+nerozjely všechny naráz. U větru ale nechte prodlevu zapnutí krátkou.
+
+00:02:01.600 --> 00:02:08.950
+Pro vítr, který fouká proti fasádě,
+platí vlastní, nižší limit.
+
+00:02:09.000 --> 00:02:14.650
+Ochranný úhel je už předvolený,
+protože zóna má zadanou orientaci.
+
+00:02:14.733 --> 00:02:22.250
+Azimut je úhel od severu po směru hodinových
+ručiček: sever 0°, východ 90°, jih 180°, západ 270°.
+
+00:02:22.300 --> 00:02:29.250
+Fasáda Z1 směřuje na východ, tedy 90°. Na
+každou stranu přidáme 80°: od 10° do 170°.
+
+00:02:29.300 --> 00:02:43.083
+Fouká-li vítr z této výseče, platí nižší
+limit. Z ostatních směrů platí obecný limit.
+
+00:02:43.133 --> 00:02:50.983
+U severní fasády prochází úhel přes sever,
+proto je začátek větší než konec: 280° až 80°.
+
+00:02:51.067 --> 00:02:59.950
+Zde se nastavuje, co se stane při aktivaci větru. Nejspíš
+necháte výchozí hodnotu: žaluzie vyjede do bezpečí kastlíku.
+
+00:03:00.000 --> 00:03:16.483
+Ostatní zóny nastavíte zkopírováním. Ochranný úhel se
+nekopíruje, každá zóna dostane svůj podle orientace.
+
+00:03:16.533 --> 00:03:27.750
+Zóna Z3 na severu má 280° až 80°.
+
+00:03:30.433 --> 00:03:36.717
+Zapněte sluneční automatiku.
+
+00:03:36.767 --> 00:03:45.250
+Abychom využili solární ohřev v zimním období, vyblokujeme
+sluneční automatiku od října do března. Poběží od dubna do září.
+
+00:03:45.300 --> 00:03:50.117
+Zóna směřuje na východ, vyberte proto čidlo s označením E.
+
+00:03:50.167 --> 00:04:09.650
+V každé zóně vyberte čidlo podle její orientace.
+
+00:04:09.700 --> 00:04:14.850
+Zde můžete nechat výchozí hodnoty.
+
+00:04:14.900 --> 00:04:23.850
+Zvolte, co má žaluzie udělat, když svítí slunce. Sledování slunce
+naklápí lamely během dne podle azimutu slunce, data a času.
+
+00:04:23.900 --> 00:04:28.850
+Orientace je už předvolená podle vlastností zóny.
+
+00:04:28.900 --> 00:04:37.950
+Sledování slunce vyžaduje přesně odladěný čas naklápění, Start Delay
+Time a Backslash. Možná proto dáte přednost pevné poloze 100 % a 45°.
+
+00:04:38.000 --> 00:04:47.017
+Když slunce zajde, žaluzie se vytáhnou. Standardní
+polohu lze změnit v nastavení, výchozí je 0 % a 0°.
+
+00:04:47.067 --> 00:04:51.850
+I zde je rozsah předvolený podle orientace.
+
+00:04:51.933 --> 00:05:06.283
+Slunce svítí do oken jen z této výseče: orientace fasády
+minus 80° a plus 80°. Mimo ni automatika žaluzie nespustí.
+
+00:05:06.367 --> 00:05:09.850
+Elevation Angle můžete nechat beze změny.
+
+00:05:09.900 --> 00:05:18.083
+Pokud je k dispozici 3D model budovy, můžete aktivovat
+Shadow Management. Tomuto tématu se věnuje samostatné video.
+
+00:05:20.767 --> 00:05:36.383
+Nastavení slunce zkopírujte do ostatních zón.
+Vybraná čidla i úhly každé fasády zůstanou.
+
+00:05:36.433 --> 00:05:49.517
+Zóna Z4 má své čidlo i svůj rozsah.
+
+00:05:49.567 --> 00:05:53.683
+Nakonec vše uložte.
+
+00:05:53.767 --> 00:06:00.050
+Vítr a slunce jsou nastavené. Další
+automatické funkce ukáže příští video.

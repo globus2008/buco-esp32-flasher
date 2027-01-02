@@ -1,0 +1,260 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:08.283
+Ugyanaz az épület, mint „Az alaprajztól
+a kész telepítésig” című videóban.
+
+00:00:08.333 --> 00:00:15.617
+13 zónája van, a kábelezés kész és tesztelt.
+Ha azt a videót még nem látta, kezdje azzal.
+
+00:00:15.667 --> 00:00:22.383
+Tipikus kapcsolási rajzot Ön is készíthet
+ezen az oldalon, a „Wiring diagram” fülön.
+
+00:00:22.467 --> 00:00:27.183
+Nyissa meg a BuCo ESP32-t böngészőben.
+Először válasszon nyelvet.
+
+00:00:27.233 --> 00:00:31.150
+Olvassa el a nyilatkozatot, és fogadja el.
+
+00:00:31.200 --> 00:00:36.917
+Vezérlés típusa: csak az IB+-t mutatjuk
+be, ez a leggyakoribb vezetékes megoldás.
+
+00:00:36.967 --> 00:00:44.450
+Indítsa el a Setup Wizardot.
+
+00:00:47.133 --> 00:00:53.217
+Válassza ki a nyelvet, amelyen a készüléket kezelni fogja.
+
+00:00:53.267 --> 00:01:00.017
+A dátum és az idő az internetről érkezik. Ellenőrizze,
+hogy az időzóna megfelel-e az épület helyének.
+
+00:01:00.067 --> 00:01:15.850
+Hely: kattintson a „Select on Map” gombra, majd az épület
+helyére. Ebből számítjuk a napot, az alkonyt és a hajnalt.
+
+00:01:15.900 --> 00:01:23.017
+Test Zones: az előző videó bemutatta. Ha még
+nem tesztelte a kábelezést, itt megteheti.
+
+00:01:23.067 --> 00:01:29.850
+Ha az analóg bemeneteken érzékelők vannak, itt
+állíthatja be őket. A mi épületünkben nincsenek.
+
+00:01:29.900 --> 00:01:38.017
+Itt előre be van állítva egy bemenet az egész telepítést
+vezérlő nyomógombhoz. Így hagyhatjuk, és továbbléphetünk.
+
+00:01:38.067 --> 00:01:53.683
+Állítson be 13 zónát, és adjon nekik felismerhető neveket.
+
+00:01:56.367 --> 00:02:04.117
+Melyik Motor Controller melyik zónába tartozik? A Procedure
+1 esetén be kell járni az épületet, és gombokat nyomni.
+
+00:02:04.167 --> 00:02:11.683
+Először minden Motor Controllert egyetlen zónába tanítunk.
+Válassza a legnagyobbat: a Z4-ben 26 van a 67-ből.
+
+00:02:11.733 --> 00:02:19.783
+A „Learn All” fülön kattintson a „Start” gombra, és erősítse
+meg. Most minden Motor Controller a Z4 zónában van.
+
+00:02:19.833 --> 00:02:27.650
+A „Procedure 2: Motor Controller ID” segítségével a többit
+a saját zónájába helyezzük át, mindent az íróasztaltól.
+
+00:02:27.700 --> 00:02:34.517
+Elég az alaprajz a címkékkel. Minden Motor
+Controller azonosítója és zónája látható rajta.
+
+00:02:34.567 --> 00:02:40.217
+Z2 zóna: válassza ki felül. Ezután
+írja be az azonosítót az alaprajzról.
+
+00:02:40.267 --> 00:02:47.683
+Mind a 4 motor ebbe a zónába tartozik. A LEARN egy
+lépésben törli őket a Z4 zónából, és betanítja a Z2-be.
+
+00:02:47.733 --> 00:02:55.617
+A Z2 zóna második Motor Controllere egy szinttel
+feljebb van. Csak az azonosító változik.
+
+00:02:55.667 --> 00:03:04.083
+Z9 zóna: itt a 2 motoros változat van,
+ezért válassza a „2xM” lehetőséget.
+
+00:03:04.133 --> 00:03:11.083
+Csak egy motor van bekötve. Törölje a nem használt
+kimenet jelölését, és kattintson a LEARN gombra.
+
+00:03:11.133 --> 00:03:18.483
+Folytassa ugyanígy. A Z4 zóna 26 Motor Controllere
+már kész, így kevesebb azonosítót kell beírni.
+
+00:03:18.533 --> 00:03:22.550
+Mind a 67 Motor Controller a zónájában van.
+
+00:03:22.633 --> 00:03:30.917
+A BuCo ESP32 megjegyzi a beírt azonosítókat. A „MoCo
+ID” oldalon találja őket, kezdő nullák nélkül.
+
+00:03:30.967 --> 00:03:35.783
+A Z4 zóna azonosítói itt hiányoznak, mert nem írtuk be őket.
+
+00:03:35.833 --> 00:03:43.250
+Ez rendben van. Csak akkor kellenének itt, ha később az
+azonosítók újbóli beírása nélkül módosítaná a zónákat.
+
+00:03:45.933 --> 00:03:51.817
+A Z1 zóna végterméke: külső zsaluzia
+90°/0°. Ez már ki van választva.
+
+00:03:51.867 --> 00:04:00.383
+J4 WT zsaluziamotort használunk. Indítási késleltetése
+0,2 s, ezt adjuk meg. Más WT motoré eltérhet.
+
+00:04:00.433 --> 00:04:08.217
+Ugyanez a Z9 zónánál, a földszint magasabb
+zsaluziáival. Két zóna elég, a többit másoljuk.
+
+00:04:08.300 --> 00:04:17.450
+Stopperrel mérje meg a teljes út idejét lefelé és felfelé.
+
+00:04:17.500 --> 00:04:23.917
+Helyes futási idők nélkül a zsaluziák nem a
+megfelelő százalékos pozícióban állnak meg.
+
+00:04:24.833 --> 00:04:28.917
+Adja meg a mért időket a Z1 zónához.
+
+00:04:28.967 --> 00:04:34.850
+A Z9 zóna zsaluziái magasabbak, ezért tovább mozognak.
+
+00:04:34.900 --> 00:04:42.417
+Ha nem mérte meg a lamellák döntési idejét,
+egyelőre meghagyhatja az alapértéket.
+
+00:04:42.500 --> 00:04:48.517
+Most másolja a Z1 zóna beállításait
+a felső szintek többi zónájába.
+
+00:04:48.567 --> 00:04:59.083
+A futási idők is másolódnak. Ezért csak azonos magasságú
+zsaluziákkal rendelkező zónák között másoljon.
+
+00:04:59.133 --> 00:05:05.017
+A földszinti zónák a Z9 zóna beállításait kapják.
+
+00:05:07.700 --> 00:05:12.650
+Most küldjön el mindent a Motor
+Controllereknek: „Whole Installation”.
+
+00:05:12.700 --> 00:05:17.950
+Jelölje be a „Move to upper end limit”
+lehetőséget. Minden zsaluzia felmegy.
+
+00:05:18.000 --> 00:05:25.283
+13 zónánál ez körülbelül 4 perc.
+
+00:05:25.367 --> 00:05:33.017
+Ha felhasználókezelést szeretne, itt
+beállíthatja. Később is visszatérhet hozzá.
+
+00:05:33.067 --> 00:05:38.583
+Mentsen minden módosítást a BuCo ESP32-ben.
+
+00:05:38.633 --> 00:05:50.183
+Javasoljuk, hogy itt készítsen biztonsági
+mentést az összes beállításról.
+
+00:05:50.233 --> 00:05:58.350
+Ha a BuCo ESP32 újratelepítése után hiányoznak a beállítások,
+automatikusan betöltődnek a legutóbbi mentésből.
+
+00:05:58.400 --> 00:06:05.217
+Itt jelszót adhat meg a hozzáférési
+ponthoz. Később is visszatérhet hozzá.
+
+00:06:05.267 --> 00:06:12.150
+Az épület zónákra van osztva, és vezérelhető.
+Automatikus funkció még nem működik.
+
+00:06:14.833 --> 00:06:21.883
+Vissza a döntési időhöz. A Zone Control oldalon válasszon
+olyan zónát, amelynek zsaluziáit közelről látja.
+
+00:06:21.933 --> 00:06:29.483
+Adjon meg például 80 % pozíciót és 45° szöget,
+majd kattintson az „Apply Settings” gombra.
+
+00:06:29.567 --> 00:06:35.283
+A zsaluzia zárt lamellákkal megy
+le, és a magasság 80 %-ánál megáll.
+
+00:06:35.333 --> 00:06:39.917
+A lamellák csak ezután dőlnek meg, itt körülbelül 45°-ra.
+
+00:06:39.967 --> 00:06:46.917
+A 90° zárt, a 0° a fény felé
+teljesen nyitott lamellákat jelent.
+
+00:06:46.967 --> 00:06:52.017
+Ez a zárt lamellákkal lefelé mozgó zsaluziákra érvényes.
+
+00:06:52.067 --> 00:06:56.583
+A lamellák körülbelül 45°-on állnak? A döntési idő helyes.
+
+00:06:56.633 --> 00:07:02.917
+Kisebb a szög, nyitottabbak a lamellák?
+Az idő túl hosszú, rövidítse.
+
+00:07:02.967 --> 00:07:09.617
+Nagyobb a szög, zártabbak a
+lamellák? Az idő túl rövid, növelje.
+
+00:07:09.667 --> 00:07:14.617
+Az új idő becsléséhez ezt a képletet is használhatja.
+
+00:07:14.667 --> 00:07:22.150
+Módosítsa arányosan az időt, és próbálja újra. A
+zsaluziának holtjátéka van, ne várjon pontosan 45°-ot.
+
+00:07:22.233 --> 00:07:32.050
+A mi lamelláink nyitottabbak voltak. A Run/Tilt Times
+„Angle” fülén rövidítse a Z9 zóna idejét 1,1 s-ra.
+
+00:07:32.100 --> 00:07:39.383
+A „Send” fülön kattintson a „Start” gombra.
+Az új idő a zóna Motor Controllereihez kerül.
+
+00:07:39.433 --> 00:07:49.583
+A zsaluzia ezután elindul felfelé. Hamar állítsa meg: az
+ismételt hosszú futás kiválthatja a motor hővédelmét.
+
+00:07:49.633 --> 00:07:57.150
+Ismételje a próbát 80 %-kal és 45°-kal,
+amíg a szög megfelelő nem lesz.
+
+00:07:57.233 --> 00:08:06.983
+Az azonos zsaluziákhoz azonos döntési
+idő kell. Adja meg a Z1 zónánál is.
+
+00:08:07.033 --> 00:08:19.183
+Másolja a többi zónába, mint korábban. Csak
+a döntési idő változik, a többi már megvan.
+
+00:08:19.233 --> 00:08:30.683
+Küldje el az egész telepítésnek. „Move to upper
+end limit” nélkül a zsaluziák a helyükön maradnak.
+
+00:08:30.733 --> 00:08:34.817
+Végül mentse a módosításokat.
+
+00:08:34.900 --> 00:08:41.017
+Az alapbeállítások készen vannak. Az automatikus
+funkciókat a következő videó mutatja be.

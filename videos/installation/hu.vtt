@@ -1,0 +1,220 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.650
+Háromszintes iroda- és üzletközpont.
+Az ablakokra külső zsaluziák kerülnek.
+
+00:00:09.700 --> 00:00:15.817
+A feladat: központi vezérlés,
+szélvédelem, nap- és időautomatika.
+
+00:00:15.867 --> 00:00:20.650
+A helyiségekben nyomógombok vezérlik
+majd csoportosan a zsaluziákat.
+
+00:00:20.700 --> 00:00:26.950
+Hasonlítsa össze a nézeteket az
+alaprajzzal, és azonosítsa a homlokzatokat.
+
+00:00:27.000 --> 00:00:32.883
+Jelölje be az északi irányt. A
+zónákra osztáshoz elengedhetetlen.
+
+00:00:35.567 --> 00:00:43.517
+Először jelöljön be minden motort: 29 a
+földszinten, 107-107 a két felső szinten.
+
+00:00:43.567 --> 00:00:50.850
+A zóna azonosan viselkedő zsaluziák csoportja.
+Ahol valami eltér, új zóna kezdődik.
+
+00:00:50.900 --> 00:00:58.850
+Minden homlokzatot máskor ér a nap,
+ezért minden homlokzat külön zóna.
+
+00:00:58.900 --> 00:01:06.150
+A kiugró rész árnyékolja a környezetét. A lényegesen
+eltérő árnyékú helyek más zónába tartoznak.
+
+00:01:06.200 --> 00:01:12.917
+Itt kicsi az árnyék. A Z1 és a Z8 főleg a
+helyiségek eltérő használata miatt külön zóna.
+
+00:01:12.967 --> 00:01:20.550
+A földszinten magasabbak a zsaluziák, és más
+a futásidejük. Saját zónákra van szükségük.
+
+00:01:20.600 --> 00:01:27.317
+Egy üzletnek más beállítások kellenek, mint
+az irodáknak. Ez is ok a külön zónára.
+
+00:01:27.367 --> 00:01:34.017
+Soha ne tegyen egy zónába különböző termékeket,
+például zsaluziát, screent és napellenzőt.
+
+00:01:34.067 --> 00:01:40.417
+Magas épületeknél fent erősebb a szél. A
+homlokzatot magasság szerint is ossza fel.
+
+00:01:40.467 --> 00:01:46.650
+Egy másik felhasználó vagy cég saját
+beállításokat, tehát saját zónákat szeretne.
+
+00:01:46.700 --> 00:01:52.117
+Az eredmény 13 zóna. A BuCo ESP32 legfeljebb 32-t tud kezelni.
+
+00:01:54.800 --> 00:02:00.517
+Most adja hozzá a Motor Controllereket.
+Helyezze őket a motorok közelébe.
+
+00:02:00.567 --> 00:02:06.917
+Ezt jelentik a szimbólumok: az egyik változat
+legfeljebb 4 motorhoz való, a kisebb 2-höz.
+
+00:02:06.967 --> 00:02:11.150
+Minden motornak saját kábele van a Motor Controllerhez.
+
+00:02:11.200 --> 00:02:18.450
+Aztán a nyomógombok és kábeleik. Egy gomb egész
+csoportot vezérelhet, akár több Motor Controlleren át.
+
+00:02:18.500 --> 00:02:24.850
+Csoportos nyomógombnál kösse össze a
+Motor Controllerek fel és le kapcsait.
+
+00:02:24.900 --> 00:02:31.483
+Busz köti össze a Motor Controllereket? Akkor
+a C csak az egyiktől megy a nyomógombhoz.
+
+00:02:31.533 --> 00:02:38.283
+Busz nélküli, önálló Motor Controllereknél más a
+helyzet: ott a C-t mindegyikhez be kell kötni.
+
+00:02:38.333 --> 00:02:43.717
+Az egész épület: 243 motor, 67
+Motor Controller és 23 nyomógomb.
+
+00:02:46.400 --> 00:02:53.050
+Minden Motor Controlleren kétrészes címke van.
+Mindkét részen ugyanaz az egyedi azonosító áll.
+
+00:02:53.100 --> 00:02:59.150
+Tépje le a nagyobb, vonalkódos részt.
+A másik látható marad a készüléken.
+
+00:02:59.200 --> 00:03:04.250
+Ragassza az alaprajzra, oda, ahol a Motor Controller van.
+
+00:03:04.300 --> 00:03:11.350
+Később azonnal látja, melyik azonosító melyik zónához
+tartozik. Senkinek sem kell az épületben keresgélnie.
+
+00:03:14.033 --> 00:03:19.617
+Az IB+ busz sorban, egymás után
+köti össze a Motor Controllereket.
+
+00:03:19.667 --> 00:03:24.383
+A szintek közös felszálló vezetékre csatlakoznak.
+
+00:03:24.433 --> 00:03:31.083
+A busz nem alkothat gyűrűt. 100 Motor
+Controllert és 1000 m-t bír el; itt 67 van.
+
+00:03:31.133 --> 00:03:37.183
+Mindig kösse be mind a 4 eret: C, Up, Down
+és Data. A tesztekhez szükség lesz rájuk.
+
+00:03:37.233 --> 00:03:41.950
+A buszt a 230 V-os vezetékektől legalább 10 cm-re vezesse.
+
+00:03:42.000 --> 00:03:48.283
+A kapcsolószekrényben van az EQSP32 a BuCo
+ESP32-vel, a 24 V-os tápja és a hálózat.
+
+00:03:48.333 --> 00:03:54.383
+A tetőn van az M13 időjárás-állomás. A
+talpán lévő N jelet fordítsa észak felé.
+
+00:03:54.433 --> 00:04:00.617
+Az M13-at a készlet Supply Boxa táplálja. Az
+érzékelőbusz közvetlenül az EQSP32-höz megy.
+
+00:04:00.667 --> 00:04:06.383
+Az IB+ busz az EQSP32-től a Supply Boxhoz,
+majd tovább a Motor Controllerekhez megy.
+
+00:04:06.433 --> 00:04:12.917
+A tetőről jövő mindkét kábel túlfeszültség-védelmet
+kap. A kapcsok az M13 útmutatójában vannak.
+
+00:04:12.967 --> 00:04:18.350
+Így néz ki az egész rendszer egyetlen rajzon.
+
+00:04:21.033 --> 00:04:28.517
+A tapasztalat szerint a telepítések 90 %-ában van kábelezési
+hiba. Teszteljen már az első Motor Controllertől.
+
+00:04:28.567 --> 00:04:34.383
+Az IB+ csatlakozón rövid időre kösse össze
+a C-t és az Up-ot: minden zsaluzia felmegy.
+
+00:04:34.433 --> 00:04:37.917
+C és Down: minden zsaluzia lemegy.
+
+00:04:37.967 --> 00:04:42.617
+Csak az IB+ csatlakozón, soha ne a 230 V-os kapcsokon!
+
+00:04:42.667 --> 00:04:49.683
+Egy motor rossz irányba megy? Kapcsolja le
+a tápot, és cserélje fel a fel és le ereit.
+
+00:04:49.733 --> 00:04:56.517
+A nyomógombokat csak e teszt után kösse be.
+A fordítva bekötött gomb elrejtené a hibát.
+
+00:04:56.567 --> 00:05:03.750
+Minden elkészült szakasz után ismételje meg a tesztet.
+Ha egy rész nem reagál, az elején keresse a hibát.
+
+00:05:03.833 --> 00:05:10.417
+A drótdarab a Data eret nem ellenőrzi. Erre
+szolgál a BuCo ESP32 „Test Bus Wires” funkciója.
+
+00:05:10.467 --> 00:05:17.183
+Kattintson a „Start Test” gombra. Leállításig
+fut, így közben bejárhatja az épületet.
+
+00:05:17.267 --> 00:05:23.550
+Minden Motor Controller LED-je szünetekkel
+villog? A busz bekötése helyes.
+
+00:05:23.600 --> 00:05:29.350
+Csak egy rész villog? A néma rész
+előtt valahol megszakadt egy ér.
+
+00:05:29.400 --> 00:05:36.417
+Semmi sem villog? Gyakran fel van cserélve a C és a
+Data. Egyetlen hely elég, hogy az egész busz leálljon.
+
+00:05:36.467 --> 00:05:45.350
+Ezután az első Motor Controllertől szakaszonként kösse
+vissza a buszt. Ahol a villogás megszűnik, ott a hiba.
+
+00:05:45.467 --> 00:05:48.617
+A végén kattintson a „Stop Test” gombra.
+
+00:05:48.700 --> 00:05:58.383
+A záróteszt a „Test Zones” oldalon van.
+Válassza a „Whole Installation” lehetőséget.
+
+00:05:58.467 --> 00:06:05.417
+Az 1. lépés minden zsaluziát leenged, a 2. felhúz.
+Járja be az épületet, és ellenőrizze mindegyiket.
+
+00:06:05.467 --> 00:06:10.717
+Mindig a 3. lépéssel fejezze be,
+különben a nyomógombok zárolva maradnak.
+
+00:06:10.767 --> 00:06:17.583
+A kábelezés rendben van. A telepítés készen áll a
+beállításokra, amelyeket a következő videó mutat be.

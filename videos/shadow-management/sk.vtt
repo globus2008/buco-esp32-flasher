@@ -1,0 +1,205 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.517
+Shadow Management nechá žalúzie otvorené, kým sú
+ich okná v tieni. Video ukazuje, ako ho nastaviť.
+
+00:00:10.567 --> 00:00:18.217
+Na stránke BuCo ESP32 otvorte „Building model“ a vyberte
+súbor IFC budovy. Súbor zostáva vo vašom počítači.
+
+00:00:18.267 --> 00:00:25.150
+Stránka nájde okná sama. Ťahaním myši budovu otočíte.
+
+00:00:25.200 --> 00:00:34.183
+Vynechajte, čo nemá žalúzie. Tu je to
+najnižší suterén, strecha a atika.
+
+00:00:34.233 --> 00:00:40.950
+Zostáva 640 motorov. Je to odhad:
+skontrolujte typy okien a limity rozmerov.
+
+00:00:41.000 --> 00:00:52.917
+Zvoľte deň a prehrajte ho. Do žltých
+okien svieti slnko, zelené sú v tieni.
+
+00:00:55.600 --> 00:01:02.617
+Polohu a sever skontrolujte na mape a
+potvrďte. V tomto videu mapu neukazujeme.
+
+00:01:02.667 --> 00:01:09.417
+Potom načítajte okolité budovy z OpenStreetMap.
+Opravte výšky označené ako odhad.
+
+00:01:09.467 --> 00:01:30.550
+Tienia aj susedné budovy. Najviac sa
+to prejaví v zime, keď je slnko nízko.
+
+00:01:30.600 --> 00:01:38.217
+Teraz si nechajte navrhnúť zóny. BuCo
+ESP32 ich má až 32, tu ich použijeme 16.
+
+00:01:38.267 --> 00:01:46.683
+Každá farba je jedna zóna: okná s
+rovnakým smerom a podobným tieňom.
+
+00:01:46.733 --> 00:01:54.650
+Pri vybranej zóne vidíte celý rok. Žltá znamená,
+že slnko svieti aspoň do jedného jej okna.
+
+00:01:54.700 --> 00:02:01.817
+Zóny môžete premenovať, spojiť alebo rozdeliť.
+Vyberte koncový výrobok a zóny schváľte.
+
+00:02:01.900 --> 00:02:09.583
+„Facade views (PDF)“ prenesie zóny na
+papier. V okne tlače zvoľte Uložiť ako PDF.
+
+00:02:09.667 --> 00:02:15.717
+Dokument ukazuje každú fasádu s oknami
+a počtom motorov na každom podlaží.
+
+00:02:15.767 --> 00:02:23.717
+Číslo v okne je jeho zóna. Podľa týchto
+čísel na stavbe rozdelíte budovu do zón.
+
+00:02:23.767 --> 00:02:29.950
+Ako na to, ukazuje video „Oživenie
+inštalácie“. Odkaz nájdete pod týmto videom.
+
+00:02:32.633 --> 00:02:38.283
+Ďalej záložka „Wiring diagram“.
+Výkres sa zmení po každej odpovedi.
+
+00:02:38.333 --> 00:02:45.650
+Motory 230 V AC, Motor Controllery
+v podhľade, na každom štyri motory.
+
+00:02:45.700 --> 00:02:53.417
+Zadajte počet motorov: 640. To je s rezervou
+176 kontrolérov. Budova má viac poschodí.
+
+00:02:53.467 --> 00:02:59.183
+Jedna zbernica IB+ zvládne 100 kontrolérov.
+Stránka preto pridá IB/IB+ Repeater.
+
+00:02:59.233 --> 00:03:05.183
+Zaškrtnite „Wind direction“ a použije sa meteostanica M13.
+
+00:03:05.233 --> 00:03:11.717
+Štyri čidlá vetra: jedno je v M13, ďalšie
+tri sú Soliris na vstupoch BuCo ESP32.
+
+00:03:11.767 --> 00:03:16.350
+Pridajte prepäťovú ochranu meteostanice.
+
+00:03:16.400 --> 00:03:34.117
+Priblížením uvidíte každú svorku. Dole je zoznam
+dielov. Výkres ukazuje typickú časť systému.
+
+00:03:34.167 --> 00:03:40.117
+Výkres uložte pre AutoCAD, vytlačte alebo uložte ako PDF.
+
+00:03:40.167 --> 00:03:46.750
+„Share link“ skopíruje odkaz na tento výkres.
+Pošlite ho kolegovi alebo zákazníkovi.
+
+00:03:46.833 --> 00:03:52.650
+Odkaz otvorí rovnaký výkres so všetkými
+odpoveďami a dá sa v ňom pokračovať.
+
+00:03:52.733 --> 00:03:58.617
+„Settings file for BuCo ESP32“ spojí
+budovu a zapojenie do jedného súboru.
+
+00:03:58.667 --> 00:04:07.250
+Okno tiež vypíše, čo zostáva urobiť na stavbe. Súbor uložte.
+
+00:04:09.933 --> 00:04:16.283
+Toto je BuCo ESP32 pred importom. Používame jeho
+verziu pre PC, jednotka má rovnaké stránky.
+
+00:04:16.333 --> 00:04:24.150
+Otvorte Settings - Options - Load/Save, záložku
+Computer, a stlačte „Copy from computer“.
+
+00:04:24.200 --> 00:04:30.550
+Prečítajte si, čo sa nahradí, a potvrďte.
+Súbor je teraz uložený ako záloha.
+
+00:04:30.600 --> 00:04:37.517
+Vráťte sa na Backups a stlačte Load. BuCo ESP32 sa reštartuje.
+
+00:04:37.567 --> 00:04:42.283
+Všetkých 16 zón je tu aj s názvami, čidlami a dátami tieňa.
+
+00:04:42.333 --> 00:04:51.150
+Žiadna funkcia zatiaľ nie je zapnutá.
+Otvorte Comfort - Sun a zapnite Sun.
+
+00:04:51.200 --> 00:04:57.783
+Sun ON určuje, kam žalúzie zájdu, keď príde
+slnko: 100 % dole, lamely na 45 stupňov.
+
+00:04:57.833 --> 00:05:04.650
+Sun OFF určuje, čo sa stane, keď slnko odíde.
+So Standard Position sa žalúzie zase otvoria.
+
+00:05:04.700 --> 00:05:10.883
+Obrazovka Shadow Management ukazuje,
+kedy dnes na túto zónu svieti slnko.
+
+00:05:10.933 --> 00:05:20.350
+To isté urobte v každej zóne.
+
+00:05:20.400 --> 00:05:23.050
+Potom stlačte Save.
+
+00:05:23.100 --> 00:05:32.750
+Test Mode prehrá deň zrýchlene. Pri skutočnej
+jednotke pohybuje skutočnými výrobkami.
+
+00:05:32.800 --> 00:05:37.817
+Načítajte počasie svojho miesta.
+Simulované čidlá sa ním riadia.
+
+00:05:37.867 --> 00:05:44.450
+Zvoľte deň a čas začiatku. Berieme
+slnečný 21. marec od 6. hodiny ráno.
+
+00:05:47.133 --> 00:05:52.317
+Spustite test. Vľavo je model budovy, vpravo BuCo ESP32.
+
+00:05:52.367 --> 00:05:59.850
+Oboje ukazuje rovnaký čas. Čas vľavo sme pre video
+nastavovali podľa testu, stránky prepojené nie sú.
+
+00:05:59.900 --> 00:06:07.950
+Slnko vychádza a najprv svieti na východnú
+stranu. Je ešte slabé, a tak BuCo ESP32 čaká.
+
+00:06:08.000 --> 00:06:21.083
+Teraz svieti dosť. Po uplynutí
+oneskorenia zájdu len oslnené zóny.
+
+00:06:21.133 --> 00:06:39.850
+Slnečné čidlo tieň na fasáde nevidí. Shadow
+Management o ňom vie a zatienené zóny nechá otvorené.
+
+00:06:39.900 --> 00:06:56.717
+Slnko sa posúva. Zóny, ktoré sú
+teraz v tieni, sa zase otvoria.
+
+00:06:56.767 --> 00:07:17.350
+Popoludní svieti slnko na západnú stranu.
+
+00:07:17.400 --> 00:07:34.817
+Slnko zapadá a posledné zóny sa otvoria.
+
+00:07:34.867 --> 00:07:40.917
+Každá zóna sa riadila svojím slnkom, s
+jedinou meteostanicou pre celú budovu.
+
+00:07:40.967 --> 00:07:49.917
+Na stavbe: skontrolujte výrobky, zadajte časy chodu,
+naučte motory do zón a zapnite Wind s limitmi.

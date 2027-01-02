@@ -1,0 +1,183 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.283
+A BuCo ESP32 az EQSP32 eszközön fut. Vásárolja
+meg közvetlenül a gyártótól az erqos.com oldalon.
+
+00:00:09.333 --> 00:00:13.617
+Nyissa meg a menüben a „Products” pontot.
+
+00:00:13.667 --> 00:00:20.483
+Válassza az EQSP32RE változatot két RS485 porttal.
+Ha még nincs a boltban, válassza az EQSP32CE-t.
+
+00:00:20.533 --> 00:00:31.550
+Tegye a kosárba, és nyissa meg a kosarat.
+
+00:00:31.600 --> 00:00:34.250
+Egy darab van a kosárban.
+
+00:00:34.300 --> 00:00:44.883
+Válassza a „Postal Shipping | EU Warehouse” lehetőséget,
+majd kattintson a „Proceed to Checkout” gombra.
+
+00:00:44.933 --> 00:00:52.517
+Töltse ki a „Billing Details” részt. A
+videóban szereplő adatok kitaláltak.
+
+00:00:52.567 --> 00:01:05.683
+Fontos: az „Order notes” mezőbe írja be, hogy
+a 2 RS485 portos EQSP32RE változatot rendeli.
+
+00:01:05.733 --> 00:01:13.050
+Válassza ki a fizetési módot, küldje el a rendelést,
+és fizesse ki. A fizetést a videó nem mutatja.
+
+00:01:15.733 --> 00:01:23.217
+Ha megérkezett az EQSP32, kösse össze az USB-C csatlakozóját
+a számítógéppel adatátvitelre alkalmas USB-kábellel.
+
+00:01:23.267 --> 00:01:28.850
+A telepítéshez nincs szükség 24 V-os
+tápellátásra. Elég az USB-kábel.
+
+00:01:28.933 --> 00:01:36.350
+Nyissa meg a BuCo ESP32 oldalát Google Chrome-ban vagy
+Microsoft Edge-ben, és lépjen az „Install firmware” lapra.
+
+00:01:36.400 --> 00:01:43.650
+Olvassa végig a nyilatkozatot, és fogadja
+el. Csak ezután lehet telepíteni.
+
+00:01:43.700 --> 00:01:50.650
+Indítsa el a telepítést, válassza ki az EQSP32 soros
+USB-portját, és kattintson a „Connect” gombra.
+
+00:01:50.700 --> 00:02:00.450
+Kattintson az „Install BUCO ESP32”, majd a „Next” és az
+„Install” gombra. Az „Erase device” maradjon üresen.
+
+00:02:00.500 --> 00:02:10.883
+A telepítés néhány percig tart. Ne húzza ki a
+kábelt, és ez az ablak végig maradjon látható.
+
+00:02:10.933 --> 00:02:15.983
+A firmware telepítve van. Most kihúzhatja az USB-kábelt.
+
+00:02:18.667 --> 00:02:25.017
+Hogyan kell bekötni a BuCo ESP32-t? A „Wiring
+diagram” lap a válaszai alapján rajzolja meg.
+
+00:02:25.067 --> 00:02:29.417
+Példánk: vezetékes motorok (WT) 230 V AC tápellátással.
+
+00:02:29.467 --> 00:02:35.483
+A motorkábelek a mennyezetbe futnak,
+egyenként 4 motoros Motor Controllerekhez.
+
+00:02:35.533 --> 00:02:43.350
+Adja meg a zsaluziák és szintek számát. A rajzon
+elég egy Motor Controller, a többi bekötése azonos.
+
+00:02:43.400 --> 00:02:49.650
+Szélhez, naphoz, esőhöz és hőmérséklethez az
+oldal az animeo Compact Sensort választja.
+
+00:02:49.700 --> 00:02:56.850
+Írja be a projekt és a szerző nevét.
+
+00:02:56.900 --> 00:03:13.750
+A rajz minden kapcsot és kábelt megmutat,
+valamint a termékek listáját rendelési számokkal.
+
+00:03:13.800 --> 00:03:20.517
+Kattintson a „Print / save as PDF” gombra, és
+mentse el a rajzot. AutoCADhez DXF-fájl is van.
+
+00:03:20.600 --> 00:03:26.583
+A mentett fájlt közvetlenül a számítógépéről nyithatja meg.
+
+00:03:30.267 --> 00:03:33.683
+Mit jelentenek a rajz jelei?
+
+00:03:33.733 --> 00:03:38.383
+A 24 V DC tápegység látja el az
+EQSP32-t és az időjárás-érzékelőt.
+
+00:03:38.433 --> 00:03:45.450
+Az EQSP32 a BuCo ESP32-vel. Ehhez az EQSP32RE mindkét
+RS485 portja kell; az EQSP32CE-nek csak egy van.
+
+00:03:45.500 --> 00:03:51.550
+Az animeo Compact Sensor a tetőn méri a
+napot, a szelet, az esőt és a hőmérsékletet.
+
+00:03:51.600 --> 00:03:58.117
+A Motor Controller 4 motort kapcsol. A
+parancsokat a BuCo ESP32-től kapja az IB+ buszon.
+
+00:03:58.167 --> 00:04:04.383
+Hozzá tartoznak a zsaluziák motorjai, és
+mindegyikhez egy Smoove Uno WT nyomógomb.
+
+00:04:04.433 --> 00:04:11.850
+Az épületben: tápegység és EQSP32 az elosztóban, Motor
+Controller az álmennyezet felett, érzékelő a tetőn.
+
+00:04:11.900 --> 00:04:18.783
+A 230 V a tápegységhez és a Motor Controllerhez
+megy. Csak szakképzett villanyszerelő kötheti be!
+
+00:04:18.833 --> 00:04:26.117
+A 24 V DC az EQSP32-höz és az érzékelőhöz megy. Az érzékelő
+RS485-ön küldi az értékeket (485A és 485B kapocs).
+
+00:04:26.167 --> 00:04:32.183
+A CANH és CANL kapcsoktól az IB+ busz a
+Motor Controllerhez, majd a többihez vezet.
+
+00:04:32.233 --> 00:04:39.183
+Minden nyomógombnak és motornak saját
+kábele van a Motor Controllerhez.
+
+00:04:39.233 --> 00:04:46.883
+Ez egy kicsi, egyszerűsített rendszer volt. A valódi
+épületekben több Motor Controller van, azonos bekötéssel.
+
+00:04:49.667 --> 00:04:56.917
+A BuCo ESP32 kétféleképpen érhető el. Az első:
+csatlakozzon a „BuCo-ESP32” Wi-Fi-hálózathoz.
+
+00:04:56.967 --> 00:05:01.450
+Ezután nyissa meg a böngészőben a http://192.168.4.1 címet.
+
+00:05:01.500 --> 00:05:09.017
+A második: kösse az EQSP32-t hálózati kábellel egy
+routerhez. Annak DHCP-szervere IP-címet ad neki.
+
+00:05:09.067 --> 00:05:15.417
+Ezt a címet ismernie kell. A router a
+csatlakoztatott eszközök listájában mutatja.
+
+00:05:15.467 --> 00:05:20.717
+Vagy az IP-cím helyett írja be
+egyszerűen: http://buco-esp32.local/.
+
+00:05:20.800 --> 00:05:26.083
+A BuCo ESP32 jelentkezik. Az első
+indításkor válassza ki a nyelvet.
+
+00:05:26.133 --> 00:05:32.050
+Itt is olvassa el a nyilatkozatot, és fogadja el.
+
+00:05:32.100 --> 00:05:37.750
+Válassza ki, mit vezérel a BuCo ESP32.
+A videóban látott bekötésnél ez az IB+.
+
+00:05:37.800 --> 00:05:43.083
+A BuCo ESP32 működik. A Setup Wizard
+végigvezeti az alapbeállításokon.
+
+00:05:43.133 --> 00:05:51.383
+Most be kell állítani a BuCo ESP32-t az épületéhez. A
+kézikönyvek az oldalon, a „Documentation” alatt vannak.

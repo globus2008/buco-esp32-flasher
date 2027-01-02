@@ -1,0 +1,231 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.750
+Dieses Video knüpft an die vorigen an: Im EQSP32RE
+ist die Firmware, in BuCo ESP32 sind 13 Zonen.
+
+00:00:10.800 --> 00:00:14.483
+Wind-, Sonnen- und Zeitautomatik sind eingestellt.
+
+00:00:14.567 --> 00:00:23.117
+Der Benutzer möchte alle Geschäfte im Erdgeschoss, die
+Zonen Z10 bis Z13, mit einem Gruppentaster bedienen.
+
+00:00:23.167 --> 00:00:29.283
+Das ermöglicht eine Area: eine Gruppe
+von Zonen mit gemeinsamer Bedienung.
+
+00:00:29.367 --> 00:00:35.117
+Behalten Sie die voreingestellte „All Zones“
+und fügen Sie eine weitere Area hinzu.
+
+00:00:35.167 --> 00:00:46.383
+Benennen Sie sie und haken Sie die Zonen Z10 bis Z13 an.
+
+00:00:46.433 --> 00:00:50.483
+Speichern Sie die Änderung mit Save.
+
+00:00:53.167 --> 00:01:01.283
+Die Geschäfte werden auf zwei Arten bedient: mit einem
+verdrahteten Taster an der Wand und mit dem Handy.
+
+00:01:01.367 --> 00:01:11.417
+Wir beginnen mit dem Taster. Weisen Sie
+DIO11 die Area Shops und den Befehl Up zu.
+
+00:01:11.467 --> 00:01:17.983
+DIO12 erhält dieselbe Area und den Befehl Down.
+
+00:01:18.033 --> 00:01:25.417
+DIO9 und DIO10 bleiben für den Taster
+des ganzen Gebäudes voreingestellt.
+
+00:01:25.500 --> 00:01:34.517
+Den Anschluss finden Sie im Tab
+„Wiring diagram“ auf dieser Seite.
+
+00:01:34.567 --> 00:01:44.750
+Unsere Installation: die M13 mit ihrer Supply Box und zwei
+Gruppentaster, einer für das ganze Gebäude, einer für die Geschäfte.
+
+00:01:44.800 --> 00:01:57.650
+Die Zeichnung zeigt den Taster des ganzen Gebäudes an DIO9 und DIO10.
+Schließen Sie den der Geschäfte genauso an DIO11 und DIO12 an.
+
+00:02:00.333 --> 00:02:09.117
+Nun das Handy. Der Inhaber der Geschäfte erhält
+ein eigenes Konto, um nur seinen Teil zu bedienen.
+
+00:02:09.167 --> 00:02:14.917
+Im Gebäude genügt ein Handy im selben Netzwerk.
+
+00:02:14.967 --> 00:02:24.383
+Von anderswo braucht man Internet und einen gesicherten
+VPN-Zugang. Ihn richtet der Netzwerkadministrator ein.
+
+00:02:24.433 --> 00:02:34.917
+Es gibt kein Cloud-Konto. Die Sicherheit liegt ganz beim
+Gebäudeeigentümer, in Zeiten von Hackerangriffen ein großer Vorteil.
+
+00:02:35.000 --> 00:02:49.983
+Legen Sie zuerst das Konto des Administrators an.
+
+00:02:50.033 --> 00:02:57.550
+Der Administrator darf immer alle Funktionen
+nutzen. Dieses Konto lässt sich nicht einschränken.
+
+00:02:57.600 --> 00:03:03.650
+Schalten Sie dann User Management ein.
+Ab jetzt muss sich jeder anmelden.
+
+00:03:03.700 --> 00:03:13.350
+Ohne E-Mail lässt sich ein vergessenes Passwort nicht zurücksetzen.
+Diese wichtige Absicherung richten wir im nächsten Schritt ein.
+
+00:03:13.400 --> 00:03:25.183
+Fügen Sie ein Konto für den Inhaber der
+Geschäfte mit der Rolle User hinzu.
+
+00:03:25.233 --> 00:03:36.450
+Geben Sie dem Konto Zugriff auf die
+Zonen Z10 bis Z13 und die Area Shops.
+
+00:03:36.500 --> 00:03:47.483
+Lassen Sie im Tab Functions die Betriebsfunktionen erlaubt.
+Sicherheitsfunktionen wie Wind bleiben für dieses Konto gesperrt.
+
+00:03:47.533 --> 00:03:51.450
+Klicken Sie nun auf „Configure Email Notification“.
+
+00:03:51.533 --> 00:03:59.017
+Schalten Sie die Benachrichtigung ein und geben Sie Ihre
+Adresse ein. BuCo ESP32 meldet dorthin auch Störungen.
+
+00:03:59.067 --> 00:04:10.217
+Geben Sie den Mailserver und die Zugangsdaten
+ein. Sie erhalten sie von Ihrem E-Mail-Anbieter.
+
+00:04:10.267 --> 00:04:18.217
+Testen Sie es mit SEND TEST EMAIL. Das
+Gerät braucht dafür Internetzugang.
+
+00:04:18.267 --> 00:04:22.383
+Ist die E-Mail angekommen, speichern Sie mit Save.
+
+00:04:25.067 --> 00:04:31.217
+Testen wir das Konto des Inhabers auf einem Handy.
+
+00:04:31.267 --> 00:04:35.483
+Der Inhaber sieht nur die eigenen Zonen Z10 bis Z13.
+
+00:04:35.533 --> 00:04:41.817
+Im Menü fehlen die Settings, so lässt
+sich nichts versehentlich verstellen.
+
+00:04:41.867 --> 00:04:53.850
+In Area Control senkt ein Fingertipp
+die Jalousien aller Geschäfte.
+
+00:04:53.900 --> 00:05:03.350
+Und ein Fingertipp hebt sie wieder.
+
+00:05:03.400 --> 00:05:12.683
+Auf der Seite My Zones darf der Inhaber die erlaubten Funktionen
+der eigenen Zonen aus- und einschalten, hier die Sonne.
+
+00:05:12.733 --> 00:05:18.783
+Der Windschutz ist nicht aufgeführt, der
+Inhaber kann ihn also nicht ausschalten.
+
+00:05:18.833 --> 00:05:25.183
+Jede Änderung steht mit dem Namen im
+Event log. Nun melden wir uns ab.
+
+00:05:27.867 --> 00:05:43.083
+Wieder als Administrator angemeldet,
+speichern Sie eine Sicherung in BuCo ESP32.
+
+00:05:43.133 --> 00:05:48.550
+Kopieren Sie sie dann auf Ihren
+Computer, also außerhalb des Geräts.
+
+00:05:48.600 --> 00:05:56.317
+Konten und Passwörter sind aus Sicherheitsgründen
+nicht in der Sicherung. Sie bleiben im Gerät.
+
+00:05:56.400 --> 00:06:04.683
+BuCo ESP32 erstellt auch die Bedienungsanleitung
+für den Benutzer. Geben Sie den Projektnamen ein.
+
+00:06:04.733 --> 00:06:11.017
+Sie beschreibt nur die hier genutzten Funktionen,
+mit den von Ihnen eingestellten Werten.
+
+00:06:11.067 --> 00:06:16.283
+Drucken oder als PDF speichern und dem Benutzer übergeben.
+
+00:06:16.367 --> 00:06:24.617
+Dieselbe Anleitung entsteht im Tab „User manual“ auf
+dieser Seite. Fügen Sie die Datei mit der Sicherung ein.
+
+00:06:24.667 --> 00:06:30.317
+Hier enthält sie auch Bilder. Die
+Datei bleibt auf Ihrem Computer.
+
+00:06:30.367 --> 00:06:39.683
+Darunter gibt es auch die allgemeine Anleitung. Sie beschreibt
+alle Funktionen, aber ohne die Werte Ihrer Installation.
+
+00:06:42.367 --> 00:06:48.717
+Die Einstellungen sind fertig. Prüfen Sie nun,
+ob alle Funktionen wie gewünscht reagieren.
+
+00:06:48.767 --> 00:06:57.183
+Test Mode spielt einen Tag schneller ab: Er dauert
+24 Minuten. Verkürzen Sie auch die Verzögerungen.
+
+00:06:57.233 --> 00:07:02.883
+Laden Sie das Wetter Ihres Ortes.
+Die simulierten Sensoren folgen ihm.
+
+00:07:02.933 --> 00:07:09.650
+Wählen Sie einen sonnigen Tag. Wir beginnen am
+Vorabend, um auch den Sonnenuntergang zu sehen.
+
+00:07:09.700 --> 00:07:17.050
+Der Test bewegt die echten Jalousien. Achten Sie
+darauf, dass nichts im Weg ist, und starten Sie ihn.
+
+00:07:17.133 --> 00:07:32.050
+Sonnenuntergang: Die Jalousien der Büros und der
+Gebäudeverwaltung fahren herunter. Die Geschäfte bleiben offen.
+
+00:07:32.100 --> 00:07:43.750
+Sonnenaufgang: Die Büros fahren hoch. In
+Zone Z9 öffnen sich nur die Lamellen.
+
+00:07:43.800 --> 00:07:52.683
+Die Sonne scheint auf die Ostseite. Nach der
+Verzögerung fahren nur die besonnten Zonen herunter.
+
+00:07:52.733 --> 00:08:02.683
+Die Sonne wandert nach Süden. Die
+östlichen Zonen öffnen sich wieder.
+
+00:08:02.733 --> 00:08:20.183
+Am Nachmittag ist die Westseite an der Reihe, Z4 und Z10.
+
+00:08:20.233 --> 00:08:32.650
+Am Abend übernimmt wieder der Timer.
+
+00:08:32.700 --> 00:08:39.283
+Jede Aktion steht in Log - Event, mit der
+simulierten Zeit und der Quelle Test.
+
+00:08:39.333 --> 00:08:47.383
+Beenden Sie den Test mit Stop Test Mode.
+Genauso können Sie einen windigen Tag testen.
+
+00:08:47.467 --> 00:08:53.817
+Verlief der Test wie gewünscht, ist
+die Installation abgeschlossen.

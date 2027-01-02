@@ -1,0 +1,218 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.650
+Administratívne a obchodné centrum s tromi
+podlažiami. Okná budú mať vonkajšie žalúzie.
+
+00:00:09.700 --> 00:00:15.817
+Zadanie: centrálne ovládanie, ochrana
+proti vetru, slnečná a časová automatika.
+
+00:00:15.867 --> 00:00:20.650
+V miestnostiach sa budú žalúzie
+ovládať aj tlačidlami, po skupinách.
+
+00:00:20.700 --> 00:00:26.950
+Porovnajte pohľady s pôdorysom a určte, ktorá fasáda je ktorá.
+
+00:00:27.000 --> 00:00:32.883
+Vyznačte si v pôdoryse sever. Pre
+rozdelenie budovy do zón je zásadný.
+
+00:00:35.567 --> 00:00:43.517
+Najskôr vyznačte každý motor. Na 1. podlaží
+ich je 29, na 2. a 3. podlaží po 107.
+
+00:00:43.567 --> 00:00:50.850
+Zóna je skupina žalúzií, ktoré sa majú správať
+rovnako. Kde sa niečo líši, začína nová zóna.
+
+00:00:50.900 --> 00:00:58.850
+Na každú fasádu svieti slnko v inom čase.
+Každá fasáda je preto samostatná zóna.
+
+00:00:58.900 --> 00:01:06.150
+Vystupujúca časť tieni svojmu okoliu. Miesta
+s výrazne iným tieňom patria do inej zóny.
+
+00:01:06.200 --> 00:01:12.917
+Tu je tieň malý. Z1 a Z8 sú oddelené
+hlavne pre odlišnú prevádzku miestností.
+
+00:01:12.967 --> 00:01:20.550
+Na 1. podlaží sú žalúzie vyššie a idú
+inak dlho. Potrebujú vlastné zóny.
+
+00:01:20.600 --> 00:01:27.317
+Obchod potrebuje iné nastavenie než
+kancelárie. Aj to je dôvod na inú zónu.
+
+00:01:27.367 --> 00:01:34.017
+Rôzne výrobky, napríklad žalúzie, screeny
+a markízy, nikdy nedávajte do jednej zóny.
+
+00:01:34.067 --> 00:01:40.417
+Pri vysokých budovách fúka hore silnejšie.
+Fasádu rozdeľte aj podľa výšky.
+
+00:01:40.467 --> 00:01:46.650
+Iný používateľ alebo firma chce vlastné
+nastavenie, a teda aj vlastné zóny.
+
+00:01:46.700 --> 00:01:52.117
+Výsledkom je 13 zón. BuCo ESP32 ich vie až 32.
+
+00:01:54.800 --> 00:02:00.517
+Teraz pridajte Motor Controllery.
+Umiestnite ich blízko motorov.
+
+00:02:00.567 --> 00:02:06.917
+Toto sa za značkami skrýva: jedna
+verzia ovláda až 4 motory, menšia 2.
+
+00:02:06.967 --> 00:02:11.150
+Každý motor má k Motor Controlleru vlastný kábel.
+
+00:02:11.200 --> 00:02:18.450
+Potom tlačidlá a ich káble. Jedno ovláda aj
+celú skupinu cez viac Motor Controllerov.
+
+00:02:18.500 --> 00:02:24.850
+Pri skupinovom tlačidle prepojte medzi
+Motor Controllermi svorky hore a dole.
+
+00:02:24.900 --> 00:02:31.483
+Sú Motor Controllery prepojené zbernicou?
+Potom C vedie k tlačidlu len z jedného z nich.
+
+00:02:31.533 --> 00:02:38.283
+Pri samostatných Motor Controlleroch bez zbernice
+je to inak: tam musí byť C pripojené ku každému.
+
+00:02:38.333 --> 00:02:43.717
+Celá budova: 243 motorov, 67 Motor
+Controllerov a 23 tlačidiel.
+
+00:02:46.400 --> 00:02:53.050
+Každý Motor Controller má dvojdielny štítok.
+Na oboch dieloch je rovnaké jedinečné ID.
+
+00:02:53.100 --> 00:02:59.150
+Odtrhnite väčší diel s čiarovým kódom.
+Druhý zostane viditeľný na prístroji.
+
+00:02:59.200 --> 00:03:04.250
+Nalepte ho do pôdorysu na miesto, kde Motor Controller je.
+
+00:03:04.300 --> 00:03:11.350
+Pri oživení hneď uvidíte, ktoré ID patrí do
+ktorej zóny. Nikto ich nemusí hľadať po budove.
+
+00:03:14.033 --> 00:03:19.617
+Zbernica IB+ prepojí Motor
+Controllery v línii, jeden za druhým.
+
+00:03:19.667 --> 00:03:24.383
+Podlažia sa pripoja na spoločné stúpacie vedenie.
+
+00:03:24.433 --> 00:03:31.083
+Zbernica nesmie tvoriť kruh. Unesie 100
+Motor Controllerov a 1000 m, tu ich je 67.
+
+00:03:31.133 --> 00:03:37.183
+Zapojte vždy všetky 4 vodiče: C, Up, Down
+a Data. Budete ich potrebovať na testy.
+
+00:03:37.233 --> 00:03:41.950
+Zbernicu veďte aspoň 10 cm od vodičov 230 V.
+
+00:03:42.000 --> 00:03:48.283
+V rozvádzači je EQSP32 s BuCo ESP32,
+jeho zdroj 24 V a pripojenie k sieti.
+
+00:03:48.333 --> 00:03:54.383
+Na streche je meteostanica M13. Značku
+N na jej pätke natočte na sever.
+
+00:03:54.433 --> 00:04:00.617
+M13 napája Supply Box z rovnakej sady.
+Zbernica snímačov vedie priamo do EQSP32.
+
+00:04:00.667 --> 00:04:06.383
+Zbernica IB+ ide z EQSP32 do Supply
+Boxu a ďalej k Motor Controllerom.
+
+00:04:06.433 --> 00:04:12.917
+Oba káble zo strechy majú prepäťovú
+ochranu. Svorky nájdete v návode k M13.
+
+00:04:12.967 --> 00:04:18.350
+A takto vyzerá celý systém v jednej schéme.
+
+00:04:21.033 --> 00:04:28.517
+Zo skúsenosti má 90 % inštalácií nejakú chybu v
+kabeláži. Testujte hneď od prvého Motor Controllera.
+
+00:04:28.567 --> 00:04:34.383
+Na konektore IB+ spojte krátko drôtikom
+C a Up: všetky žalúzie idú hore.
+
+00:04:34.433 --> 00:04:37.917
+C a Down: všetky žalúzie idú dole.
+
+00:04:37.967 --> 00:04:42.617
+Robte to len na konektore zbernice
+IB+, nikdy na svorkách 230 V!
+
+00:04:42.667 --> 00:04:49.683
+Ide motor opačne? Vypnite napájanie
+a prehoďte jeho vodiče hore a dole.
+
+00:04:49.733 --> 00:04:56.517
+Tlačidlá pripojte až po tomto teste.
+Obrátene zapojené tlačidlo by chybu zakrylo.
+
+00:04:56.567 --> 00:05:03.750
+Test opakujte po každom dokončenom úseku. Keď
+časť nereaguje, hľadajte na jej začiatku.
+
+00:05:03.833 --> 00:05:10.417
+Drôtik nepreverí vodič Data. Na to má
+BuCo ESP32 funkciu „Test Bus Wires“.
+
+00:05:10.467 --> 00:05:17.183
+Kliknite na „Start Test“. Test beží, kým
+ho neukončíte, takže môžete prejsť budovu.
+
+00:05:17.267 --> 00:05:23.550
+Blikajú s pauzami kontrolky všetkých Motor
+Controllerov? Zbernica je zapojená správne.
+
+00:05:23.600 --> 00:05:29.350
+Bliká len časť? Pred tou, ktorá nereaguje, je prerušený vodič.
+
+00:05:29.400 --> 00:05:36.417
+Nebliká nič? Bývajú prehodené vodiče C a Data.
+Stačí jedno miesto a stojí celá zbernica.
+
+00:05:36.467 --> 00:05:45.350
+Potom zbernicu pripájajte po úsekoch od prvého Motor
+Controllera. Kde blikanie skončí, tam je chyba.
+
+00:05:45.467 --> 00:05:48.617
+Na konci kliknite na „Stop Test“.
+
+00:05:48.700 --> 00:05:58.383
+Záverečný test je na stránke „Test
+Zones“. Zvoľte „Whole Installation“.
+
+00:05:58.467 --> 00:06:05.417
+Krok 1 pošle všetky žalúzie dole, krok 2
+hore. Prejdite budovu a skontrolujte každú.
+
+00:06:05.467 --> 00:06:10.717
+Vždy dokončite krokom 3, inak zostanú tlačidlá zamknuté.
+
+00:06:10.767 --> 00:06:17.583
+Kabeláž je v poriadku. Inštalácia je pripravená na
+softvérové nastavenie, ktoré ukáže ďalšie video.

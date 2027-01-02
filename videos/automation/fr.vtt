@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+Cette vidéo fait suite aux précédentes : l’EQSP32RE
+a son firmware et BuCo ESP32 compte 13 zones.
+
+00:00:09.767 --> 00:00:17.950
+Il est plus facile de gérer de nombreuses zones quand chacune a
+ses propriétés. Les fonctions en préremplissent leurs valeurs.
+
+00:00:18.000 --> 00:00:24.417
+Créez les orientations des zones. Les huit
+directions sont ajoutées en une seule fois.
+
+00:00:24.467 --> 00:00:36.050
+Ajoutez les étages 1, 2 et 3.
+
+00:00:36.133 --> 00:00:44.383
+Cochez l’orientation et l’étage de chaque zone. Le plan donne
+l’orientation : la direction vers laquelle la façade est tournée.
+
+00:00:44.433 --> 00:00:48.817
+Une zone peut couvrir plusieurs étages, comme celle-ci.
+
+00:00:48.867 --> 00:01:06.150
+Continuez de la même façon avec les autres zones.
+
+00:01:08.833 --> 00:01:18.150
+Sélectionnez la station météo M13 et enregistrez.
+
+00:01:18.233 --> 00:01:27.250
+La M13 a 8 capteurs de soleil. Montée selon sa notice, repère N vers
+le nord, le capteur 1 regarde le nord, le capteur 2 le nord-est, etc.
+
+00:01:27.300 --> 00:01:33.183
+La direction figure dans le nom du
+capteur, par exemple M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+Sur le mât du toit se trouvent un capteur de vent et une girouette.
+Activez Wind et Wind Direction. L’unique capteur est affecté tout seul.
+
+00:01:44.867 --> 00:01:52.683
+Choisissez le seuil de vent selon les recommandations
+du fabricant, l’emplacement et la taille du store.
+
+00:01:52.733 --> 00:02:01.550
+Les temporisations peuvent varier par zone, pour éviter que tous les
+moteurs démarrent ensemble. Pour le vent, gardez On delay court.
+
+00:02:01.600 --> 00:02:08.950
+Le vent qui souffle contre la façade
+a son propre seuil, plus bas.
+
+00:02:09.000 --> 00:02:14.650
+L’angle de protection est déjà prérempli,
+car l’orientation de la zone est définie.
+
+00:02:14.733 --> 00:02:22.250
+L’azimut est l’angle depuis le nord, dans le sens
+horaire : nord 0°, est 90°, sud 180°, ouest 270°.
+
+00:02:22.300 --> 00:02:29.250
+La façade de Z1 est tournée vers l’est, soit 90°.
+On ajoute 80° de chaque côté : de 10° à 170°.
+
+00:02:29.300 --> 00:02:43.083
+Le vent venant de ce secteur a le seuil le plus bas. Pour
+toutes les autres directions, le seuil général s’applique.
+
+00:02:43.133 --> 00:02:50.983
+Pour une façade nord, l’angle passe par le nord ; le
+début est donc plus grand que la fin : de 280° à 80°.
+
+00:02:51.067 --> 00:02:59.950
+Ici, vous réglez l’action par vent fort. Vous garderez sans doute
+la valeur par défaut : le store remonte à l’abri dans son caisson.
+
+00:03:00.000 --> 00:03:16.483
+Réglez les autres zones par copie. L’angle de protection n’est
+pas copié : chaque zone reçoit le sien selon son orientation.
+
+00:03:16.533 --> 00:03:27.750
+La zone Z3 au nord a de 280° à 80°.
+
+00:03:30.433 --> 00:03:36.717
+Activez l’automatisme soleil.
+
+00:03:36.767 --> 00:03:45.250
+Pour profiter du soleil en hiver, nous bloquons l’automatisme
+soleil d’octobre à mars. Il fonctionne d’avril à septembre.
+
+00:03:45.300 --> 00:03:50.117
+La zone est tournée vers l’est :
+choisissez donc le capteur marqué E.
+
+00:03:50.167 --> 00:04:09.650
+Dans chaque zone, choisissez le capteur selon son orientation.
+
+00:04:09.700 --> 00:04:14.850
+Ici, vous pouvez garder les valeurs par défaut.
+
+00:04:14.900 --> 00:04:23.850
+Choisissez l’action du store au soleil. Sun Tracking oriente les
+lames dans la journée selon l’azimut du soleil, la date et l’heure.
+
+00:04:23.900 --> 00:04:28.850
+L’orientation est déjà préremplie
+d’après les propriétés de la zone.
+
+00:04:28.900 --> 00:04:37.950
+Sun Tracking exige un temps d’orientation, Start Delay Time et
+Backslash très précis. La position fixe 100 % et 45° peut suffire.
+
+00:04:38.000 --> 00:04:47.017
+Quand le soleil disparaît, les stores remontent. Standard Position
+se modifie dans les réglages ; par défaut, c’est 0 % et 0°.
+
+00:04:47.067 --> 00:04:51.850
+Cette plage est aussi préremplie selon l’orientation.
+
+00:04:51.933 --> 00:05:06.283
+Le soleil n’atteint les fenêtres que depuis ce secteur : orientation
+de la façade moins 80° et plus 80°. Sinon, les stores restent ouverts.
+
+00:05:06.367 --> 00:05:09.850
+Vous pouvez laisser Elevation Angle tel quel.
+
+00:05:09.900 --> 00:05:18.083
+Si vous disposez d’une maquette 3D du bâtiment, vous pouvez
+activer Shadow Management. Une vidéo séparée traite ce sujet.
+
+00:05:20.767 --> 00:05:36.383
+Copiez les réglages du soleil vers les autres zones. Les
+capteurs choisis et les angles de chaque façade restent.
+
+00:05:36.433 --> 00:05:49.517
+La zone Z4 a son propre capteur et sa propre plage.
+
+00:05:49.567 --> 00:05:53.683
+Pour finir, enregistrez tout.
+
+00:05:53.767 --> 00:06:00.050
+Le vent et le soleil sont réglés. La prochaine
+vidéo présente d’autres fonctions automatiques.

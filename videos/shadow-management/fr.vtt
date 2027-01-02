@@ -1,0 +1,210 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.517
+Shadow Management laisse les stores ouverts tant que leurs
+fenêtres sont à l’ombre. Cette vidéo montre comment le régler.
+
+00:00:10.567 --> 00:00:18.217
+Sur la page de BuCo ESP32, ouvrez « Building model » et
+choisissez le fichier IFC. Il reste dans votre ordinateur.
+
+00:00:18.267 --> 00:00:25.150
+La page trouve elle-même les fenêtres.
+Faites glisser pour tourner le bâtiment.
+
+00:00:25.200 --> 00:00:34.183
+Laissez de côté ce qui n’a pas de stores : ici
+le sous-sol le plus bas, le toit et l’acrotère.
+
+00:00:34.233 --> 00:00:40.950
+Il reste 640 moteurs. C’est une estimation : vérifiez
+les types de fenêtres et les limites de taille.
+
+00:00:41.000 --> 00:00:52.917
+Choisissez un jour et lancez-le. Les fenêtres
+jaunes sont au soleil, les vertes à l’ombre.
+
+00:00:55.600 --> 00:01:02.617
+Vérifiez la position et le nord sur la carte, puis
+confirmez. La carte n’est pas montrée dans cette vidéo.
+
+00:01:02.667 --> 00:01:09.417
+Chargez ensuite les bâtiments voisins depuis
+OpenStreetMap. Corrigez les hauteurs estimées.
+
+00:01:09.467 --> 00:01:30.550
+Les voisins font aussi de l’ombre, surtout
+en hiver, quand le soleil est bas.
+
+00:01:30.600 --> 00:01:38.217
+Laissez maintenant la page proposer les zones.
+BuCo ESP32 en a jusqu’à 32 ; nous en utilisons 16.
+
+00:01:38.267 --> 00:01:46.683
+Chaque couleur est une zone : des fenêtres de
+même orientation avec une ombre semblable.
+
+00:01:46.733 --> 00:01:54.650
+Choisissez une zone pour voir toute son année. Jaune
+: le soleil atteint au moins une de ses fenêtres.
+
+00:01:54.700 --> 00:02:01.817
+Vous pouvez renommer, réunir ou diviser les zones.
+Choisissez le produit et approuvez les zones.
+
+00:02:01.900 --> 00:02:09.583
+« Facade views (PDF) » met les zones sur papier. Dans
+la fenêtre d’impression, choisissez Enregistrer en PDF.
+
+00:02:09.667 --> 00:02:15.717
+Le document montre chaque façade avec ses
+fenêtres et le nombre de moteurs par étage.
+
+00:02:15.767 --> 00:02:23.717
+Le numéro dans une fenêtre est sa zone. Sur le chantier,
+divisez le bâtiment en zones d’après ces numéros.
+
+00:02:23.767 --> 00:02:29.950
+La vidéo « Mise en service » montre comment
+faire. Le lien se trouve sous cette vidéo.
+
+00:02:32.633 --> 00:02:38.283
+Ensuite, l’onglet « Wiring diagram ».
+Le dessin change après chaque réponse.
+
+00:02:38.333 --> 00:02:45.650
+Moteurs 230 V AC, Motor Controllers au-dessus
+du faux plafond, quatre moteurs sur chacun.
+
+00:02:45.700 --> 00:02:53.417
+Saisissez le nombre de moteurs : 640. Avec une réserve,
+cela fait 176 contrôleurs. Le bâtiment a plusieurs étages.
+
+00:02:53.467 --> 00:02:59.183
+Un bus IB+ accepte 100 contrôleurs. La
+page ajoute donc un IB/IB+ Repeater.
+
+00:02:59.233 --> 00:03:05.183
+Cochez « Wind direction » : la station météo M13 est utilisée.
+
+00:03:05.233 --> 00:03:11.717
+Quatre capteurs de vent : un dans le M13,
+trois Soliris sur les entrées de BuCo ESP32.
+
+00:03:11.767 --> 00:03:16.350
+Ajoutez la protection contre les
+surtensions de la station météo.
+
+00:03:16.400 --> 00:03:34.117
+Zoomez pour voir chaque borne. La liste des pièces est
+en bas. Le dessin montre une partie type du système.
+
+00:03:34.167 --> 00:03:40.117
+Enregistrez le dessin pour AutoCAD,
+imprimez-le ou enregistrez-le en PDF.
+
+00:03:40.167 --> 00:03:46.750
+« Share link » copie un lien vers ce dessin.
+Envoyez-le à un collègue ou au client.
+
+00:03:46.833 --> 00:03:52.650
+Le lien ouvre le même dessin avec toutes
+les réponses, prêt à être poursuivi.
+
+00:03:52.733 --> 00:03:58.617
+« Settings file for BuCo ESP32 » réunit le
+bâtiment et le câblage dans un seul fichier.
+
+00:03:58.667 --> 00:04:07.250
+La fenêtre indique aussi ce qu’il reste à
+faire sur place. Enregistrez le fichier.
+
+00:04:09.933 --> 00:04:16.283
+Voici BuCo ESP32 avant l’import. Nous utilisons
+sa version PC ; l’appareil a les mêmes pages.
+
+00:04:16.333 --> 00:04:24.150
+Ouvrez Settings - Options - Load/Save, onglet
+Computer, et appuyez sur « Copy from computer ».
+
+00:04:24.200 --> 00:04:30.550
+Lisez ce qui sera remplacé et confirmez. Le fichier
+est maintenant enregistré comme sauvegarde.
+
+00:04:30.600 --> 00:04:37.517
+Revenez à Backups et appuyez sur Load. BuCo ESP32 redémarre.
+
+00:04:37.567 --> 00:04:42.283
+Les 16 zones sont là, avec leurs
+noms, capteurs et données d’ombre.
+
+00:04:42.333 --> 00:04:51.150
+Aucune fonction n’est encore activée.
+Ouvrez Comfort - Sun et activez Sun.
+
+00:04:51.200 --> 00:04:57.783
+Sun ON indique où vont les stores quand le
+soleil arrive : 100 % en bas, lames à 45 degrés.
+
+00:04:57.833 --> 00:05:04.650
+Sun OFF indique ce qui se passe quand le soleil part.
+Avec Standard Position, les stores se rouvrent.
+
+00:05:04.700 --> 00:05:10.883
+L’écran Shadow Management montre quand le
+soleil atteint cette zone aujourd’hui.
+
+00:05:10.933 --> 00:05:20.350
+Faites de même dans chaque zone.
+
+00:05:20.400 --> 00:05:23.050
+Appuyez ensuite sur Save.
+
+00:05:23.100 --> 00:05:32.750
+Test Mode joue une journée en accéléré. Sur un
+vrai appareil, il déplace les vrais produits.
+
+00:05:32.800 --> 00:05:37.817
+Chargez la météo de votre lieu.
+Les capteurs simulés la suivent.
+
+00:05:37.867 --> 00:05:44.450
+Choisissez le jour et l’heure de départ. Nous prenons
+un 21 mars ensoleillé, dès 6 heures du matin.
+
+00:05:47.133 --> 00:05:52.317
+Lancez le test. À gauche la maquette
+du bâtiment, à droite BuCo ESP32.
+
+00:05:52.367 --> 00:05:59.850
+Les deux montrent la même heure. Pour la vidéo, nous avons
+réglé l’heure à gauche ; les pages ne sont pas reliées.
+
+00:05:59.900 --> 00:06:07.950
+Le soleil se lève et atteint d’abord le côté est.
+Il est encore faible, alors BuCo ESP32 attend.
+
+00:06:08.000 --> 00:06:21.083
+Il fait maintenant assez clair. Après la
+temporisation, seules les zones au soleil se ferment.
+
+00:06:21.133 --> 00:06:39.850
+Un capteur solaire ne voit pas l’ombre sur la façade.
+Shadow Management la connaît et laisse ces zones ouvertes.
+
+00:06:39.900 --> 00:06:56.717
+Le soleil avance. Les zones maintenant à l’ombre se rouvrent.
+
+00:06:56.767 --> 00:07:17.350
+L’après-midi, c’est le côté ouest qui a le soleil.
+
+00:07:17.400 --> 00:07:34.817
+Le soleil se couche et les dernières zones s’ouvrent.
+
+00:07:34.867 --> 00:07:40.917
+Chaque zone a suivi son propre soleil, avec
+une seule station météo pour tout le bâtiment.
+
+00:07:40.967 --> 00:07:49.917
+Sur place : vérifiez les produits, saisissez les temps de course,
+affectez les moteurs aux zones, activez Wind et ses limites.

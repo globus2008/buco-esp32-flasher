@@ -1,0 +1,217 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.650
+Administrativní a obchodní centrum se třemi
+podlažími. Okna budou mít venkovní žaluzie.
+
+00:00:09.700 --> 00:00:15.817
+Zadání: centrální ovládání, ochrana proti
+větru, sluneční a časová automatika.
+
+00:00:15.867 --> 00:00:20.650
+V místnostech se budou žaluzie
+ovládat také tlačítky, po skupinách.
+
+00:00:20.700 --> 00:00:26.950
+Porovnejte pohledy s půdorysem a
+určete, která fasáda je která.
+
+00:00:27.000 --> 00:00:32.883
+Vyznačte si v půdorysu sever. Pro
+rozdělení budovy do zón je zásadní.
+
+00:00:35.567 --> 00:00:43.517
+Nejdříve vyznačte každý motor. V 1.NP
+jich je 29, ve 2. a 3.NP po 107.
+
+00:00:43.567 --> 00:00:50.850
+Zóna je skupina žaluzií, které se mají chovat
+stejně. Kde se něco liší, začíná nová zóna.
+
+00:00:50.900 --> 00:00:58.850
+Na každou fasádu svítí slunce v jinou dobu.
+Každá fasáda je proto samostatná zóna.
+
+00:00:58.900 --> 00:01:06.150
+Vystupující část stíní svému okolí. Místa
+s výrazně jiným stínem patří do jiné zóny.
+
+00:01:06.200 --> 00:01:12.917
+Tady je stín malý. Z1 a Z8 jsou oddělené
+hlavně kvůli odlišnému provozu místností.
+
+00:01:12.967 --> 00:01:20.550
+V 1.NP jsou žaluzie vyšší a jedou
+jinak dlouho. Potřebují vlastní zóny.
+
+00:01:20.600 --> 00:01:27.317
+Obchod potřebuje jiné nastavení než
+kanceláře. I to je důvod pro jinou zónu.
+
+00:01:27.367 --> 00:01:34.017
+Různé výrobky, například žaluzie, screeny
+a markýzy, nikdy nedávejte do jedné zóny.
+
+00:01:34.067 --> 00:01:40.417
+U vysokých budov fouká nahoře silněji.
+Fasádu rozdělte i podle výšky.
+
+00:01:40.467 --> 00:01:46.650
+Jiný uživatel nebo firma chce vlastní
+nastavení, a tedy i vlastní zóny.
+
+00:01:46.700 --> 00:01:52.117
+Výsledkem je 13 zón. BuCo ESP32 jich umí až 32.
+
+00:01:54.800 --> 00:02:00.517
+Teď přidejte Motor Controllery. Umístěte je blízko motorů.
+
+00:02:00.567 --> 00:02:06.917
+Tohle se za značkami skrývá: jedna verze
+ovládá až 4 motory, menší verze 2.
+
+00:02:06.967 --> 00:02:11.150
+Každý motor má k Motor Controlleru vlastní kabel.
+
+00:02:11.200 --> 00:02:18.450
+Potom tlačítka a jejich kabely. Jedno ovládá
+i celou skupinu přes více Motor Controllerů.
+
+00:02:18.500 --> 00:02:24.850
+U skupinového tlačítka propojte mezi
+Motor Controllery svorky nahoru a dolů.
+
+00:02:24.900 --> 00:02:31.483
+Jsou Motor Controllery propojené sběrnicí?
+Pak C vede k tlačítku jen z jednoho z nich.
+
+00:02:31.533 --> 00:02:38.283
+U samostatných Motor Controllerů bez sběrnice je
+to jinak: tam musí být C připojené ke každému.
+
+00:02:38.333 --> 00:02:43.717
+Celá budova: 243 motorů, 67 Motor Controllerů a 23 tlačítek.
+
+00:02:46.400 --> 00:02:53.050
+Každý Motor Controller má dvoudílný štítek.
+Na obou dílech je stejné jedinečné ID.
+
+00:02:53.100 --> 00:02:59.150
+Odtrhněte větší díl s čárovým kódem.
+Druhý zůstane viditelný na přístroji.
+
+00:02:59.200 --> 00:03:04.250
+Nalepte ho do půdorysu na místo, kde Motor Controller je.
+
+00:03:04.300 --> 00:03:11.350
+Při oživení hned uvidíte, které ID patří do
+které zóny. Nikdo je nemusí hledat po budově.
+
+00:03:14.033 --> 00:03:19.617
+Sběrnice IB+ propojí Motor
+Controllery v linii, jeden za druhým.
+
+00:03:19.667 --> 00:03:24.383
+Podlaží se připojí na společné stoupací vedení.
+
+00:03:24.433 --> 00:03:31.083
+Sběrnice nesmí tvořit kruh. Unese 100 Motor
+Controllerů a 1000 m, tady jich je 67.
+
+00:03:31.133 --> 00:03:37.183
+Zapojte vždy všechny 4 vodiče: C, Up, Down
+a Data. Budete je potřebovat k testům.
+
+00:03:37.233 --> 00:03:41.950
+Sběrnici veďte alespoň 10 cm od vodičů 230 V.
+
+00:03:42.000 --> 00:03:48.283
+V rozvaděči je EQSP32 s BuCo ESP32,
+jeho zdroj 24 V a připojení k síti.
+
+00:03:48.333 --> 00:03:54.383
+Na střeše je meteostanice M13. Značku
+N na její patce natočte k severu.
+
+00:03:54.433 --> 00:04:00.617
+M13 napájí Supply Box ze stejné sady.
+Sběrnice čidel vede přímo do EQSP32.
+
+00:04:00.667 --> 00:04:06.383
+Sběrnice IB+ jde z EQSP32 do Supply
+Boxu a dál k Motor Controllerům.
+
+00:04:06.433 --> 00:04:12.917
+Oba kabely ze střechy mají přepěťovou
+ochranu. Svorky najdete v návodu k M13.
+
+00:04:12.967 --> 00:04:18.350
+A takto vypadá celý systém v jednom schématu.
+
+00:04:21.033 --> 00:04:28.517
+Ze zkušenosti má 90 % instalací nějakou chybu v
+kabeláži. Testujte hned od prvního Motor Controlleru.
+
+00:04:28.567 --> 00:04:34.383
+Na konektoru IB+ spojte krátce drátkem
+C a Up: všechny žaluzie jedou nahoru.
+
+00:04:34.433 --> 00:04:37.917
+C a Down: všechny žaluzie jedou dolů.
+
+00:04:37.967 --> 00:04:42.617
+Dělejte to jen na konektoru sběrnice
+IB+, nikdy na svorkách 230 V!
+
+00:04:42.667 --> 00:04:49.683
+Jede motor opačně? Vypněte napájení a
+prohoďte jeho vodiče nahoru a dolů.
+
+00:04:49.733 --> 00:04:56.517
+Tlačítka připojte až po tomto testu.
+Obráceně zapojené tlačítko by chybu zakrylo.
+
+00:04:56.567 --> 00:05:03.750
+Test opakujte po každém dokončeném úseku. Když
+část nereaguje, hledejte na jejím začátku.
+
+00:05:03.833 --> 00:05:10.417
+Drátek neprověří vodič Data. K tomu má
+BuCo ESP32 funkci „Test Bus Wires“.
+
+00:05:10.467 --> 00:05:17.183
+Klikněte na „Start Test“. Test běží, dokud
+ho neukončíte, takže můžete projít budovu.
+
+00:05:17.267 --> 00:05:23.550
+Blikají s pauzami kontrolky všech Motor
+Controllerů? Sběrnice je zapojená správně.
+
+00:05:23.600 --> 00:05:29.350
+Bliká jen část? Před tou, která nereaguje, je přerušený vodič.
+
+00:05:29.400 --> 00:05:36.417
+Nebliká nic? Bývají prohozené vodiče C a Data.
+Stačí jedno místo a stojí celá sběrnice.
+
+00:05:36.467 --> 00:05:45.350
+Pak sběrnici připojujte po úsecích od prvního Motor
+Controlleru. Kde blikání skončí, tam je chyba.
+
+00:05:45.467 --> 00:05:48.617
+Na konci klikněte na „Stop Test“.
+
+00:05:48.700 --> 00:05:58.383
+Závěrečný test je na stránce „Test
+Zones“. Zvolte „Whole Installation“.
+
+00:05:58.467 --> 00:06:05.417
+Krok 1 pošle všechny žaluzie dolů, krok 2
+nahoru. Projděte budovu a zkontrolujte každou.
+
+00:06:05.467 --> 00:06:10.717
+Vždy dokončete krokem 3, jinak zůstanou tlačítka zamčená.
+
+00:06:10.767 --> 00:06:17.583
+Kabeláž je v pořádku. Instalace je připravena k
+softwarovému nastavení, které ukáže další video.

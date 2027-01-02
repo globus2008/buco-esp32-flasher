@@ -1,0 +1,709 @@
+{
+ "videos": [
+  {
+   "id": "first-steps",
+   "v": "3fd60d559c",
+   "date": "2026-12-29",
+   "length": 351,
+   "title": {
+    "en": "First steps: from buying the controller to the first connection",
+    "cs": "První kroky: od nákupu přístroje k prvnímu připojení",
+    "de": "Erste Schritte: vom Kauf des Geräts bis zur ersten Verbindung",
+    "fr": "Premiers pas : de l’achat de l’appareil à la première connexion",
+    "hr": "Prvi koraci: od kupnje uređaja do prvog spajanja",
+    "hu": "Első lépések: az eszköz megvásárlásától az első csatlakozásig",
+    "pl": "Pierwsze kroki: od zakupu urządzenia do pierwszego połączenia",
+    "sk": "Prvé kroky: od nákupu prístroja po prvé pripojenie"
+   },
+   "text": {
+    "en": "How to order the EQSP32 controller, install BuCo ESP32 over USB, wire the system and open BuCo ESP32 in a browser for the first time.",
+    "cs": "Jak objednat přístroj EQSP32, nahrát BuCo ESP32 přes USB, zapojit systém a poprvé otevřít BuCo ESP32 v prohlížeči.",
+    "de": "Wie Sie den EQSP32 bestellen, BuCo ESP32 über USB installieren, das System verdrahten und BuCo ESP32 zum ersten Mal im Browser öffnen.",
+    "fr": "Comment commander l’EQSP32, installer BuCo ESP32 par USB, câbler le système et ouvrir BuCo ESP32 pour la première fois dans un navigateur.",
+    "hr": "Kako naručiti EQSP32, instalirati BuCo ESP32 putem USB-a, ožičiti sustav i prvi put otvoriti BuCo ESP32 u pregledniku.",
+    "hu": "Hogyan rendelje meg az EQSP32-t, telepítse a BuCo ESP32-t USB-n, kösse be a rendszert, és nyissa meg először a böngészőben.",
+    "pl": "Jak zamówić EQSP32, zainstalować BuCo ESP32 przez USB, podłączyć system i po raz pierwszy otworzyć BuCo ESP32 w przeglądarce.",
+    "sk": "Ako objednať prístroj EQSP32, nahrať BuCo ESP32 cez USB, zapojiť systém a prvýkrát otvoriť BuCo ESP32 v prehliadači."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": {
+      "en": "Buying the EQSP32",
+      "cs": "Nákup EQSP32",
+      "de": "Kauf des EQSP32",
+      "fr": "Achat de l’EQSP32",
+      "hr": "Kupnja EQSP32",
+      "hu": "Az EQSP32 megvásárlása",
+      "pl": "Zakup EQSP32",
+      "sk": "Nákup EQSP32"
+     }
+    },
+    {
+     "t": 73.1,
+     "title": {
+      "en": "Installing the firmware",
+      "cs": "Instalace firmwaru",
+      "de": "Firmware installieren",
+      "fr": "Installation du firmware",
+      "hr": "Instalacija firmwarea",
+      "hu": "A firmware telepítése",
+      "pl": "Instalacja firmware’u",
+      "sk": "Inštalácia firmvéru"
+     }
+    },
+    {
+     "t": 136.03,
+     "title": {
+      "en": "Wiring diagram",
+      "cs": "Schéma zapojení",
+      "de": "Anschlussplan",
+      "fr": "Schéma de câblage",
+      "hr": "Shema spajanja",
+      "hu": "Kapcsolási rajz",
+      "pl": "Schemat połączeń",
+      "sk": "Schéma zapojenia"
+     }
+    },
+    {
+     "t": 206.63,
+     "title": {
+      "en": "From the drawing to reality",
+      "cs": "Od výkresu ke skutečnosti",
+      "de": "Vom Plan zur Wirklichkeit",
+      "fr": "Du schéma à la réalité",
+      "hr": "Od sheme do stvarnosti",
+      "hu": "A rajztól a valóságig",
+      "pl": "Od schematu do rzeczywistości",
+      "sk": "Od výkresu k skutočnosti"
+     }
+    },
+    {
+     "t": 286.93,
+     "title": {
+      "en": "First connection",
+      "cs": "První připojení",
+      "de": "Erste Verbindung",
+      "fr": "Première connexion",
+      "hr": "Prvo spajanje",
+      "hu": "Az első csatlakozás",
+      "pl": "Pierwsze połączenie",
+      "sk": "Prvé pripojenie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "installation",
+   "v": "34c64f13ab",
+   "date": "2026-12-30",
+   "length": 378,
+   "title": {
+    "en": "From the floor plan to a finished installation",
+    "cs": "Od výkresu k hotové instalaci",
+    "de": "Vom Grundriss zur fertigen Installation",
+    "fr": "Du plan à l’installation terminée",
+    "hr": "Od nacrta do gotove instalacije",
+    "hu": "Az alaprajztól a kész telepítésig",
+    "pl": "Od projektu do gotowej instalacji",
+    "sk": "Od výkresu k hotovej inštalácii"
+   },
+   "text": {
+    "en": "How to plan and wire motorised blinds in a building: motors, zones, Motor Controllers, labels with IDs, the IB+ bus and the tests of the wiring.",
+    "cs": "Jak naplánovat a zapojit motorické žaluzie v budově: motory, zóny, Motor Controllery, štítky s ID, sběrnice IB+ a testy kabeláže.",
+    "de": "Wie Sie motorisierte Jalousien in einem Gebäude planen und verdrahten: Antriebe, Zonen, Motor Controller, Etiketten mit ID, IB+ Bus und Tests der Verdrahtung.",
+    "fr": "Comment planifier et câbler des stores motorisés dans un bâtiment : moteurs, zones, Motor Controllers, étiquettes avec ID, bus IB+ et tests du câblage.",
+    "hr": "Kako isplanirati i ožičiti motorizirane žaluzine u zgradi: motori, zone, Motor Controlleri, naljepnice s ID-om, IB+ sabirnica i testovi ožičenja.",
+    "hu": "Hogyan tervezze meg és kösse be egy épület motoros zsaluziáit: motorok, zónák, Motor Controllerek, azonosítós címkék, IB+ busz és a kábelezés tesztjei.",
+    "pl": "Jak zaplanować i okablować żaluzje z napędem w budynku: napędy, strefy, Motor Controllery, etykiety z ID, magistrala IB+ i testy okablowania.",
+    "sk": "Ako naplánovať a zapojiť motorické žalúzie v budove: motory, zóny, Motor Controllery, štítky s ID, zbernica IB+ a testy kabeláže."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": {
+      "en": "The building and the task",
+      "cs": "Budova a zadání",
+      "de": "Das Gebäude und die Aufgabe",
+      "fr": "Le bâtiment et la mission",
+      "hr": "Zgrada i zadatak",
+      "hu": "Az épület és a feladat",
+      "pl": "Budynek i zadanie",
+      "sk": "Budova a zadanie"
+     }
+    },
+    {
+     "t": 32.93,
+     "title": {
+      "en": "Motors and zones",
+      "cs": "Motory a zóny",
+      "de": "Antriebe und Zonen",
+      "fr": "Moteurs et zones",
+      "hr": "Motori i zone",
+      "hu": "Motorok és zónák",
+      "pl": "Napędy i strefy",
+      "sk": "Motory a zóny"
+     }
+    },
+    {
+     "t": 112.17,
+     "title": {
+      "en": "Motor Controllers and push-buttons",
+      "cs": "Motor Controllery a tlačítka",
+      "de": "Motor Controller und Taster",
+      "fr": "Motor Controllers et boutons",
+      "hr": "Motor Controlleri i tipkala",
+      "hu": "Motor Controllerek és nyomógombok",
+      "pl": "Motor Controllery i przyciski",
+      "sk": "Motor Controllery a tlačidlá"
+     }
+    },
+    {
+     "t": 163.77,
+     "title": {
+      "en": "Labels with IDs",
+      "cs": "Štítky s ID",
+      "de": "Etiketten mit ID",
+      "fr": "Étiquettes avec ID",
+      "hr": "Naljepnice s ID-om",
+      "hu": "Címkék az azonosítóval",
+      "pl": "Etykiety z ID",
+      "sk": "Štítky s ID"
+     }
+    },
+    {
+     "t": 191.4,
+     "title": {
+      "en": "Bus and weather station",
+      "cs": "Sběrnice a meteostanice",
+      "de": "Bus und Wetterstation",
+      "fr": "Bus et station météo",
+      "hr": "Sabirnica i meteorološka stanica",
+      "hu": "Busz és időjárás-állomás",
+      "pl": "Magistrala i stacja pogodowa",
+      "sk": "Zbernica a meteostanica"
+     }
+    },
+    {
+     "t": 258.4,
+     "title": {
+      "en": "Testing the wiring",
+      "cs": "Test kabeláže",
+      "de": "Test der Verdrahtung",
+      "fr": "Test du câblage",
+      "hr": "Test ožičenja",
+      "hu": "A kábelezés tesztje",
+      "pl": "Test okablowania",
+      "sk": "Test kabeláže"
+     }
+    }
+   ]
+  },
+  {
+   "id": "commissioning",
+   "v": "c3e0cfce32",
+   "date": "2026-12-30",
+   "length": 521,
+   "title": {
+    "en": "Commissioning: zones, run times and tilting of the slats",
+    "cs": "Oživení instalace: zóny, doby chodu a naklápění lamel",
+    "de": "Inbetriebnahme: Zonen, Laufzeiten und Wendung der Lamellen",
+    "fr": "Mise en service : zones, temps de course et orientation des lames",
+    "hr": "Puštanje u rad: zone, vremena hoda i nagib lamela",
+    "hu": "Üzembe helyezés: zónák, futási idők és a lamellák döntése",
+    "pl": "Uruchomienie: strefy, czasy ruchu i nachylanie lameli",
+    "sk": "Oživenie inštalácie: zóny, doby chodu a naklápanie lamiel"
+   },
+   "text": {
+    "en": "How to set up BuCo ESP32 for a finished installation: the Setup Wizard, dividing the building into 13 zones by the IDs of the Motor Controllers, run times and the right tilting time.",
+    "cs": "Jak nastavit BuCo ESP32 pro hotovou instalaci: Setup Wizard, rozdělení budovy do 13 zón podle ID Motor Controllerů, doby chodu a správný čas naklápění.",
+    "de": "So richten Sie BuCo ESP32 für eine fertige Installation ein: Setup Wizard, Aufteilung des Gebäudes in 13 Zonen nach den IDs der Motor Controller, Laufzeiten und die richtige Wendezeit.",
+    "fr": "Comment configurer BuCo ESP32 pour une installation terminée : Setup Wizard, division du bâtiment en 13 zones d’après les ID des Motor Controllers, temps de course et bon temps d’orientation.",
+    "hr": "Kako postaviti BuCo ESP32 za gotovu instalaciju: Setup Wizard, podjela zgrade u 13 zona prema ID-ovima Motor Controllera, vremena hoda i pravo vrijeme nagiba.",
+    "hu": "Hogyan állítsa be a BuCo ESP32-t egy kész telepítéshez: Setup Wizard, az épület felosztása 13 zónára a Motor Controllerek azonosítói alapján, futási idők és a helyes döntési idő.",
+    "pl": "Jak ustawić BuCo ESP32 dla gotowej instalacji: Setup Wizard, podział budynku na 13 stref według ID Motor Controllerów, czasy ruchu i właściwy czas nachylania.",
+    "sk": "Ako nastaviť BuCo ESP32 pre hotovú inštaláciu: Setup Wizard, rozdelenie budovy do 13 zón podľa ID Motor Controllerov, doby chodu a správny čas naklápania."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": {
+      "en": "First start",
+      "cs": "První spuštění",
+      "de": "Erster Start",
+      "fr": "Premier démarrage",
+      "hr": "Prvo pokretanje",
+      "hu": "Első indítás",
+      "pl": "Pierwsze uruchomienie",
+      "sk": "Prvé spustenie"
+     }
+    },
+    {
+     "t": 44.5,
+     "title": {
+      "en": "Basic settings",
+      "cs": "Základní nastavení",
+      "de": "Grundeinstellungen",
+      "fr": "Réglages de base",
+      "hr": "Osnovne postavke",
+      "hu": "Alapbeállítások",
+      "pl": "Ustawienia podstawowe",
+      "sk": "Základné nastavenia"
+     }
+    },
+    {
+     "t": 113.73,
+     "title": {
+      "en": "Dividing into zones",
+      "cs": "Rozdělení do zón",
+      "de": "Aufteilung in Zonen",
+      "fr": "Division en zones",
+      "hr": "Podjela u zone",
+      "hu": "Felosztás zónákra",
+      "pl": "Podział na strefy",
+      "sk": "Rozdelenie do zón"
+     }
+    },
+    {
+     "t": 223.3,
+     "title": {
+      "en": "Products and run times",
+      "cs": "Výrobky a doby chodu",
+      "de": "Produkte und Laufzeiten",
+      "fr": "Produits et temps de course",
+      "hr": "Proizvodi i vremena hoda",
+      "hu": "Termékek és futási idők",
+      "pl": "Produkty i czasy ruchu",
+      "sk": "Výrobky a doby chodu"
+     }
+    },
+    {
+     "t": 305.07,
+     "title": {
+      "en": "Sending and saving",
+      "cs": "Odeslání a uložení",
+      "de": "Senden und Speichern",
+      "fr": "Envoi et enregistrement",
+      "hr": "Slanje i spremanje",
+      "hu": "Küldés és mentés",
+      "pl": "Wysyłanie i zapis",
+      "sk": "Odoslanie a uloženie"
+     }
+    },
+    {
+     "t": 372.2,
+     "title": {
+      "en": "The right tilting time",
+      "cs": "Správný čas naklápění",
+      "de": "Die richtige Wendezeit",
+      "fr": "Le bon temps d’orientation",
+      "hr": "Pravo vrijeme nagiba",
+      "hu": "A helyes döntési idő",
+      "pl": "Właściwy czas nachylania",
+      "sk": "Správny čas naklápania"
+     }
+    }
+   ]
+  },
+  {
+   "id": "automation",
+   "v": "7eb541ce8b",
+   "date": "2026-12-31",
+   "length": 360,
+   "title": {
+    "en": "Automatic functions 1: wind and sun",
+    "cs": "Automatické funkce 1: vítr a slunce",
+    "de": "Automatische Funktionen 1: Wind und Sonne",
+    "fr": "Fonctions automatiques 1 : vent et soleil",
+    "hr": "Automatske funkcije 1: vjetar i sunce",
+    "hu": "Automatikus funkciók 1: szél és nap",
+    "pl": "Funkcje automatyczne 1: wiatr i słońce",
+    "sk": "Automatické funkcie 1: vietor a slnko"
+   },
+   "text": {
+    "en": "How to set the wind and sun automation of a building: orientation and floors of the zones, weather station M13, wind limits, the protected area of a facade, sun sensors and copying to the other zones.",
+    "cs": "Jak nastavit větrnou a sluneční automatiku budovy: orientace a podlaží zón, meteostanice M13, limity větru, ochranný úhel fasády, čidla slunce a kopírování do ostatních zón.",
+    "de": "So richten Sie die Wind- und Sonnenautomatik eines Gebäudes ein: Ausrichtung und Geschosse der Zonen, Wetterstation M13, Windgrenzwerte, Schutzwinkel der Fassade, Sonnensensoren und Kopieren in die übrigen Zonen.",
+    "fr": "Comment régler l’automatisme vent et soleil d’un bâtiment : orientation et étages des zones, station météo M13, seuils de vent, angle de protection de la façade, capteurs de soleil et copie vers les autres zones.",
+    "hr": "Kako postaviti automatiku vjetra i sunca zgrade: orijentacija i katovi zona, meteorološka stanica M13, granice vjetra, zaštitni kut fasade, senzori sunca i kopiranje u ostale zone.",
+    "hu": "Hogyan állítsa be egy épület szél- és napautomatikáját: a zónák tájolása és szintjei, M13 időjárás-állomás, szélhatárértékek, a homlokzat védett szöge, napérzékelők és másolás a többi zónába.",
+    "pl": "Jak ustawić automatykę wiatrową i słoneczną budynku: orientacja i piętra stref, stacja pogodowa M13, progi wiatru, kąt ochrony elewacji, czujniki słońca i kopiowanie do pozostałych stref.",
+    "sk": "Ako nastaviť veternú a slnečnú automatiku budovy: orientácia a podlažia zón, meteostanica M13, limity vetra, ochranný uhol fasády, snímače slnka a kopírovanie do ostatných zón."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": {
+      "en": "Zone properties",
+      "cs": "Vlastnosti zón",
+      "de": "Zoneneigenschaften",
+      "fr": "Propriétés des zones",
+      "hr": "Svojstva zona",
+      "hu": "Zónatulajdonságok",
+      "pl": "Właściwości stref",
+      "sk": "Vlastnosti zón"
+     }
+    },
+    {
+     "t": 66.2,
+     "title": {
+      "en": "Weather station",
+      "cs": "Meteostanice",
+      "de": "Wetterstation",
+      "fr": "Station météo",
+      "hr": "Meteorološka stanica",
+      "hu": "Időjárás-állomás",
+      "pl": "Stacja pogodowa",
+      "sk": "Meteostanica"
+     }
+    },
+    {
+     "t": 93.23,
+     "title": {
+      "en": "Protection against wind",
+      "cs": "Ochrana proti větru",
+      "de": "Schutz vor Wind",
+      "fr": "Protection contre le vent",
+      "hr": "Zaštita od vjetra",
+      "hu": "Szélvédelem",
+      "pl": "Ochrona przed wiatrem",
+      "sk": "Ochrana proti vetru"
+     }
+    },
+    {
+     "t": 207.8,
+     "title": {
+      "en": "Sun automation",
+      "cs": "Sluneční automatika",
+      "de": "Sonnenautomatik",
+      "fr": "Automatisme soleil",
+      "hr": "Automatika sunca",
+      "hu": "Napautomatika",
+      "pl": "Automatyka słoneczna",
+      "sk": "Slnečná automatika"
+     }
+    },
+    {
+     "t": 318.13,
+     "title": {
+      "en": "Copying and saving",
+      "cs": "Kopírování a uložení",
+      "de": "Kopieren und Speichern",
+      "fr": "Copie et enregistrement",
+      "hr": "Kopiranje i spremanje",
+      "hu": "Másolás és mentés",
+      "pl": "Kopiowanie i zapis",
+      "sk": "Kopírovanie a uloženie"
+     }
+    }
+   ]
+  },
+  {
+   "id": "automation2",
+   "v": "ee2bf64018",
+   "date": "2027-01-01",
+   "length": 444,
+   "title": {
+    "en": "Automatic functions 2: timer and local control",
+    "cs": "Automatické funkce 2: časovač a místní ovládání",
+    "de": "Automatische Funktionen 2: Timer und Bedienung vor Ort",
+    "fr": "Fonctions automatiques 2 : minuterie et commande locale",
+    "hr": "Automatske funkcije 2: timer i lokalno upravljanje",
+    "hu": "Automatikus funkciók 2: időzítő és helyi vezérlés",
+    "pl": "Funkcje automatyczne 2: timer i sterowanie lokalne",
+    "sk": "Automatické funkcie 2: časovač a miestne ovládanie"
+   },
+   "text": {
+    "en": "How to set the time automation of a building: blinds down at sunset and up at sunrise, different programs for offices, shops and building management, the Comfort mode for local control and the return to the automatic functions.",
+    "cs": "Jak nastavit časovou automatiku budovy: žaluzie dolů se západem a nahoru s východem slunce, různé programy pro kanceláře, obchody a správu budovy, režim Comfort pro místní ovládání a návrat do automatiky.",
+    "de": "So richten Sie die Zeitautomatik eines Gebäudes ein: Jalousien bei Sonnenuntergang nach unten und bei Sonnenaufgang nach oben, eigene Programme für Büros, Geschäfte und Gebäudeverwaltung, der Modus Comfort für die Bedienung vor Ort und die Rückkehr zur Automatik.",
+    "fr": "Comment régler l’automatisme horaire d’un bâtiment : stores descendus au coucher du soleil et remontés au lever, programmes différents pour les bureaux, les commerces et la gestion du bâtiment, mode Comfort pour la commande locale et retour aux fonctions automatiques.",
+    "hr": "Kako postaviti vremensku automatiku zgrade: žaluzine dolje sa zalaskom i gore s izlaskom sunca, različiti programi za urede, trgovine i upravu zgrade, način Comfort za lokalno upravljanje i povratak u automatiku.",
+    "hu": "Hogyan állítsa be egy épület időautomatikáját: zsaluziák le napnyugtakor és fel napkeltekor, külön program az irodáknak, az üzleteknek és az épületüzemeltetésnek, Comfort mód a helyi vezérléshez és visszatérés az automatikához.",
+    "pl": "Jak ustawić automatykę czasową budynku: żaluzje w dół o zachodzie i w górę o wschodzie słońca, różne programy dla biur, sklepów i administracji budynku, tryb Comfort do sterowania lokalnego i powrót do automatyki.",
+    "sk": "Ako nastaviť časovú automatiku budovy: žalúzie dole so západom a hore s východom slnka, rôzne programy pre kancelárie, obchody a správu budovy, režim Comfort na miestne ovládanie a návrat do automatiky."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": {
+      "en": "Three uses of the space",
+      "cs": "Tři užití prostoru",
+      "de": "Drei Nutzungen der Räume",
+      "fr": "Trois usages des locaux",
+      "hr": "Tri namjene prostora",
+      "hu": "A tér három használata",
+      "pl": "Trzy przeznaczenia pomieszczeń",
+      "sk": "Tri využitia priestoru"
+     }
+    },
+    {
+     "t": 65.47,
+     "title": {
+      "en": "Timer",
+      "cs": "Časovač",
+      "de": "Timer",
+      "fr": "Minuterie",
+      "hr": "Timer",
+      "hu": "Időzítő",
+      "pl": "Timer",
+      "sk": "Časovač"
+     }
+    },
+    {
+     "t": 168.8,
+     "title": {
+      "en": "Copying and Standard Position",
+      "cs": "Kopírování a Standard Position",
+      "de": "Kopieren und Standard Position",
+      "fr": "Copie et Standard Position",
+      "hr": "Kopiranje i Standard Position",
+      "hu": "Másolás és Standard Position",
+      "pl": "Kopiowanie i Standard Position",
+      "sk": "Kopírovanie a Standard Position"
+     }
+    },
+    {
+     "t": 237.37,
+     "title": {
+      "en": "Comfort mode",
+      "cs": "Režim Comfort",
+      "de": "Modus Comfort",
+      "fr": "Mode Comfort",
+      "hr": "Način Comfort",
+      "hu": "Comfort mód",
+      "pl": "Tryb Comfort",
+      "sk": "Režim Comfort"
+     }
+    },
+    {
+     "t": 296.6,
+     "title": {
+      "en": "Reset to Auto",
+      "cs": "Návrat do automatiky",
+      "de": "Rückkehr zur Automatik",
+      "fr": "Retour en mode automatique",
+      "hr": "Povratak u automatski način",
+      "hu": "Visszatérés az automatikához",
+      "pl": "Powrót do automatyki",
+      "sk": "Návrat do automatiky"
+     }
+    }
+   ]
+  },
+  {
+   "id": "handover",
+   "v": "036939a43d",
+   "date": "2027-01-01",
+   "length": 534,
+   "title": {
+    "en": "Finishing the installation: group button, user account, backup and test",
+    "cs": "Dokončení instalace: skupinové tlačítko, účet uživatele, záloha a zkouška",
+    "de": "Abschluss der Installation: Gruppentaster, Benutzerkonto, Sicherung und Test",
+    "fr": "Terminer l’installation : bouton de groupe, compte utilisateur, sauvegarde et test",
+    "hr": "Završetak instalacije: grupno tipkalo, korisnički račun, sigurnosna kopija i test",
+    "hu": "A telepítés befejezése: csoportos nyomógomb, felhasználói fiók, biztonsági mentés és teszt",
+    "pl": "Zakończenie instalacji: przycisk grupowy, konto użytkownika, kopia zapasowa i test",
+    "sk": "Dokončenie inštalácie: skupinové tlačidlo, účet používateľa, záloha a skúška"
+   },
+   "text": {
+    "en": "How to finish and hand over an installation: an Area with its own push-button, an account for a user who controls only a part of the building, e-mail for a forgotten password, a backup, the operating manual and a simulated sunny day.",
+    "cs": "Jak instalaci dokončit a předat: Area s vlastním tlačítkem, účet uživatele, který ovládá jen část budovy, e-mail pro zapomenuté heslo, záloha, návod k obsluze a simulace slunečného dne.",
+    "de": "So schließen Sie eine Installation ab und übergeben sie: eine Area mit eigenem Taster, ein Konto für einen Benutzer, der nur einen Teil des Gebäudes bedient, E-Mail für ein vergessenes Passwort, Sicherung, Bedienungsanleitung und ein simulierter Sonnentag.",
+    "fr": "Comment terminer et remettre une installation : une Area avec son propre bouton, un compte pour un utilisateur qui ne commande qu’une partie du bâtiment, l’e-mail pour un mot de passe oublié, une sauvegarde, le manuel d’utilisation et la simulation d’une journée ensoleillée.",
+    "hr": "Kako završiti i predati instalaciju: Area s vlastitim tipkalom, račun za korisnika koji upravlja samo dijelom zgrade, e-pošta za zaboravljenu lozinku, sigurnosna kopija, upute za uporabu i simulacija sunčanog dana.",
+    "hu": "Hogyan fejezze be és adja át a telepítést: Area saját nyomógombbal, fiók az épületnek csak egy részét vezérlő felhasználónak, e-mail az elfelejtett jelszóhoz, biztonsági mentés, kezelési útmutató és egy szimulált napsütéses nap.",
+    "pl": "Jak zakończyć i przekazać instalację: Area z własnym przyciskiem, konto użytkownika sterującego tylko częścią budynku, e-mail na wypadek zapomnienia hasła, kopia zapasowa, instrukcja obsługi i symulacja słonecznego dnia.",
+    "sk": "Ako inštaláciu dokončiť a odovzdať: Area s vlastným tlačidlom, účet používateľa, ktorý ovláda len časť budovy, e-mail pre zabudnuté heslo, záloha, návod na obsluhu a simulácia slnečného dňa."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": {
+      "en": "Area for the shops",
+      "cs": "Area pro obchody",
+      "de": "Area für die Geschäfte",
+      "fr": "Area pour les commerces",
+      "hr": "Area za trgovine",
+      "hu": "Area az üzletekhez",
+      "pl": "Area dla sklepów",
+      "sk": "Area pre obchody"
+     }
+    },
+    {
+     "t": 50.53,
+     "title": {
+      "en": "Push-button on the wall",
+      "cs": "Tlačítko na stěně",
+      "de": "Taster an der Wand",
+      "fr": "Bouton au mur",
+      "hr": "Tipkalo na zidu",
+      "hu": "Nyomógomb a falon",
+      "pl": "Przycisk na ścianie",
+      "sk": "Tlačidlo na stene"
+     }
+    },
+    {
+     "t": 117.7,
+     "title": {
+      "en": "Accounts and e-mail",
+      "cs": "Účty a e-mail",
+      "de": "Konten und E-Mail",
+      "fr": "Comptes et e-mail",
+      "hr": "Računi i e-pošta",
+      "hu": "Fiókok és e-mail",
+      "pl": "Konta i e-mail",
+      "sk": "Účty a e-mail"
+     }
+    },
+    {
+     "t": 262.43,
+     "title": {
+      "en": "What the owner sees",
+      "cs": "Co vidí majitel obchodů",
+      "de": "Was der Inhaber sieht",
+      "fr": "Ce que voit le propriétaire",
+      "hr": "Što vidi vlasnik trgovina",
+      "hu": "Mit lát a tulajdonos",
+      "pl": "Co widzi właściciel sklepów",
+      "sk": "Čo vidí majiteľ obchodov"
+     }
+    },
+    {
+     "t": 325.23,
+     "title": {
+      "en": "Backup and manual",
+      "cs": "Záloha a návod",
+      "de": "Sicherung und Anleitung",
+      "fr": "Sauvegarde et manuel",
+      "hr": "Sigurnosna kopija i upute",
+      "hu": "Biztonsági mentés és útmutató",
+      "pl": "Kopia zapasowa i instrukcja",
+      "sk": "Záloha a návod"
+     }
+    },
+    {
+     "t": 399.73,
+     "title": {
+      "en": "Final test",
+      "cs": "Závěrečný test",
+      "de": "Abschließender Test",
+      "fr": "Test final",
+      "hr": "Završni test",
+      "hu": "Záró teszt",
+      "pl": "Test końcowy",
+      "sk": "Záverečný test"
+     }
+    }
+   ]
+  },
+  {
+   "id": "shadow-management",
+   "v": "6f16be4d50",
+   "date": "2026-12-28",
+   "length": 470,
+   "title": {
+    "en": "Shadow Management: from the building model to a simulated day",
+    "cs": "Shadow Management: od modelu budovy k simulaci jednoho dne",
+    "de": "Shadow Management: vom Gebäudemodell zum simulierten Tag",
+    "fr": "Shadow Management : de la maquette du bâtiment à une journée simulée",
+    "hr": "Shadow Management: od modela zgrade do simulacije jednog dana",
+    "hu": "Shadow Management: az épületmodelltől egy szimulált napig",
+    "pl": "Shadow Management: od modelu budynku do symulacji jednego dnia",
+    "sk": "Shadow Management: od modelu budovy po simuláciu jedného dňa"
+   },
+   "text": {
+    "en": "Blinds stay open while their windows are in the shade. The video shows the whole way: IFC model, zones, wiring diagram, settings file and both simulations side by side.",
+    "cs": "Žaluzie zůstanou otevřené, dokud jsou jejich okna ve stínu. Video ukazuje celý postup: model IFC, zóny, schéma zapojení, soubor nastavení a obě simulace vedle sebe.",
+    "de": "Jalousien bleiben offen, solange ihre Fenster im Schatten liegen. Das Video zeigt den ganzen Weg: IFC-Modell, Zonen, Anschlussplan, Einstellungsdatei und beide Simulationen nebeneinander.",
+    "fr": "Les stores restent ouverts tant que leurs fenêtres sont à l’ombre. La vidéo montre tout le parcours : maquette IFC, zones, schéma de câblage, fichier de réglages et les deux simulations côte à côte.",
+    "hr": "Žaluzine ostaju otvorene dok su njihovi prozori u sjeni. Video prikazuje cijeli postupak: IFC model, zone, shemu spajanja, datoteku postavki i obje simulacije jednu uz drugu.",
+    "hu": "A zsaluziák nyitva maradnak, amíg az ablakuk árnyékban van. A videó a teljes folyamatot bemutatja: IFC-modell, zónák, kapcsolási rajz, beállításfájl és a két szimuláció egymás mellett.",
+    "pl": "Żaluzje pozostają otwarte, dopóki ich okna są w cieniu. Film pokazuje całą drogę: model IFC, strefy, schemat połączeń, plik ustawień i obie symulacje obok siebie.",
+    "sk": "Žalúzie zostanú otvorené, kým sú ich okná v tieni. Video ukazuje celý postup: model IFC, zóny, schému zapojenia, súbor nastavení a obe simulácie vedľa seba."
+   },
+   "chapters": [
+    {
+     "t": 0,
+     "title": {
+      "en": "The building model",
+      "cs": "Model budovy",
+      "de": "Das Gebäudemodell",
+      "fr": "La maquette du bâtiment",
+      "hr": "Model zgrade",
+      "hu": "Az épületmodell",
+      "pl": "Model budynku",
+      "sk": "Model budovy"
+     }
+    },
+    {
+     "t": 52.97,
+     "title": {
+      "en": "Buildings around and zones",
+      "cs": "Okolní budovy a zóny",
+      "de": "Umliegende Gebäude und Zonen",
+      "fr": "Bâtiments voisins et zones",
+      "hr": "Okolne zgrade i zone",
+      "hu": "Környező épületek és zónák",
+      "pl": "Budynki w pobliżu i strefy",
+      "sk": "Okolité budovy a zóny"
+     }
+    },
+    {
+     "t": 150.0,
+     "title": {
+      "en": "Wiring diagram",
+      "cs": "Schéma zapojení",
+      "de": "Anschlussplan",
+      "fr": "Schéma de câblage",
+      "hr": "Shema spajanja",
+      "hu": "Kapcsolási rajz",
+      "pl": "Schemat połączeń",
+      "sk": "Schéma zapojenia"
+     }
+    },
+    {
+     "t": 247.3,
+     "title": {
+      "en": "Loading into BuCo ESP32",
+      "cs": "Načtení do BuCo ESP32",
+      "de": "Laden in BuCo ESP32",
+      "fr": "Chargement dans BuCo ESP32",
+      "hr": "Učitavanje u BuCo ESP32",
+      "hu": "Betöltés a BuCo ESP32-be",
+      "pl": "Wczytanie do BuCo ESP32",
+      "sk": "Načítanie do BuCo ESP32"
+     }
+    },
+    {
+     "t": 344.5,
+     "title": {
+      "en": "Simulation of one day",
+      "cs": "Simulace jednoho dne",
+      "de": "Simulation eines Tages",
+      "fr": "Simulation d’une journée",
+      "hr": "Simulacija jednog dana",
+      "hu": "Egy nap szimulációja",
+      "pl": "Symulacja jednego dnia",
+      "sk": "Simulácia jedného dňa"
+     }
+    }
+   ],
+   "link": {
+    "id": "commissioning",
+    "from": 143.77,
+    "to": 149.95,
+    "text": {
+     "en": "How to divide the building into zones:",
+     "cs": "Jak rozdělit budovu do zón:",
+     "de": "So teilen Sie das Gebäude in Zonen auf:",
+     "fr": "Comment diviser le bâtiment en zones :",
+     "hr": "Kako podijeliti zgradu u zone:",
+     "hu": "Így osztható fel az épület zónákra:",
+     "pl": "Jak podzielić budynek na strefy:",
+     "sk": "Ako rozdeliť budovu do zón:"
+    }
+   }
+  }
+ ]
+}

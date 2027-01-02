@@ -1,0 +1,179 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.283
+BuCo ESP32 radi na uređaju EQSP32. Kupite
+ga izravno od proizvođača na erqos.com.
+
+00:00:09.333 --> 00:00:13.617
+U izborniku otvorite „Products“.
+
+00:00:13.667 --> 00:00:20.483
+Odaberite EQSP32RE, verziju s dva RS485 priključka.
+Ako je još nema u trgovini, odaberite EQSP32CE.
+
+00:00:20.533 --> 00:00:31.550
+Stavite ga u košaricu i otvorite košaricu.
+
+00:00:31.600 --> 00:00:34.250
+U košarici je jedan komad.
+
+00:00:34.300 --> 00:00:44.883
+Odaberite „Postal Shipping | EU Warehouse“
+i kliknite „Proceed to Checkout“.
+
+00:00:44.933 --> 00:00:52.517
+Ispunite „Billing Details“. Podaci u ovom videu su izmišljeni.
+
+00:00:52.567 --> 00:01:05.683
+Važno: u „Order notes“ napišite da naručujete
+verziju EQSP32RE s 2 RS485 priključka.
+
+00:01:05.733 --> 00:01:13.050
+Odaberite način plaćanja, pošaljite narudžbu i
+platite je. Plaćanje se u videu ne prikazuje.
+
+00:01:15.733 --> 00:01:23.217
+Kad EQSP32 stigne, spojite njegov USB-C priključak
+s računalom USB kabelom koji prenosi i podatke.
+
+00:01:23.267 --> 00:01:28.850
+Napajanje 24 V nije potrebno za
+instalaciju. Dovoljan je USB kabel.
+
+00:01:28.933 --> 00:01:36.350
+Otvorite stranicu BuCo ESP32 u pregledniku Google Chrome
+ili Microsoft Edge i idite na „Install firmware“.
+
+00:01:36.400 --> 00:01:43.650
+Pročitajte izjavu do kraja i prihvatite
+je. Tek tada možete instalirati.
+
+00:01:43.700 --> 00:01:50.650
+Pokrenite instalaciju, odaberite USB serijski
+priključak uređaja EQSP32 i kliknite „Connect“.
+
+00:01:50.700 --> 00:02:00.450
+Kliknite „Install BUCO ESP32“, zatim „Next“ i
+„Install“. „Erase device“ ostavite neoznačeno.
+
+00:02:00.500 --> 00:02:10.883
+Instalacija traje nekoliko minuta. Ne odspajajte kabel
+i ostavite ovaj prozor cijelo vrijeme vidljivim.
+
+00:02:10.933 --> 00:02:15.983
+Firmware je instaliran. Sada možete odspojiti USB kabel.
+
+00:02:18.667 --> 00:02:25.017
+Kako spojiti BuCo ESP32? Kartica „Wiring
+diagram“ crta shemu prema vašim odgovorima.
+
+00:02:25.067 --> 00:02:29.417
+Naš primjer: žičani motori (WT) s napajanjem 230 V AC.
+
+00:02:29.467 --> 00:02:35.483
+Kabeli motora idu u strop, do
+Motor Controllera za po 4 motora.
+
+00:02:35.533 --> 00:02:43.350
+Unesite broj žaluzina i katova. Na shemi je dovoljan
+jedan Motor Controller, ostali se spajaju jednako.
+
+00:02:43.400 --> 00:02:49.650
+Za vjetar, sunce, kišu i temperaturu
+stranica odabire animeo Compact Sensor.
+
+00:02:49.700 --> 00:02:56.850
+Upišite naziv projekta i ime autora.
+
+00:02:56.900 --> 00:03:13.750
+Shema prikazuje svaku stezaljku i kabel te
+popis proizvoda s kataloškim brojevima.
+
+00:03:13.800 --> 00:03:20.517
+Kliknite „Print / save as PDF“ i spremite
+shemu. Za AutoCAD postoji DXF datoteka.
+
+00:03:20.600 --> 00:03:26.583
+Spremljenu datoteku otvorite izravno na računalu.
+
+00:03:30.267 --> 00:03:33.683
+Što znače simboli na shemi?
+
+00:03:33.733 --> 00:03:38.383
+Napajanje 24 V DC napaja EQSP32 i meteorološki senzor.
+
+00:03:38.433 --> 00:03:45.450
+EQSP32 s BuCo ESP32. Ovaj spoj treba oba RS485
+priključka verzije EQSP32RE; EQSP32CE ima samo jedan.
+
+00:03:45.500 --> 00:03:51.550
+Animeo Compact Sensor na krovu mjeri
+sunce, vjetar, kišu i temperaturu.
+
+00:03:51.600 --> 00:03:58.117
+Motor Controller upravlja s 4 motora. Naredbe
+dobiva od BuCo ESP32 preko sabirnice IB+.
+
+00:03:58.167 --> 00:04:04.383
+Uz njega idu motori žaluzina i za
+svaki po jedno tipkalo Smoove Uno WT.
+
+00:04:04.433 --> 00:04:11.850
+U zgradi: napajanje i EQSP32 u ormaru, Motor
+Controller iznad stropa, senzor na krovu.
+
+00:04:11.900 --> 00:04:18.783
+230 V ide do napajanja i Motor Controllera.
+Smije ga spojiti samo kvalificirani električar!
+
+00:04:18.833 --> 00:04:26.117
+24 V DC ide u EQSP32 i do senzora. Senzor šalje
+vrijednosti preko RS485 (stezaljke 485A i 485B).
+
+00:04:26.167 --> 00:04:32.183
+Od stezaljki CANH i CANL sabirnica IB+ ide
+do Motor Controllera i dalje do sljedećih.
+
+00:04:32.233 --> 00:04:39.183
+Svako tipkalo i svaki motor ima
+svoj kabel do Motor Controllera.
+
+00:04:39.233 --> 00:04:46.883
+Ovo je bila mala, pojednostavljena instalacija. Stvarne
+zgrade imaju više Motor Controllera, spojenih jednako.
+
+00:04:49.667 --> 00:04:56.917
+Do BuCo ESP32 vode dva puta. Prvi: spojite
+računalo ili telefon na Wi-Fi mrežu „BuCo-ESP32“.
+
+00:04:56.967 --> 00:05:01.450
+Zatim u pregledniku otvorite adresu http://192.168.4.1.
+
+00:05:01.500 --> 00:05:09.017
+Drugi: spojite EQSP32 mrežnim kabelom na usmjerivač.
+Njegov DHCP poslužitelj dodijelit će mu IP adresu.
+
+00:05:09.067 --> 00:05:15.417
+Tu adresu morate znati. Usmjerivač je
+prikazuje na popisu spojenih uređaja.
+
+00:05:15.467 --> 00:05:20.717
+Ili umjesto IP adrese jednostavno
+upišite http://buco-esp32.local/.
+
+00:05:20.800 --> 00:05:26.083
+BuCo ESP32 se javlja. Pri prvom pokretanju odaberite jezik.
+
+00:05:26.133 --> 00:05:32.050
+I ovdje pročitajte izjavu i prihvatite je.
+
+00:05:32.100 --> 00:05:37.750
+Odaberite čime BuCo ESP32 upravlja.
+Za spoj iz ovog videa to je IB+.
+
+00:05:37.800 --> 00:05:43.083
+BuCo ESP32 radi. Setup Wizard vodi vas kroz osnovne postavke.
+
+00:05:43.133 --> 00:05:51.383
+Sada BuCo ESP32 treba podesiti za vašu zgradu kako bi
+ispravno radio. Upute su na stranici pod „Documentation“.

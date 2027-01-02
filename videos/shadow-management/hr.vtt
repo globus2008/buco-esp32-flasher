@@ -1,0 +1,207 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.517
+Shadow Management ostavlja žaluzine otvorene dok su njihovi
+prozori u sjeni. Ovaj video pokazuje kako ga podesiti.
+
+00:00:10.567 --> 00:00:18.217
+Na stranici BuCo ESP32 otvorite „Building model“ i odaberite
+IFC datoteku zgrade. Datoteka ostaje na vašem računalu.
+
+00:00:18.267 --> 00:00:25.150
+Stranica sama pronalazi prozore. Povlačenjem okrećete zgradu.
+
+00:00:25.200 --> 00:00:34.183
+Izostavite ono što nema žaluzine:
+ovdje najniži podrum, krov i atiku.
+
+00:00:34.233 --> 00:00:40.950
+Ostaje 640 motora. To je procjena: provjerite
+vrste prozora i ograničenja veličine.
+
+00:00:41.000 --> 00:00:52.917
+Odaberite dan i pokrenite ga. Žuti
+prozori su na suncu, zeleni u sjeni.
+
+00:00:55.600 --> 00:01:02.617
+Provjerite položaj i sjever na karti i
+potvrdite. Kartu u ovom videu ne prikazujemo.
+
+00:01:02.667 --> 00:01:09.417
+Zatim učitajte okolne zgrade iz OpenStreetMapa.
+Ispravite visine označene kao procjena.
+
+00:01:09.467 --> 00:01:30.550
+I susjedne zgrade bacaju sjenu. To je
+najvažnije zimi, kad je sunce nisko.
+
+00:01:30.600 --> 00:01:38.217
+Sada neka stranica predloži zone. BuCo
+ESP32 ih ima do 32, ovdje koristimo 16.
+
+00:01:38.267 --> 00:01:46.683
+Svaka boja je jedna zona: prozori istog smjera i slične sjene.
+
+00:01:46.733 --> 00:01:54.650
+Za odabranu zonu vidite cijelu godinu. Žuto znači
+da sunce dopire do barem jednog njezina prozora.
+
+00:01:54.700 --> 00:02:01.817
+Zone možete preimenovati, spojiti ili podijeliti.
+Odaberite krajnji proizvod i odobrite zone.
+
+00:02:01.900 --> 00:02:09.583
+„Facade views (PDF)“ prenosi zone na papir.
+U prozoru za ispis odaberite Spremi kao PDF.
+
+00:02:09.667 --> 00:02:15.717
+Dokument prikazuje svako pročelje s
+prozorima i brojem motora na svakoj etaži.
+
+00:02:15.767 --> 00:02:23.717
+Broj u prozoru je njegova zona. Prema tim
+brojevima na gradilištu podijelite zgradu u zone.
+
+00:02:23.767 --> 00:02:29.950
+Kako to učiniti, prikazuje videozapis „Puštanje
+u rad“. Poveznica je ispod ovog videozapisa.
+
+00:02:32.633 --> 00:02:38.283
+Zatim kartica „Wiring diagram“. Crtež
+se mijenja nakon svakog odgovora.
+
+00:02:38.333 --> 00:02:45.650
+Motori 230 V AC, Motor Controlleri u
+spuštenom stropu, na svakom četiri motora.
+
+00:02:45.700 --> 00:02:53.417
+Upišite broj motora: 640. To je s rezervom
+176 upravljača. Zgrada ima više katova.
+
+00:02:53.467 --> 00:02:59.183
+Jedna IB+ sabirnica podnosi 100 upravljača.
+Stranica zato dodaje IB/IB+ Repeater.
+
+00:02:59.233 --> 00:03:05.183
+Označite „Wind direction“ i koristi
+se meteorološka stanica M13.
+
+00:03:05.233 --> 00:03:11.717
+Četiri senzora vjetra: jedan je u M13,
+a tri su Soliris na ulazima BuCo ESP32.
+
+00:03:11.767 --> 00:03:16.350
+Dodajte prenaponsku zaštitu meteorološke stanice.
+
+00:03:16.400 --> 00:03:34.117
+Povećajte i vidjet ćete svaku stezaljku. Popis dijelova
+je dolje. Crtež prikazuje tipičan dio sustava.
+
+00:03:34.167 --> 00:03:40.117
+Crtež spremite za AutoCAD, ispišite ili spremite kao PDF.
+
+00:03:40.167 --> 00:03:46.750
+„Share link“ kopira poveznicu na ovaj
+crtež. Pošaljite je kolegi ili kupcu.
+
+00:03:46.833 --> 00:03:52.650
+Poveznica otvara isti crtež sa svim
+odgovorima i može se nastaviti.
+
+00:03:52.733 --> 00:03:58.617
+„Settings file for BuCo ESP32“ spaja
+zgradu i ožičenje u jednu datoteku.
+
+00:03:58.667 --> 00:04:07.250
+Prozor navodi i što još treba učiniti
+na objektu. Spremite datoteku.
+
+00:04:09.933 --> 00:04:16.283
+Ovo je BuCo ESP32 prije uvoza. Koristimo
+njegovu PC verziju; uređaj ima iste stranice.
+
+00:04:16.333 --> 00:04:24.150
+Otvorite Settings - Options - Load/Save, karticu
+Computer, i pritisnite „Copy from computer“.
+
+00:04:24.200 --> 00:04:30.550
+Pročitajte što će se zamijeniti i potvrdite.
+Datoteka je sada spremljena kao sigurnosna kopija.
+
+00:04:30.600 --> 00:04:37.517
+Vratite se na Backups i pritisnite
+Load. BuCo ESP32 se ponovno pokreće.
+
+00:04:37.567 --> 00:04:42.283
+Svih 16 zona je ovdje, s nazivima,
+senzorima i podacima o sjeni.
+
+00:04:42.333 --> 00:04:51.150
+Nijedna funkcija još nije uključena.
+Otvorite Comfort - Sun i uključite Sun.
+
+00:04:51.200 --> 00:04:57.783
+Sun ON određuje kamo žaluzine idu kad dođe
+sunce: 100 % dolje, lamele na 45 stupnjeva.
+
+00:04:57.833 --> 00:05:04.650
+Sun OFF određuje što se događa kad sunce ode.
+Uz Standard Position žaluzine se opet otvaraju.
+
+00:05:04.700 --> 00:05:10.883
+Zaslon Shadow Management pokazuje
+kada danas sunce dopire do ove zone.
+
+00:05:10.933 --> 00:05:20.350
+Isto učinite u svakoj zoni.
+
+00:05:20.400 --> 00:05:23.050
+Zatim pritisnite Save.
+
+00:05:23.100 --> 00:05:32.750
+Test Mode ubrzano prikazuje dan. Na
+stvarnom uređaju pokreće stvarne proizvode.
+
+00:05:32.800 --> 00:05:37.817
+Učitajte vrijeme za svoje mjesto.
+Simulirani senzori ga slijede.
+
+00:05:37.867 --> 00:05:44.450
+Odaberite dan i vrijeme početka.
+Uzimamo sunčani 21. ožujka od 6 ujutro.
+
+00:05:47.133 --> 00:05:52.317
+Pokrenite test. Lijevo je model zgrade, desno BuCo ESP32.
+
+00:05:52.367 --> 00:05:59.850
+Oboje pokazuje isto vrijeme. Za video smo vrijeme
+lijevo namještali prema testu; stranice nisu povezane.
+
+00:05:59.900 --> 00:06:07.950
+Sunce izlazi i najprije dopire do istočne
+strane. Još je slabo, pa BuCo ESP32 čeka.
+
+00:06:08.000 --> 00:06:21.083
+Sada je dovoljno svijetlo. Nakon odgode
+zatvaraju se samo zone na suncu.
+
+00:06:21.133 --> 00:06:39.850
+Senzor sunca ne vidi sjenu na fasadi. Shadow Management
+je poznaje i zasjenjene zone ostavlja otvorenima.
+
+00:06:39.900 --> 00:06:56.717
+Sunce se pomiče. Zone koje su sada u sjeni opet se otvaraju.
+
+00:06:56.767 --> 00:07:17.350
+Poslijepodne je sunce na zapadnoj strani.
+
+00:07:17.400 --> 00:07:34.817
+Sunce zalazi i otvaraju se posljednje zone.
+
+00:07:34.867 --> 00:07:40.917
+Svaka je zona pratila svoje sunce, uz jednu
+meteorološku stanicu za cijelu zgradu.
+
+00:07:40.967 --> 00:07:49.917
+Na objektu: provjerite proizvode, upišite vremena hoda,
+dodijelite motore zonama i uključite Wind s granicama.

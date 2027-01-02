@@ -1,0 +1,217 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.650
+Centrum biurowo-handlowe o trzech kondygnacjach.
+Okna będą miały żaluzje zewnętrzne.
+
+00:00:09.700 --> 00:00:15.817
+Zadanie: sterowanie centralne, ochrona przed
+wiatrem, automatyka słoneczna i czasowa.
+
+00:00:15.867 --> 00:00:20.650
+W pomieszczeniach żaluzjami będą sterować przyciski, grupami.
+
+00:00:20.700 --> 00:00:26.950
+Porównaj widoki z rzutem i ustal, która elewacja jest która.
+
+00:00:27.000 --> 00:00:32.883
+Zaznacz na rzucie północ. Jest niezbędna
+do podziału budynku na strefy.
+
+00:00:35.567 --> 00:00:43.517
+Najpierw zaznacz każdy napęd: 29 na parterze,
+po 107 na dwóch wyższych kondygnacjach.
+
+00:00:43.567 --> 00:00:50.850
+Strefa to grupa żaluzji, które mają działać tak
+samo. Gdzie coś się różni, zaczyna się nowa strefa.
+
+00:00:50.900 --> 00:00:58.850
+Na każdą elewację słońce świeci o innej porze.
+Każda elewacja jest więc osobną strefą.
+
+00:00:58.900 --> 00:01:06.150
+Wystająca część zacienia otoczenie. Miejsca o
+wyraźnie innym cieniu należą do innej strefy.
+
+00:01:06.200 --> 00:01:12.917
+Tutaj cień jest mały. Z1 i Z8 są oddzielne
+głównie z powodu innego użytkowania pomieszczeń.
+
+00:01:12.967 --> 00:01:20.550
+Na parterze żaluzje są wyższe i mają inny
+czas ruchu. Potrzebują własnych stref.
+
+00:01:20.600 --> 00:01:27.317
+Sklep wymaga innych ustawień niż biura. To
+także powód do utworzenia innej strefy.
+
+00:01:27.367 --> 00:01:34.017
+Nigdy nie łącz w jednej strefie różnych produktów,
+na przykład żaluzji, screenów i markiz.
+
+00:01:34.067 --> 00:01:40.417
+W wysokich budynkach na górze wieje mocniej.
+Podziel elewację także według wysokości.
+
+00:01:40.467 --> 00:01:46.650
+Inny użytkownik lub firma chce własnych
+ustawień, a więc i własnych stref.
+
+00:01:46.700 --> 00:01:52.117
+Wynik to 13 stref. BuCo ESP32 obsługuje ich do 32.
+
+00:01:54.800 --> 00:02:00.517
+Teraz dodaj Motor Controllery. Umieść je blisko napędów.
+
+00:02:00.567 --> 00:02:06.917
+To kryje się za symbolami: jedna wersja
+dla maks. 4 napędów, mniejsza dla 2.
+
+00:02:06.967 --> 00:02:11.150
+Każdy napęd ma własny kabel do Motor Controllera.
+
+00:02:11.200 --> 00:02:18.450
+Potem przyciski i ich kable. Jeden może sterować
+całą grupą, także przez kilka Motor Controllerów.
+
+00:02:18.500 --> 00:02:24.850
+Dla przycisku grupowego połącz ze sobą
+zaciski góra i dół Motor Controllerów.
+
+00:02:24.900 --> 00:02:31.483
+Motor Controllery są połączone magistralą?
+Wtedy C prowadzi do przycisku tylko z jednego.
+
+00:02:31.533 --> 00:02:38.283
+Przy oddzielnych Motor Controllerach bez magistrali
+jest inaczej: C trzeba podłączyć do każdego.
+
+00:02:38.333 --> 00:02:43.717
+Cały budynek: 243 napędy, 67 Motor
+Controllerów i 23 przyciski.
+
+00:02:46.400 --> 00:02:53.050
+Każdy Motor Controller ma dwuczęściową etykietę.
+Na obu częściach jest ten sam unikalny ID.
+
+00:02:53.100 --> 00:02:59.150
+Oderwij większą część z kodem kreskowym.
+Druga pozostanie widoczna na urządzeniu.
+
+00:02:59.200 --> 00:03:04.250
+Naklej ją na rzut w miejscu, w którym jest Motor Controller.
+
+00:03:04.300 --> 00:03:11.350
+Później od razu zobaczysz, który ID należy do
+której strefy. Nikt nie musi ich szukać po budynku.
+
+00:03:14.033 --> 00:03:19.617
+Magistrala IB+ łączy Motor
+Controllery w linii, jeden za drugim.
+
+00:03:19.667 --> 00:03:24.383
+Kondygnacje podłącza się do wspólnego pionu.
+
+00:03:24.433 --> 00:03:31.083
+Magistrala nie może tworzyć pętli. Obsłuży 100
+Motor Controllerów i 1000 m; tutaj jest ich 67.
+
+00:03:31.133 --> 00:03:37.183
+Zawsze podłączaj wszystkie 4 przewody: C,
+Up, Down i Data. Będą potrzebne do testów.
+
+00:03:37.233 --> 00:03:41.950
+Prowadź magistralę co najmniej 10 cm od przewodów 230 V.
+
+00:03:42.000 --> 00:03:48.283
+W rozdzielnicy są EQSP32 z BuCo ESP32,
+jego zasilacz 24 V i połączenie z siecią.
+
+00:03:48.333 --> 00:03:54.383
+Na dachu jest stacja pogodowa M13. Znak
+N na jej stopce skieruj na północ.
+
+00:03:54.433 --> 00:04:00.617
+M13 zasila Supply Box z tego samego zestawu.
+Magistrala czujników prowadzi prosto do EQSP32.
+
+00:04:00.667 --> 00:04:06.383
+Magistrala IB+ biegnie z EQSP32 do Supply
+Boxa i dalej do Motor Controllerów.
+
+00:04:06.433 --> 00:04:12.917
+Oba kable z dachu mają ochronę przepięciową.
+Zaciski znajdziesz w instrukcji M13.
+
+00:04:12.967 --> 00:04:18.350
+A tak wygląda cały system na jednym schemacie.
+
+00:04:21.033 --> 00:04:28.517
+Z doświadczenia 90 % instalacji ma jakiś błąd w
+okablowaniu. Testuj już od pierwszego Motor Controllera.
+
+00:04:28.567 --> 00:04:34.383
+Na złączu IB+ połącz na chwilę C i
+Up: wszystkie żaluzje jadą w górę.
+
+00:04:34.433 --> 00:04:37.917
+C i Down: wszystkie żaluzje jadą w dół.
+
+00:04:37.967 --> 00:04:42.617
+Rób to tylko na złączu IB+, nigdy na zaciskach 230 V!
+
+00:04:42.667 --> 00:04:49.683
+Napęd jedzie w złą stronę? Wyłącz zasilanie
+i zamień jego przewody góra i dół.
+
+00:04:49.733 --> 00:04:56.517
+Przyciski podłącz dopiero po tym teście.
+Odwrotnie podłączony przycisk ukryłby błąd.
+
+00:04:56.567 --> 00:05:03.750
+Powtarzaj test po każdym ukończonym odcinku.
+Gdy część nie reaguje, szukaj na jej początku.
+
+00:05:03.833 --> 00:05:10.417
+Drucik nie sprawdzi przewodu Data. Do tego
+BuCo ESP32 ma funkcję „Test Bus Wires”.
+
+00:05:10.467 --> 00:05:17.183
+Kliknij „Start Test”. Test działa, dopóki go
+nie zatrzymasz, więc możesz obejść budynek.
+
+00:05:17.267 --> 00:05:23.550
+Diody wszystkich Motor Controllerów migają z
+przerwami? Magistrala jest podłączona prawidłowo.
+
+00:05:23.600 --> 00:05:29.350
+Miga tylko część? Gdzieś przed tą, która
+nie reaguje, jest przerwany przewód.
+
+00:05:29.400 --> 00:05:36.417
+Nic nie miga? Często zamienione są C i Data.
+Wystarczy jedno miejsce, by stanęła cała magistrala.
+
+00:05:36.467 --> 00:05:45.350
+Potem podłączaj magistralę odcinkami od pierwszego Motor
+Controllera. Gdzie miganie się kończy, tam jest błąd.
+
+00:05:45.467 --> 00:05:48.617
+Na końcu kliknij „Stop Test”.
+
+00:05:48.700 --> 00:05:58.383
+Test końcowy jest na stronie „Test
+Zones”. Wybierz „Whole Installation”.
+
+00:05:58.467 --> 00:06:05.417
+Krok 1 opuszcza wszystkie żaluzje, krok 2
+je podnosi. Obejdź budynek i sprawdź każdą.
+
+00:06:05.467 --> 00:06:10.717
+Zawsze zakończ krokiem 3, inaczej
+przyciski pozostaną zablokowane.
+
+00:06:10.767 --> 00:06:17.583
+Okablowanie jest poprawne. Instalacja jest
+gotowa do ustawień, które pokaże następny film.

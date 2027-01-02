@@ -1,0 +1,71 @@
+/* The generated operating manual itself - used by the device page (inside an
+   iframe, so nothing here reaches the web UI) and by flasher/manual/ui.js. */
+:root {
+    --page: #f4f6f8;
+    --card: #ffffff;
+    --text: #1f2937;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --accent: #2c5aa0;
+    --mark: #fff1a8;
+    --mark-border: #d4a800;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: var(--page);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+}
+.manual { max-width: 900px; margin: 0 auto; padding: 24px 20px 64px; }
+.manual:empty { display: none; }
+header.doc, nav.toc, section.chapter {
+    background: var(--card); border: 1px solid var(--border); border-radius: 10px;
+    padding: 24px 26px; margin-bottom: 22px;
+}
+header.doc h1 { margin: 0 0 6px; font-size: 1.8rem; }
+header.doc .subtitle { margin: 0 0 8px; font-size: 1.05rem; }
+header.doc .subtitle:empty { display: none; }
+header.doc .meta { color: var(--muted); font-size: 0.88rem; }
+.note { color: var(--muted); font-size: 0.9rem; }
+nav.toc h2 { margin: 0 0 10px; font-size: 1.15rem; }
+nav.toc ol { list-style: none; margin: 0; padding: 0; columns: 2; }
+nav.toc li { margin: 2px 0; break-inside: avoid; }
+nav.toc a { color: var(--accent); text-decoration: none; }
+nav.toc .num { display: inline-block; min-width: 2em; color: var(--muted); }
+section.chapter h2 { margin-top: 0; color: var(--accent); }
+.path { color: var(--muted); font-size: 0.88rem; margin-top: -6px; }
+figure { margin: 14px 0; }
+figure img { max-width: 100%; border: 1px solid var(--border); border-radius: 6px; }
+figcaption { color: var(--muted); font-size: 0.8rem; }
+.help h4 { margin: 16px 0 4px; }
+.installation {
+    margin-top: 18px; border-left: 4px solid var(--accent); padding: 4px 0 4px 16px;
+    background: #f8fafc;
+}
+.installation h3 { margin: 6px 0 10px; }
+h5.zone { margin: 14px 0 6px; font-size: 1rem; }
+h5.zone .product { color: var(--muted); font-weight: normal; font-size: 0.9rem; }
+table.params { border-collapse: collapse; margin: 6px 0 10px; font-size: 0.92rem; }
+table.params th, table.params td { border: 1px solid var(--border); padding: 4px 10px; text-align: left; vertical-align: top; }
+table.params th { background: #f1f5f9; font-weight: 600; }
+mark.inst {
+    background: var(--mark); border-bottom: 2px solid var(--mark-border);
+    padding: 0 3px; border-radius: 3px; font-weight: 600; color: inherit;
+}
+.warn { color: #b91c1c; }
+.inst-text { margin: 6px 0 10px; }
+
+@media print {
+    @page { size: A4; margin: 15mm 14mm; }
+    body { background: #fff; }
+    .no-print { display: none !important; }
+    .manual { max-width: none; padding: 0; }
+    header.doc, nav.toc, section.chapter { border: 0; padding: 0; border-radius: 0; }
+    section.chapter { break-before: page; }
+    figure, table.params, .zone-block { break-inside: avoid; }
+    /* Kept visible in black-and-white print. */
+    mark.inst { background: none; border: 1px solid #000; border-bottom-width: 1px; }
+    nav.toc a { color: #000; }
+}

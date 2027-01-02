@@ -1,0 +1,149 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:11.750
+Dieses Video knüpft an die vorigen an: Firmware
+installiert, Zonen definiert, Wind und Sonne eingestellt.
+
+00:00:11.800 --> 00:00:15.150
+Jetzt stellen wir die Zeitautomatik ein.
+
+00:00:15.233 --> 00:00:22.650
+Das Gebäude ist in 13 Zonen geteilt. Die
+Gründe kennen wir aus dem Video Installation.
+
+00:00:22.700 --> 00:00:31.483
+Zwei davon gelten im Erdgeschoss: andere Nutzung
+der Räume und andere Höhe der Jalousien.
+
+00:00:31.567 --> 00:00:40.983
+Oben sind Büros. Bei Sonnenuntergang fahren die Jalousien
+herunter, damit niemand hineinsieht, morgens wieder hoch.
+
+00:00:41.033 --> 00:00:49.483
+Zone Z9 ist die Gebäudeverwaltung. Niemand soll in
+ihre Räume sehen, die Jalousien bleiben daher unten.
+
+00:00:49.533 --> 00:00:57.883
+Geschäfte brauchen das Gegenteil. Ein beleuchtetes Schaufenster
+soll nachts Kunden anziehen, die Jalousien sind oben.
+
+00:00:57.933 --> 00:01:05.417
+Sonnenuntergang und Sonnenaufgang starten das Programm.
+So ändern sich die Zeiten im Lauf des Jahres von selbst.
+
+00:01:08.100 --> 00:01:14.617
+Der Timer bietet zwei Wege. Single Event
+sendet einen Befehl, und das ist alles.
+
+00:01:14.667 --> 00:01:21.850
+On Time und Off Time bestimmen einen Zeitraum.
+Dazwischen ist der Timer ständig aktiv.
+
+00:01:21.900 --> 00:01:27.650
+Nachts kommt starker Wind und der
+Schutz fährt beide Jalousien hoch.
+
+00:01:27.700 --> 00:01:37.117
+Nach dem Wind fährt nur die Jalousie mit aktivem Timer
+wieder herunter. Deshalb wählen wir On Time und Off Time.
+
+00:01:37.200 --> 00:01:43.617
+Wir beginnen mit den Büros, Zone Z1.
+Schalten Sie die Funktion mit Enable ein.
+
+00:01:43.667 --> 00:01:48.950
+Der erste Befehl ist On Time. Wählen
+Sie Dusk, also Sonnenuntergang.
+
+00:01:49.000 --> 00:01:55.383
+Die Jalousie fährt auf 100 % und
+die Lamellen schließen auf 90°.
+
+00:01:55.433 --> 00:02:00.617
+Der zweite Befehl ist Off Time bei Dawn, also Sonnenaufgang.
+
+00:02:00.667 --> 00:02:07.083
+Wählen Sie Standard Position. Voreingestellt
+sind 0 % und 0°, die Jalousie fährt also hoch.
+
+00:02:07.133 --> 00:02:20.283
+Kopieren Sie den Montag mit COPY auf die anderen Tage.
+
+00:02:20.367 --> 00:02:48.750
+Für das Geschäft in Zone Z10 wählen Sie Standard Position für On Time
+und Off Time. Der Timer hält die Jalousien die ganze Nacht oben.
+
+00:02:51.433 --> 00:03:09.017
+Kopieren Sie das Programm von Z1
+in die übrigen Büros und in Z9.
+
+00:03:09.067 --> 00:03:22.417
+Danach von Z10 in die übrigen Geschäfte.
+
+00:03:22.467 --> 00:03:33.417
+Auch Enable wurde kopiert. Prüfen Sie, ob die
+Funktion in jeder Zone eingeschaltet ist.
+
+00:03:33.500 --> 00:03:44.317
+In Zone Z9 sollen die Jalousien morgens nicht hochfahren.
+Ändern Sie dort Standard Position auf 100 % und 0°.
+
+00:03:44.367 --> 00:03:53.017
+Morgens öffnen sich nur die Lamellen. Dieselbe Position
+nutzt nun auch die Sonnenautomatik, wenn die Sonne weg ist.
+
+00:03:53.067 --> 00:03:57.317
+Speichern Sie die Einstellungen.
+
+00:04:00.000 --> 00:04:10.550
+Die Sonnenautomatik schützt das Gebäude vor Überhitzung. In
+den Büros will man die Jalousien aber auch selbst bedienen.
+
+00:04:10.600 --> 00:04:20.250
+Der Kompromiss ist der Modus Comfort. Nach einem Druck auf den
+Taster vor Ort bewegen Sonne und Timer diese Jalousien nicht mehr.
+
+00:04:20.300 --> 00:04:25.650
+Der Schutz vor Wind wirkt immer, ohne Ausnahme.
+
+00:04:25.733 --> 00:04:33.583
+Wählen Sie auf der Seite Energy - Mode
+Comfort. Der Modus wird sofort gesendet.
+
+00:04:33.633 --> 00:04:48.283
+Stellen Sie alle übrigen Zonen genauso ein.
+
+00:04:48.333 --> 00:04:56.550
+Die anderen drei Modi beschreibt die Hilfe.
+Öffnen Sie sie mit dem Fragezeichen.
+
+00:04:59.533 --> 00:05:07.417
+Die Jalousien müssen auch wieder zur Automatik
+zurückkehren. Dafür gibt es Reset to Auto.
+
+00:05:07.500 --> 00:05:19.783
+In Büros arbeitet man meist von 7:00 bis 17:00.
+Stellen Sie die Rückkehr auf 6:00 und 18:00 ein.
+
+00:05:19.833 --> 00:05:33.650
+Mit Update Position/Angle fährt die Jalousie
+sofort in die Position, die jetzt gilt.
+
+00:05:33.700 --> 00:06:03.950
+Kopieren Sie das auf die anderen Tage
+und dann in die Büros Z2 bis Z8.
+
+00:06:04.033 --> 00:06:43.917
+Geschäfte haben länger geöffnet. Stellen
+Sie die Rückkehr auf 6:00 und 23:00 ein.
+
+00:06:43.967 --> 00:07:13.550
+In der Gebäudeverwaltung, Z9, kehren die Jalousien
+bei Sonnenaufgang und Sonnenuntergang zurück.
+
+00:07:13.600 --> 00:07:17.283
+Speichern Sie zum Schluss alles mit Save.
+
+00:07:17.367 --> 00:07:24.250
+Fertig. Jeder Bereich hat sein eigenes Programm und
+die Jalousien lassen sich weiterhin selbst bedienen.

@@ -1,0 +1,144 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+Dieses Video knüpft an die vorigen an: Der EQSP32RE
+hat seine Firmware und BuCo ESP32 hat 13 Zonen.
+
+00:00:09.767 --> 00:00:17.950
+Viele Zonen sind leichter zu handhaben, wenn jede ihre
+Eigenschaften hat. Die Funktionen füllen daraus ihre Werte vor.
+
+00:00:18.000 --> 00:00:24.417
+Erstellen Sie die Zonenausrichtungen. Alle acht
+Himmelsrichtungen werden auf einmal hinzugefügt.
+
+00:00:24.467 --> 00:00:36.050
+Fügen Sie die Geschosse 1, 2 und 3 hinzu.
+
+00:00:36.133 --> 00:00:44.383
+Haken Sie bei jeder Zone Ausrichtung und Geschoss an. Die
+Ausrichtung zeigt der Grundriss: wohin die Fassade zeigt.
+
+00:00:44.433 --> 00:00:48.817
+Eine Zone kann in mehreren Geschossen liegen, wie diese hier.
+
+00:00:48.867 --> 00:01:06.150
+Fahren Sie mit den übrigen Zonen genauso fort.
+
+00:01:08.833 --> 00:01:18.150
+Wählen Sie die Wetterstation M13 und speichern Sie.
+
+00:01:18.233 --> 00:01:27.250
+Die M13 hat 8 Sonnensensoren. Nach Anleitung montiert, mit der Marke N
+nach Norden, zeigt Sensor 1 nach Norden, Sensor 2 nach Nordosten usw.
+
+00:01:27.300 --> 00:01:33.183
+Die Himmelsrichtung steht direkt im Namen des
+Sensors, zum Beispiel M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+Am Dachmast sind ein Windsensor und eine Windfahne. Schalten Sie Wind
+und Wind Direction ein. Der einzige Sensor ist schon zugeordnet.
+
+00:01:44.867 --> 00:01:52.683
+Wählen Sie den Grenzwert der Windgeschwindigkeit nach Empfehlung
+des Herstellers sowie nach Lage und Größe der Jalousie.
+
+00:01:52.733 --> 00:02:01.550
+Die Verzögerungen können je Zone anders sein, damit nicht alle
+Antriebe zugleich anlaufen. Bei Wind sollte On delay kurz bleiben.
+
+00:02:01.600 --> 00:02:08.950
+Für Wind, der gegen die Fassade bläst,
+gilt ein eigener, niedrigerer Grenzwert.
+
+00:02:09.000 --> 00:02:14.650
+Der Schutzwinkel ist bereits vorausgefüllt,
+weil die Zone ihre Ausrichtung hat.
+
+00:02:14.733 --> 00:02:22.250
+Azimut ist der Winkel von Norden im Uhrzeigersinn:
+Norden 0°, Osten 90°, Süden 180°, Westen 270°.
+
+00:02:22.300 --> 00:02:29.250
+Die Fassade von Z1 zeigt nach Osten, also 90°. Auf
+jeder Seite kommen 80° dazu: von 10° bis 170°.
+
+00:02:29.300 --> 00:02:43.083
+Für Wind aus diesem Bereich gilt der niedrigere Grenzwert.
+Aus allen anderen Richtungen gilt der allgemeine.
+
+00:02:43.133 --> 00:02:50.983
+Bei einer Nordfassade geht der Winkel über Norden hinweg,
+daher ist der Anfang größer als das Ende: 280° bis 80°.
+
+00:02:51.067 --> 00:02:59.950
+Hier legen Sie fest, was bei starkem Wind geschieht. Meist bleibt die
+Voreinstellung: Die Jalousie fährt in ihren schützenden Kasten hoch.
+
+00:03:00.000 --> 00:03:16.483
+Die übrigen Zonen stellen Sie durch Kopieren ein. Der Schutzwinkel wird
+nicht kopiert: Jede Zone erhält ihren eigenen nach ihrer Ausrichtung.
+
+00:03:16.533 --> 00:03:27.750
+Zone Z3 im Norden hat 280° bis 80°.
+
+00:03:30.433 --> 00:03:36.717
+Schalten Sie die Sonnenautomatik ein.
+
+00:03:36.767 --> 00:03:45.250
+Um im Winter die Sonnenwärme zu nutzen, sperren wir die Sonnenautomatik
+von Oktober bis März. Sie arbeitet von April bis September.
+
+00:03:45.300 --> 00:03:50.117
+Die Zone zeigt nach Osten, wählen Sie also den Sensor mit E.
+
+00:03:50.167 --> 00:04:09.650
+Wählen Sie in jeder Zone den Sensor nach ihrer Ausrichtung.
+
+00:04:09.700 --> 00:04:14.850
+Hier können Sie die Standardwerte lassen.
+
+00:04:14.900 --> 00:04:23.850
+Wählen Sie, was die Jalousie bei Sonne tun soll. Sun Tracking wendet
+die Lamellen im Tagesverlauf nach Azimut der Sonne, Datum und Uhrzeit.
+
+00:04:23.900 --> 00:04:28.850
+Die Ausrichtung ist aus den Eigenschaften
+der Zone schon vorausgefüllt.
+
+00:04:28.900 --> 00:04:37.950
+Sun Tracking braucht genau abgestimmte Wendezeit, Start Delay Time und
+Backslash. Vielleicht bevorzugen Sie die feste Position 100 % und 45°.
+
+00:04:38.000 --> 00:04:47.017
+Wenn die Sonne weg ist, fahren die Jalousien hoch. Standard Position
+lässt sich in den Einstellungen ändern, voreingestellt sind 0 % und 0°.
+
+00:04:47.067 --> 00:04:51.850
+Auch dieser Bereich ist nach der Ausrichtung vorausgefüllt.
+
+00:04:51.933 --> 00:05:06.283
+Die Sonne erreicht die Fenster nur aus diesem Bereich: Ausrichtung der
+Fassade minus 80° und plus 80°. Sonst senken sich die Jalousien nicht.
+
+00:05:06.367 --> 00:05:09.850
+Elevation Angle können Sie unverändert lassen.
+
+00:05:09.900 --> 00:05:18.083
+Wenn ein 3D-Modell des Gebäudes vorliegt, können Sie Shadow
+Management aktivieren. Diesem Thema widmet sich ein eigenes Video.
+
+00:05:20.767 --> 00:05:36.383
+Kopieren Sie die Sonneneinstellungen in die übrigen Zonen.
+Gewählte Sensoren und Winkel jeder Fassade bleiben.
+
+00:05:36.433 --> 00:05:49.517
+Zone Z4 hat ihren eigenen Sensor und ihren eigenen Bereich.
+
+00:05:49.567 --> 00:05:53.683
+Speichern Sie zum Schluss alles.
+
+00:05:53.767 --> 00:06:00.050
+Wind und Sonne sind eingestellt. Weitere
+automatische Funktionen zeigt das nächste Video.

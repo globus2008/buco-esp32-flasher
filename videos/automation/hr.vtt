@@ -1,0 +1,142 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+Ovaj video nastavlja se na prethodne: EQSP32RE
+ima firmware, a BuCo ESP32 ima 13 zona.
+
+00:00:09.767 --> 00:00:17.950
+S više zona lakše je raditi kad svaka ima svoja svojstva.
+Funkcije iz njih same unaprijed popunjavaju vrijednosti.
+
+00:00:18.000 --> 00:00:24.417
+Izradite orijentacije zona. Svih osam
+strana svijeta dodaje se odjednom.
+
+00:00:24.467 --> 00:00:36.050
+Dodajte katove 1, 2 i 3.
+
+00:00:36.133 --> 00:00:44.383
+Svakoj zoni označite orijentaciju i kat. Orijentaciju
+očitajte s tlocrta: kamo je fasada okrenuta.
+
+00:00:44.433 --> 00:00:48.817
+Zona može biti na više katova, kao ova.
+
+00:00:48.867 --> 00:01:06.150
+Na isti način nastavite s ostalim zonama.
+
+00:01:08.833 --> 00:01:18.150
+Odaberite meteorološku stanicu M13 i spremite.
+
+00:01:18.233 --> 00:01:27.250
+M13 ima 8 senzora sunca. Ako je montirana prema uputama, oznakom N
+prema sjeveru, senzor 1 gleda na sjever, senzor 2 na sjeveroistok itd.
+
+00:01:27.300 --> 00:01:33.183
+Stranu svijeta vidite u nazivu senzora,
+na primjer M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+Na stupu na krovu imamo senzor vjetra i vjetrokaz. Uključite
+Wind i Wind Direction. Jedini senzor dodjeljuje se sam.
+
+00:01:44.867 --> 00:01:52.683
+Granicu brzine vjetra odaberite prema preporuci
+proizvođača te položaju i veličini žaluzine.
+
+00:01:52.733 --> 00:02:01.550
+Odgode mogu biti različite po zonama, da se svi motori ne pokrenu
+odjednom. Odgodu uključivanja za vjetar ostavite kratkom.
+
+00:02:01.600 --> 00:02:08.950
+Za vjetar koji puše prema fasadi
+vrijedi vlastita, niža granica.
+
+00:02:09.000 --> 00:02:14.650
+Zaštitni kut već je popunjen jer zona ima zadanu orijentaciju.
+
+00:02:14.733 --> 00:02:22.250
+Azimut je kut od sjevera u smjeru kazaljke na
+satu: sjever 0°, istok 90°, jug 180°, zapad 270°.
+
+00:02:22.300 --> 00:02:29.250
+Fasada Z1 okrenuta je na istok, dakle 90°. Na
+svaku stranu dodajemo 80°: od 10° do 170°.
+
+00:02:29.300 --> 00:02:43.083
+Za vjetar iz ovog isječka vrijedi niža granica.
+Za ostale smjerove vrijedi opća granica.
+
+00:02:43.133 --> 00:02:50.983
+Kod sjeverne fasade kut prolazi preko sjevera,
+zato je početak veći od kraja: 280° do 80°.
+
+00:02:51.067 --> 00:02:59.950
+Ovdje postavljate što se događa pri jakom vjetru. Vjerojatno ćete
+ostaviti zadanu vrijednost: žaluzina se diže u sigurnost kutije.
+
+00:03:00.000 --> 00:03:16.483
+Ostale zone postavite kopiranjem. Zaštitni kut se ne
+kopira: svaka zona dobiva svoj prema orijentaciji.
+
+00:03:16.533 --> 00:03:27.750
+Zona Z3 na sjeveru ima 280° do 80°.
+
+00:03:30.433 --> 00:03:36.717
+Uključite automatiku sunca.
+
+00:03:36.767 --> 00:03:45.250
+Da zimi iskoristimo sunčevu toplinu, blokiramo automatiku
+sunca od listopada do ožujka. Radi od travnja do rujna.
+
+00:03:45.300 --> 00:03:50.117
+Zona je okrenuta na istok, zato odaberite senzor s oznakom E.
+
+00:03:50.167 --> 00:04:09.650
+U svakoj zoni odaberite senzor prema njezinoj orijentaciji.
+
+00:04:09.700 --> 00:04:14.850
+Ovdje možete ostaviti zadane vrijednosti.
+
+00:04:14.900 --> 00:04:23.850
+Odaberite što žaluzina radi kad sja sunce. Sun Tracking tijekom
+dana naginje lamele prema azimutu sunca, datumu i vremenu.
+
+00:04:23.900 --> 00:04:28.850
+Orijentacija je već popunjena prema svojstvima zone.
+
+00:04:28.900 --> 00:04:37.950
+Sun Tracking traži precizno podešeno vrijeme nagiba, Start Delay
+Time i Backslash. Možda ćete radije odabrati položaj 100 % i 45°.
+
+00:04:38.000 --> 00:04:47.017
+Kad sunce zađe, žaluzine se podižu. Standard Position
+može se promijeniti u postavkama, zadano je 0 % i 0°.
+
+00:04:47.067 --> 00:04:51.850
+I ovaj je raspon popunjen prema orijentaciji.
+
+00:04:51.933 --> 00:05:06.283
+Sunce sja u prozore samo iz ovog isječka: orijentacija fasade
+minus 80° i plus 80°. Izvan njega automatika ne spušta žaluzine.
+
+00:05:06.367 --> 00:05:09.850
+Elevation Angle možete ostaviti bez promjene.
+
+00:05:09.900 --> 00:05:18.083
+Ako je dostupan 3D model zgrade, možete aktivirati
+Shadow Management. Toj je temi posvećen zaseban video.
+
+00:05:20.767 --> 00:05:36.383
+Postavke sunca kopirajte u ostale zone.
+Odabrani senzori i kutovi svake fasade ostaju.
+
+00:05:36.433 --> 00:05:49.517
+Zona Z4 ima svoj senzor i svoj raspon.
+
+00:05:49.567 --> 00:05:53.683
+Na kraju sve spremite.
+
+00:05:53.767 --> 00:06:00.050
+Vjetar i sunce su postavljeni. Ostale
+automatske funkcije prikazuje sljedeći video.

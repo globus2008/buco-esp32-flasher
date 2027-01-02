@@ -1,0 +1,211 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.517
+Shadow Management lässt Jalousien offen, solange ihre Fenster
+im Schatten liegen. Dieses Video zeigt die Einrichtung.
+
+00:00:10.567 --> 00:00:18.217
+Öffnen Sie auf der Seite von BuCo ESP32 „Building model“ und
+wählen Sie die IFC-Datei. Sie bleibt auf Ihrem Computer.
+
+00:00:18.267 --> 00:00:25.150
+Die Seite findet die Fenster selbst.
+Durch Ziehen drehen Sie das Gebäude.
+
+00:00:25.200 --> 00:00:34.183
+Lassen Sie weg, was keine Jalousien hat: hier das
+unterste Kellergeschoss, das Dach und die Attika.
+
+00:00:34.233 --> 00:00:40.950
+Es bleiben 640 Antriebe. Das ist eine Schätzung:
+Prüfen Sie Fenstertypen und Größengrenzen.
+
+00:00:41.000 --> 00:00:52.917
+Wählen Sie einen Tag und spielen Sie ihn ab. Gelbe
+Fenster haben Sonne, grüne liegen im Schatten.
+
+00:00:55.600 --> 00:01:02.617
+Prüfen Sie Lage und Norden auf der Karte und bestätigen
+Sie. Die Karte zeigen wir in diesem Video nicht.
+
+00:01:02.667 --> 00:01:09.417
+Laden Sie dann die umliegenden Gebäude aus
+OpenStreetMap. Korrigieren Sie geschätzte Höhen.
+
+00:01:09.467 --> 00:01:30.550
+Auch die Nachbarn werfen Schatten. Das zählt
+vor allem im Winter, wenn die Sonne tief steht.
+
+00:01:30.600 --> 00:01:38.217
+Lassen Sie nun die Zonen vorschlagen. BuCo
+ESP32 hat bis zu 32, wir verwenden hier 16.
+
+00:01:38.267 --> 00:01:46.683
+Jede Farbe ist eine Zone: Fenster mit
+gleicher Richtung und ähnlichem Schatten.
+
+00:01:46.733 --> 00:01:54.650
+Zur gewählten Zone sehen Sie das ganze Jahr. Gelb
+heißt: Die Sonne erreicht mindestens ein Fenster.
+
+00:01:54.700 --> 00:02:01.817
+Sie können Zonen umbenennen, verbinden oder teilen.
+Wählen Sie das Endprodukt und bestätigen Sie die Zonen.
+
+00:02:01.900 --> 00:02:09.583
+„Facade views (PDF)“ bringt die Zonen auf Papier.
+Wählen Sie im Druckfenster „Als PDF speichern“.
+
+00:02:09.667 --> 00:02:15.717
+Das Dokument zeigt jede Fassade mit ihren
+Fenstern und der Zahl der Antriebe je Geschoss.
+
+00:02:15.767 --> 00:02:23.717
+Die Zahl im Fenster ist seine Zone. Nach diesen
+Zahlen teilen Sie das Gebäude vor Ort in Zonen auf.
+
+00:02:23.767 --> 00:02:29.950
+Wie das geht, zeigt das Video „Inbetriebnahme“.
+Der Link steht unter diesem Video.
+
+00:02:32.633 --> 00:02:38.283
+Weiter zum Register „Wiring diagram“. Die
+Zeichnung ändert sich nach jeder Antwort.
+
+00:02:38.333 --> 00:02:45.650
+Antriebe 230 V AC, Motor Controller in
+der Zwischendecke, je vier Antriebe.
+
+00:02:45.700 --> 00:02:53.417
+Geben Sie die Zahl der Antriebe ein: 640. Das ergibt mit
+Reserve 176 Steuergeräte. Das Gebäude hat mehrere Stockwerke.
+
+00:02:53.467 --> 00:02:59.183
+Ein IB+ Bus trägt 100 Steuergeräte. Deshalb
+ergänzt die Seite einen IB/IB+ Repeater.
+
+00:02:59.233 --> 00:03:05.183
+Haken Sie „Wind direction“ an, dann
+wird die Wetterstation M13 verwendet.
+
+00:03:05.233 --> 00:03:11.717
+Vier Windsensoren: einer im M13, drei weitere
+sind Soliris an den Eingängen von BuCo ESP32.
+
+00:03:11.767 --> 00:03:16.350
+Ergänzen Sie den Überspannungsschutz der Wetterstation.
+
+00:03:16.400 --> 00:03:34.117
+Vergrößert sehen Sie jede Klemme. Unten steht die Teileliste.
+Die Zeichnung zeigt einen typischen Teil der Anlage.
+
+00:03:34.167 --> 00:03:40.117
+Speichern Sie die Zeichnung für AutoCAD,
+drucken Sie sie oder speichern Sie sie als PDF.
+
+00:03:40.167 --> 00:03:46.750
+„Share link“ kopiert einen Link zu dieser Zeichnung.
+Senden Sie ihn einem Kollegen oder dem Kunden.
+
+00:03:46.833 --> 00:03:52.650
+Der Link öffnet dieselbe Zeichnung mit allen
+Antworten, man kann damit weiterarbeiten.
+
+00:03:52.733 --> 00:03:58.617
+„Settings file for BuCo ESP32“ vereint
+Gebäude und Verdrahtung in einer Datei.
+
+00:03:58.667 --> 00:04:07.250
+Das Fenster listet auch auf, was vor Ort
+noch zu tun ist. Speichern Sie die Datei.
+
+00:04:09.933 --> 00:04:16.283
+Das ist BuCo ESP32 vor dem Import. Wir nutzen
+die PC-Version; das Gerät hat dieselben Seiten.
+
+00:04:16.333 --> 00:04:24.150
+Öffnen Sie Settings - Options - Load/Save, Register
+Computer, und drücken Sie „Copy from computer“.
+
+00:04:24.200 --> 00:04:30.550
+Lesen Sie, was ersetzt wird, und bestätigen Sie.
+Die Datei ist nun als Sicherung gespeichert.
+
+00:04:30.600 --> 00:04:37.517
+Gehen Sie zurück zu Backups und drücken
+Sie Load. BuCo ESP32 startet neu.
+
+00:04:37.567 --> 00:04:42.283
+Alle 16 Zonen sind da, mit Namen, Sensoren und Schattendaten.
+
+00:04:42.333 --> 00:04:51.150
+Noch ist keine Funktion eingeschaltet. Öffnen
+Sie Comfort - Sun und schalten Sie Sun ein.
+
+00:04:51.200 --> 00:04:57.783
+Sun ON legt fest, wohin die Jalousien bei
+Sonne fahren: 100 % ab, Lamellen auf 45 Grad.
+
+00:04:57.833 --> 00:05:04.650
+Sun OFF legt fest, was ohne Sonne geschieht. Mit
+Standard Position öffnen die Jalousien wieder.
+
+00:05:04.700 --> 00:05:10.883
+Der Bildschirm Shadow Management zeigt,
+wann die Sonne heute diese Zone erreicht.
+
+00:05:10.933 --> 00:05:20.350
+Machen Sie dasselbe in jeder Zone.
+
+00:05:20.400 --> 00:05:23.050
+Drücken Sie dann Save.
+
+00:05:23.100 --> 00:05:32.750
+Test Mode spielt einen Tag schneller ab. Am
+echten Gerät bewegt er die echten Produkte.
+
+00:05:32.800 --> 00:05:37.817
+Laden Sie das Wetter Ihres Ortes.
+Die simulierten Sensoren folgen ihm.
+
+00:05:37.867 --> 00:05:44.450
+Wählen Sie Tag und Startzeit. Wir nehmen
+einen sonnigen 21. März ab 6 Uhr morgens.
+
+00:05:47.133 --> 00:05:52.317
+Starten Sie den Test. Links ist das
+Gebäudemodell, rechts BuCo ESP32.
+
+00:05:52.367 --> 00:05:59.850
+Beide zeigen dieselbe Zeit. Für das Video haben wir die
+Zeit links angepasst; die Seiten sind nicht verbunden.
+
+00:05:59.900 --> 00:06:07.950
+Die Sonne geht auf und erreicht zuerst die Ostseite.
+Sie ist noch schwach, deshalb wartet BuCo ESP32.
+
+00:06:08.000 --> 00:06:21.083
+Jetzt ist es hell genug. Nach der Verzögerungszeit
+schließen nur die Zonen mit Sonne.
+
+00:06:21.133 --> 00:06:39.850
+Ein Sonnensensor sieht den Schatten auf der Fassade nicht.
+Shadow Management kennt ihn und lässt diese Zonen offen.
+
+00:06:39.900 --> 00:06:56.717
+Die Sonne wandert weiter. Zonen, die
+jetzt im Schatten liegen, öffnen wieder.
+
+00:06:56.767 --> 00:07:17.350
+Am Nachmittag hat die Westseite Sonne.
+
+00:07:17.400 --> 00:07:34.817
+Die Sonne geht unter und die letzten Zonen öffnen.
+
+00:07:34.867 --> 00:07:40.917
+Jede Zone folgte ihrer eigenen Sonne, mit
+einer Wetterstation für das ganze Gebäude.
+
+00:07:40.967 --> 00:07:49.917
+Vor Ort: Produkte prüfen, Laufzeiten eingeben, Antriebe
+den Zonen zuordnen und Wind mit Grenzwerten einschalten.

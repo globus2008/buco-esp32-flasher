@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+Ez a videó az előzőek folytatása: az EQSP32RE firmware-e
+telepítve van, a BuCo ESP32-ben pedig 13 zóna van.
+
+00:00:09.767 --> 00:00:17.950
+Sok zónával könnyebb dolgozni, ha mindegyiknek megvannak a
+tulajdonságai. A funkciók ezekből töltik ki előre az értékeiket.
+
+00:00:18.000 --> 00:00:24.417
+Hozza létre a zónák tájolásait. Mind
+a nyolc égtáj egyszerre kerül be.
+
+00:00:24.467 --> 00:00:36.050
+Adja hozzá az 1., 2. és 3. szintet.
+
+00:00:36.133 --> 00:00:44.383
+Minden zónánál jelölje be a tájolást és a szintet. A
+tájolást az alaprajz mutatja: merre néz a homlokzat.
+
+00:00:44.433 --> 00:00:48.817
+Egy zóna több szinten is lehet, mint ez itt.
+
+00:00:48.867 --> 00:01:06.150
+Folytassa ugyanígy a többi zónával.
+
+00:01:08.833 --> 00:01:18.150
+Válassza ki az M13 időjárás-állomást, és mentse.
+
+00:01:18.233 --> 00:01:27.250
+Az M13 8 napérzékelőt tartalmaz. Az útmutató szerint, N jelével
+észak felé szerelve az 1. érzékelő északra, a 2. északkeletre néz.
+
+00:01:27.300 --> 00:01:33.183
+Az égtáj az érzékelő nevében
+látható, például M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+A tetőárbocon szélérzékelő és szélirányjelző van. Kapcsolja be: Wind
+és Wind Direction. Az egyetlen érzékelő magától hozzárendelődik.
+
+00:01:44.867 --> 00:01:52.683
+A szélsebesség határértékét a gyártó ajánlása, valamint
+a zsaluzia helye és mérete szerint válassza meg.
+
+00:01:52.733 --> 00:02:01.550
+A késleltetés zónánként eltérhet, hogy ne minden motor induljon
+egyszerre. Szélnél a bekapcsolási késleltetés maradjon rövid.
+
+00:02:01.600 --> 00:02:08.950
+A homlokzatnak fújó szélre saját,
+alacsonyabb határérték vonatkozik.
+
+00:02:09.000 --> 00:02:14.650
+A védett szög már ki van töltve,
+mert a zóna tájolása meg van adva.
+
+00:02:14.733 --> 00:02:22.250
+Az azimut az északtól az óramutató járásával egyező irányban
+mért szög: észak 0°, kelet 90°, dél 180°, nyugat 270°.
+
+00:02:22.300 --> 00:02:29.250
+A Z1 homlokzata keletre néz, ez 90°. Mindkét
+oldalra 80°-ot adunk: 10°-tól 170°-ig.
+
+00:02:29.300 --> 00:02:43.083
+Az ebből a tartományból fújó szélre az alacsonyabb
+határérték érvényes. Minden más irányból az általános.
+
+00:02:43.133 --> 00:02:50.983
+Északi homlokzatnál a szög átmegy az északon, ezért
+a kezdete nagyobb a végénél: 280°-tól 80°-ig.
+
+00:02:51.067 --> 00:02:59.950
+Itt állítható be, mi történjen erős szélben. Valószínűleg marad
+az alapérték: a zsaluzia felhúzódik a tokja biztonságába.
+
+00:03:00.000 --> 00:03:16.483
+A többi zónát másolással állítsa be. A védett szög nem
+másolódik: minden zóna a tájolása szerint kapja meg a sajátját.
+
+00:03:16.533 --> 00:03:27.750
+Az északi Z3 zóna tartománya 280°-tól 80°-ig tart.
+
+00:03:30.433 --> 00:03:36.717
+Kapcsolja be a napautomatikát.
+
+00:03:36.767 --> 00:03:45.250
+Hogy télen kihasználjuk a nap melegét, októbertől márciusig
+letiltjuk a napautomatikát. Áprilistól szeptemberig működik.
+
+00:03:45.300 --> 00:03:50.117
+A zóna keletre néz, ezért az E jelű érzékelőt válassza.
+
+00:03:50.167 --> 00:04:09.650
+Minden zónában a tájolása szerint válassza ki az érzékelőt.
+
+00:04:09.700 --> 00:04:14.850
+Itt meghagyhatja az alapértékeket.
+
+00:04:14.900 --> 00:04:23.850
+Válassza ki, mit tegyen a zsaluzia napsütésben. A Sun Tracking a nap
+azimutja, a dátum és az idő szerint dönti a lamellákat napközben.
+
+00:04:23.900 --> 00:04:28.850
+A tájolás a zóna tulajdonságai alapján már ki van töltve.
+
+00:04:28.900 --> 00:04:37.950
+A Sun Trackinghez pontos döntési idő, Start Delay Time és
+Backslash kell. Talán jobb a rögzített 100 % és 45° helyzet.
+
+00:04:38.000 --> 00:04:47.017
+Ha a nap eltűnik, a zsaluziák felhúzódnak. A Standard
+Position a beállításokban módosítható, alapértéke 0 % és 0°.
+
+00:04:47.067 --> 00:04:51.850
+Ez a tartomány is a tájolás szerint van kitöltve.
+
+00:04:51.933 --> 00:05:06.283
+A nap csak innen süt be az ablakokon: a homlokzat tájolása mínusz
+80° és plusz 80°. Ezen kívül a zsaluziák nem ereszkednek le.
+
+00:05:06.367 --> 00:05:09.850
+Az Elevation Angle változatlanul hagyható.
+
+00:05:09.900 --> 00:05:18.083
+Ha rendelkezésre áll az épület 3D-modellje, bekapcsolhatja
+a Shadow Managementet. Erről a témáról külön videó szól.
+
+00:05:20.767 --> 00:05:36.383
+Másolja a napbeállításokat a többi zónába. A kiválasztott
+érzékelők és az egyes homlokzatok szögei megmaradnak.
+
+00:05:36.433 --> 00:05:49.517
+A Z4 zónának saját érzékelője és saját tartománya van.
+
+00:05:49.567 --> 00:05:53.683
+Végül mentsen el mindent.
+
+00:05:53.767 --> 00:06:00.050
+A szél és a nap be van állítva. A további
+automatikus funkciókat a következő videó mutatja be.

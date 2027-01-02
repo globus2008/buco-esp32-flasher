@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "version": "1.0.434",
+      "date": "2027-01-02",
+      "notes": [
+        "feat: adjustable time without wind before Error, beep on error",
+        "fix: Home Assistant - every device has its own ID",
+        "fix: KNX - values repeated completely, diagnostics sent less often",
+        "feat: KNX - own addresses for every device",
+        "feat: BACnet - own Device ID and name for every device",
+        "feat: own address in the local network for every device",
+        "feat: Wi-Fi access point - own name for every device, name can be hidden",
+        "fix: video help - captions could belong to another version of the video",
+        "feat: video Shadow Management - zones on paper and sharing the wiring diagram",
+        "feat: building model - facade views for printing (PDF)"
+      ]
+    }
+  ]
+}

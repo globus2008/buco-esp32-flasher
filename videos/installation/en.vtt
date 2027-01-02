@@ -1,0 +1,219 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.650
+An office and shopping centre with three storeys.
+Its windows will have exterior venetian blinds.
+
+00:00:09.700 --> 00:00:15.817
+The task: central control, protection
+against wind, sun automation and timers.
+
+00:00:15.867 --> 00:00:20.650
+In the rooms, push-buttons will control the blinds in groups.
+
+00:00:20.700 --> 00:00:26.950
+Compare the views with the floor plan
+and find out which facade is which.
+
+00:00:27.000 --> 00:00:32.883
+Mark the north in the floor plan. You need
+it to divide the building into zones.
+
+00:00:35.567 --> 00:00:43.517
+First mark every motor: 29 on the ground
+floor, 107 on each of the two floors above.
+
+00:00:43.567 --> 00:00:50.850
+A zone is a group of blinds that should behave
+alike. Where something differs, a new zone begins.
+
+00:00:50.900 --> 00:00:58.850
+Every facade gets the sun at a different
+time, so every facade is a zone of its own.
+
+00:00:58.900 --> 00:01:06.150
+The projecting part shades its neighbours. Parts with
+a clearly different shade belong to different zones.
+
+00:01:06.200 --> 00:01:12.917
+Here the shadow is small. Z1 and Z8 are separate
+mainly because their rooms are used differently.
+
+00:01:12.967 --> 00:01:20.550
+The ground floor has higher blinds. They run for
+a different time, so they need their own zones.
+
+00:01:20.600 --> 00:01:27.317
+A shop needs other settings than offices.
+That is also a reason for another zone.
+
+00:01:27.367 --> 00:01:34.017
+Never mix different products, such as
+blinds, screens and awnings, in one zone.
+
+00:01:34.067 --> 00:01:40.417
+On high buildings the wind is stronger at
+the top. Divide the facade by height too.
+
+00:01:40.467 --> 00:01:46.650
+Another user or company wants its own
+settings, and therefore its own zones.
+
+00:01:46.700 --> 00:01:52.117
+The result is 13 zones. BuCo ESP32 can control up to 32.
+
+00:01:54.800 --> 00:02:00.517
+Now add the Motor Controllers. Place them close to the motors.
+
+00:02:00.567 --> 00:02:06.917
+This is what the symbols stand for: one version
+for up to 4 motors, a smaller one for 2.
+
+00:02:06.967 --> 00:02:11.150
+Every motor has its own cable to the Motor Controller.
+
+00:02:11.200 --> 00:02:18.450
+Then the push-buttons and their cables. One can control
+a whole group, even over several Motor Controllers.
+
+00:02:18.500 --> 00:02:24.850
+For a group push-button, link the Up and
+Down terminals of the Motor Controllers.
+
+00:02:24.900 --> 00:02:31.483
+Are the Motor Controllers linked by the bus? Then
+C leads to the push-button from one of them only.
+
+00:02:31.533 --> 00:02:38.283
+Separate Motor Controllers without the bus are
+different: there C has to be connected to each of them.
+
+00:02:38.333 --> 00:02:43.717
+The whole building: 243 motors, 67
+Motor Controllers and 23 push-buttons.
+
+00:02:46.400 --> 00:02:53.050
+Every Motor Controller has a label in two
+parts. Both carry the same unique ID.
+
+00:02:53.100 --> 00:02:59.150
+Tear off the larger part with the bar code.
+The other one stays visible on the device.
+
+00:02:59.200 --> 00:03:04.250
+Stick it into the floor plan, at the
+place where the Motor Controller is.
+
+00:03:04.300 --> 00:03:11.350
+Later you will see at once which ID belongs to
+which zone. Nobody has to search the building.
+
+00:03:14.033 --> 00:03:19.617
+The IB+ bus links the Motor Controllers
+in a line, one after another.
+
+00:03:19.667 --> 00:03:24.383
+The floors are connected to a common riser.
+
+00:03:24.433 --> 00:03:31.083
+The bus must not form a ring. It takes up to 100
+Motor Controllers and 1000 m; here there are 67.
+
+00:03:31.133 --> 00:03:37.183
+Always connect all 4 wires: C, Up, Down and
+Data. You will need them for the tests.
+
+00:03:37.233 --> 00:03:41.950
+Lay the bus at least 10 cm away from 230 V cables.
+
+00:03:42.000 --> 00:03:48.283
+In the switchboard there is the EQSP32 with
+BuCo ESP32, its 24 V supply and the network.
+
+00:03:48.333 --> 00:03:54.383
+The weather station M13 is on the roof.
+Turn the mark N on its foot to the north.
+
+00:03:54.433 --> 00:04:00.617
+The Supply Box from the same set powers the M13.
+The sensor bus goes straight to the EQSP32.
+
+00:04:00.667 --> 00:04:06.383
+The IB+ bus goes from the EQSP32 to the
+Supply Box and on to the Motor Controllers.
+
+00:04:06.433 --> 00:04:12.917
+Surge protection belongs to both cables from the
+roof. The terminals are in the guide of the M13.
+
+00:04:12.967 --> 00:04:18.350
+And this is the whole system in one diagram.
+
+00:04:21.033 --> 00:04:28.517
+From experience, 90 % of installations have some wiring
+fault. So test from the very first Motor Controller.
+
+00:04:28.567 --> 00:04:34.383
+Briefly connect C and Up on the
+IB+ connector: all blinds go up.
+
+00:04:34.433 --> 00:04:37.917
+C and Down: all blinds go down.
+
+00:04:37.967 --> 00:04:42.617
+Do this only on the IB+ connector, never on 230 V terminals!
+
+00:04:42.667 --> 00:04:49.683
+A motor goes the wrong way? Switch off the
+supply and swap its Up and Down wires.
+
+00:04:49.733 --> 00:04:56.517
+Connect the push-buttons only after this test.
+A wrongly wired one would hide the fault.
+
+00:04:56.567 --> 00:05:03.750
+Repeat the test after every finished section. If
+a part does not react, look at its beginning.
+
+00:05:03.833 --> 00:05:10.417
+The piece of wire does not test the Data wire. BuCo
+ESP32 has the function "Test Bus Wires" for it.
+
+00:05:10.467 --> 00:05:17.183
+Click "Start Test". It runs until you stop
+it, so you can walk through the building.
+
+00:05:17.267 --> 00:05:23.550
+The LEDs of all Motor Controllers blink
+with pauses? The bus is wired correctly.
+
+00:05:23.600 --> 00:05:29.350
+Only a part blinks? Somewhere before
+the silent part a wire is disconnected.
+
+00:05:29.400 --> 00:05:36.417
+Nothing blinks? C and Data are often swapped.
+One place is enough to stop the whole bus.
+
+00:05:36.467 --> 00:05:45.350
+Then connect the bus section by section, from the first Motor
+Controller. Where the blinking ends, there is the fault.
+
+00:05:45.467 --> 00:05:48.617
+At the end click "Stop Test".
+
+00:05:48.700 --> 00:05:58.383
+The final test is on the page "Test
+Zones". Choose "Whole Installation".
+
+00:05:58.467 --> 00:06:05.417
+Step 1 moves all blinds down, step 2 up. Walk
+through the building and check every blind.
+
+00:06:05.467 --> 00:06:10.717
+Always finish with step 3, otherwise
+the push-buttons stay locked.
+
+00:06:10.767 --> 00:06:17.583
+The wiring is right. The installation is ready
+for the settings, which the next video shows.

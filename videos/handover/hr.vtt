@@ -1,0 +1,220 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.750
+Ovaj video nastavlja se na prethodne: EQSP32RE
+ima firmware, a BuCo ESP32 ima 13 zona.
+
+00:00:10.800 --> 00:00:14.483
+Automatika vjetra, sunca i vremena je postavljena.
+
+00:00:14.567 --> 00:00:23.117
+Korisnik želi svim trgovinama u prizemlju, zonama
+Z10 do Z13, upravljati jednim grupnim tipkalom.
+
+00:00:23.167 --> 00:00:29.283
+To omogućuje Area: skupina zona sa zajedničkim upravljanjem.
+
+00:00:29.367 --> 00:00:35.117
+Zadanu „All Zones“ ostavite i dodajte još jednu Area.
+
+00:00:35.167 --> 00:00:46.383
+Imenujte je i označite zone Z10 do Z13.
+
+00:00:46.433 --> 00:00:50.483
+Promjenu spremite pomoću Save.
+
+00:00:53.167 --> 00:01:01.283
+Trgovinama će se upravljati na dva načina:
+žičnim tipkalom na zidu i telefonom.
+
+00:01:01.367 --> 00:01:11.417
+Počinjemo s tipkalom. Ulazu DIO11
+dodijelite Area Shops i naredbu Up.
+
+00:01:11.467 --> 00:01:17.983
+DIO12 dobiva istu Area i naredbu Down.
+
+00:01:18.033 --> 00:01:25.417
+DIO9 i DIO10 ostaju zadani za tipkalo cijele zgrade.
+
+00:01:25.500 --> 00:01:34.517
+Spajanje ćete naći u kartici
+„Wiring diagram“ na ovoj stranici.
+
+00:01:34.567 --> 00:01:44.750
+Naša instalacija: M13 sa Supply Boxom i dva grupna
+tipkala, jedno za cijelu zgradu, drugo za trgovine.
+
+00:01:44.800 --> 00:01:57.650
+Nacrt prikazuje jedno od njih: tipkalo cijele zgrade na DIO9 i
+DIO10. Tipkalo trgovina spojite jednako, samo na DIO11 i DIO12.
+
+00:02:00.333 --> 00:02:09.117
+Sada telefon. Vlasnik trgovina dobiva vlastiti
+račun kako bi upravljao samo svojim dijelom.
+
+00:02:09.167 --> 00:02:14.917
+U zgradi je dovoljan telefon spojen na istu mrežu.
+
+00:02:14.967 --> 00:02:24.383
+Izvan nje potrebni su internet i zaštićeni VPN
+pristup. Postavlja ga administrator mreže.
+
+00:02:24.433 --> 00:02:34.917
+Ne koristi se nikakav račun u oblaku. Sigurnost je potpuno u rukama
+vlasnika zgrade, što je u doba hakerskih napada velika prednost.
+
+00:02:35.000 --> 00:02:49.983
+Najprije izradite račun administratora.
+
+00:02:50.033 --> 00:02:57.550
+Administrator uvijek smije koristiti sve
+funkcije. Taj se račun ne može ograničiti.
+
+00:02:57.600 --> 00:03:03.650
+Zatim uključite User Management.
+Od sada se svatko mora prijaviti.
+
+00:03:03.700 --> 00:03:13.350
+Bez e-pošte zaboravljena se lozinka ne može obnoviti.
+Tu važnu zaštitu postavljamo u sljedećem koraku.
+
+00:03:13.400 --> 00:03:25.183
+Dodajte račun za vlasnika trgovina s ulogom User.
+
+00:03:25.233 --> 00:03:36.450
+Računu dopustite pristup zonama Z10 do Z13 i Area Shops.
+
+00:03:36.500 --> 00:03:47.483
+U kartici Functions ostavite dopuštene radne funkcije.
+Sigurnosne, primjerice vjetar, ostaju zaključane za ovaj račun.
+
+00:03:47.533 --> 00:03:51.450
+Sada kliknite na „Configure Email Notification“.
+
+00:03:51.533 --> 00:03:59.017
+Uključite obavijesti i unesite svoju
+adresu. BuCo ESP32 na nju javlja i smetnje.
+
+00:03:59.067 --> 00:04:10.217
+Unesite poslužitelj e-pošte i podatke za
+prijavu. Daje ih vaš davatelj e-pošte.
+
+00:04:10.267 --> 00:04:18.217
+Isprobajte to tipkom SEND TEST EMAIL.
+Uređaju je za to potreban pristup internetu.
+
+00:04:18.267 --> 00:04:22.383
+Kad e-pošta stigne, spremite pomoću Save.
+
+00:04:25.067 --> 00:04:31.217
+Isprobajmo račun vlasnika na telefonu.
+
+00:04:31.267 --> 00:04:35.483
+Vlasnik vidi samo svoje zone Z10 do Z13.
+
+00:04:35.533 --> 00:04:41.817
+U izborniku nema stavke Settings, pa
+se ništa ne može slučajno promijeniti.
+
+00:04:41.867 --> 00:04:53.850
+U Area Control jedan dodir spušta žaluzine svih trgovina.
+
+00:04:53.900 --> 00:05:03.350
+I jedan dodir ponovno ih podiže.
+
+00:05:03.400 --> 00:05:12.683
+Na stranici My Zones vlasnik smije u svojim zonama
+isključivati i uključivati dopuštene funkcije, ovdje sunce.
+
+00:05:12.733 --> 00:05:18.783
+Zaštita od vjetra nije na popisu,
+pa je vlasnik ne može isključiti.
+
+00:05:18.833 --> 00:05:25.183
+Svaka se promjena zapisuje u Event
+log s imenom. Sada se odjavljujemo.
+
+00:05:27.867 --> 00:05:43.083
+Ponovno prijavljeni kao administrator
+spremite sigurnosnu kopiju u BuCo ESP32.
+
+00:05:43.133 --> 00:05:48.550
+Zatim je kopirajte na računalo i čuvajte izvan uređaja.
+
+00:05:48.600 --> 00:05:56.317
+Računi i lozinke iz sigurnosnih razloga
+nisu u kopiji. Ostaju u uređaju.
+
+00:05:56.400 --> 00:06:04.683
+BuCo ESP32 izrađuje i upute za uporabu
+za korisnika. Unesite naziv projekta.
+
+00:06:04.733 --> 00:06:11.017
+Opisuju samo funkcije koje se ovdje koriste,
+s vrijednostima koje ste postavili.
+
+00:06:11.067 --> 00:06:16.283
+Ispišite ih ili spremite kao PDF i predajte korisniku.
+
+00:06:16.367 --> 00:06:24.617
+Iste upute izrađuje i kartica „User manual“ na ovoj
+stranici. Umetnite datoteku sa sigurnosnom kopijom.
+
+00:06:24.667 --> 00:06:30.317
+Ovdje sadrže i slike. Datoteka ostaje na vašem računalu.
+
+00:06:30.367 --> 00:06:39.683
+Ispod su i opće upute. Opisuju sve funkcije,
+ali bez vrijednosti vaše instalacije.
+
+00:06:42.367 --> 00:06:48.717
+Postavke su gotove. Sada provjerite
+reagiraju li sve funkcije kako je traženo.
+
+00:06:48.767 --> 00:06:57.183
+Test Mode ubrzava dan: jedan dan
+traje 24 minute. Skratite i odgode.
+
+00:06:57.233 --> 00:07:02.883
+Učitajte vrijeme svojeg mjesta. Simulirani senzori ga slijede.
+
+00:07:02.933 --> 00:07:09.650
+Odaberite sunčan dan. Počinjemo večer
+prije da vidimo i zalazak sunca.
+
+00:07:09.700 --> 00:07:17.050
+Test pomiče stvarne žaluzine. Provjerite da
+im ništa ne smeta, a zatim ga pokrenite.
+
+00:07:17.133 --> 00:07:32.050
+Zalazak sunca: žaluzine ureda i uprave zgrade
+spuštaju se. Trgovine ostaju otkrivene.
+
+00:07:32.100 --> 00:07:43.750
+Izlazak sunca: uredi se podižu. U
+zoni Z9 otvaraju se samo lamele.
+
+00:07:43.800 --> 00:07:52.683
+Sunce obasjava istočnu stranu. Nakon
+odgode spuštaju se samo osunčane zone.
+
+00:07:52.733 --> 00:08:02.683
+Sunce prelazi na jug. Istočne zone ponovno se otvaraju.
+
+00:08:02.733 --> 00:08:20.183
+Poslijepodne je na redu zapadna strana, Z4 i Z10.
+
+00:08:20.233 --> 00:08:32.650
+Navečer upravljanje ponovno preuzima timer.
+
+00:08:32.700 --> 00:08:39.283
+Svaka je radnja u Log - Event, sa
+simuliranim vremenom i izvorom Test.
+
+00:08:39.333 --> 00:08:47.383
+Test završite pomoću Stop Test Mode. Na isti
+način možete isprobati i vjetrovit dan.
+
+00:08:47.467 --> 00:08:53.817
+Ako je test prošao kako je traženo, instalacija je završena.

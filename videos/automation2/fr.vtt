@@ -1,0 +1,147 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:11.750
+Cette vidéo fait suite aux précédentes : firmware
+installé, zones définies, vent et soleil réglés.
+
+00:00:11.800 --> 00:00:15.150
+Nous réglons maintenant l’automatisme horaire.
+
+00:00:15.233 --> 00:00:22.650
+Le bâtiment est divisé en 13 zones. Nous en
+connaissons les raisons par la vidéo Installation.
+
+00:00:22.700 --> 00:00:31.483
+Deux d’entre elles valent pour le rez-de-chaussée : un
+autre usage des locaux et une autre hauteur des stores.
+
+00:00:31.567 --> 00:00:40.983
+Les étages sont des bureaux. Au coucher du soleil, les stores
+descendent pour cacher l’intérieur ; le matin, ils remontent.
+
+00:00:41.033 --> 00:00:49.483
+La zone Z9 est la gestion du bâtiment. Personne ne
+doit voir à l’intérieur : les stores restent en bas.
+
+00:00:49.533 --> 00:00:57.883
+Les commerces ont besoin du contraire. La nuit, une vitrine
+éclairée doit attirer les clients : les stores sont en haut.
+
+00:00:57.933 --> 00:01:05.417
+Le coucher et le lever du soleil lancent le programme.
+Les heures changent donc d’elles-mêmes au fil de l’année.
+
+00:01:08.100 --> 00:01:14.617
+La minuterie offre deux possibilités. Single
+Event envoie une commande, et c’est tout.
+
+00:01:14.667 --> 00:01:21.850
+On Time et Off Time définissent une période.
+Entre les deux, la minuterie est toujours active.
+
+00:01:21.900 --> 00:01:27.650
+La nuit, un vent fort se lève et la
+protection remonte les deux stores.
+
+00:01:27.700 --> 00:01:37.117
+Après le vent, seul le store dont la minuterie est active
+redescend. C’est pourquoi nous choisissons On Time et Off Time.
+
+00:01:37.200 --> 00:01:43.617
+Nous commençons par les bureaux, zone
+Z1. Activez la fonction avec Enable.
+
+00:01:43.667 --> 00:01:48.950
+La première commande est On Time.
+Choisissez Dusk, le coucher du soleil.
+
+00:01:49.000 --> 00:01:55.383
+Le store descend à 100 % et les lames se ferment à 90°.
+
+00:01:55.433 --> 00:02:00.617
+La deuxième commande est Off Time à Dawn, le lever du soleil.
+
+00:02:00.667 --> 00:02:07.083
+Choisissez Standard Position. Par défaut,
+c’est 0 % et 0° : le store remonte donc.
+
+00:02:07.133 --> 00:02:20.283
+Copiez le lundi vers les autres jours avec COPY.
+
+00:02:20.367 --> 00:02:48.750
+Pour le commerce, zone Z10, choisissez Standard Position pour On Time
+et Off Time. La minuterie garde les stores en haut toute la nuit.
+
+00:02:51.433 --> 00:03:09.017
+Copiez le programme de Z1 vers les autres bureaux et vers Z9.
+
+00:03:09.067 --> 00:03:22.417
+Puis de Z10 vers les autres commerces.
+
+00:03:22.467 --> 00:03:33.417
+Enable a aussi été copié. Vérifiez que la
+fonction est activée dans chaque zone.
+
+00:03:33.500 --> 00:03:44.317
+Dans la zone Z9, les stores ne doivent pas remonter le
+matin. Réglez sa Standard Position sur 100 % et 0°.
+
+00:03:44.367 --> 00:03:53.017
+Le matin, seules les lames s’ouvrent. L’automatisme soleil
+utilise désormais la même position quand le soleil disparaît.
+
+00:03:53.067 --> 00:03:57.317
+Enregistrez les réglages.
+
+00:04:00.000 --> 00:04:10.550
+L’automatisme soleil protège le bâtiment de la surchauffe. Mais
+dans les bureaux, on veut aussi commander les stores soi-même.
+
+00:04:10.600 --> 00:04:20.250
+Le compromis est le mode Comfort. Dès que vous appuyez sur le bouton
+local, le soleil et la minuterie n’agissent plus sur ces stores.
+
+00:04:20.300 --> 00:04:25.650
+La protection contre le vent agit toujours, sans exception.
+
+00:04:25.733 --> 00:04:33.583
+Choisissez Comfort sur la page Energy -
+Mode. Le mode est envoyé immédiatement.
+
+00:04:33.633 --> 00:04:48.283
+Faites de même dans toutes les autres zones.
+
+00:04:48.333 --> 00:04:56.550
+Les trois autres modes sont décrits dans l’aide.
+Ouvrez-la avec le point d’interrogation.
+
+00:04:59.533 --> 00:05:07.417
+Les stores doivent aussi revenir aux fonctions
+automatiques. C’est le rôle de Reset to Auto.
+
+00:05:07.500 --> 00:05:19.783
+Les bureaux sont en général occupés de 7:00
+à 17:00. Réglez le retour sur 6:00 et 18:00.
+
+00:05:19.833 --> 00:05:33.650
+Avec Update Position/Angle, le store prend
+aussitôt la position valable à ce moment.
+
+00:05:33.700 --> 00:06:03.950
+Copiez cela vers les autres jours,
+puis vers les bureaux Z2 à Z8.
+
+00:06:04.033 --> 00:06:43.917
+Les commerces ouvrent plus longtemps.
+Réglez le retour sur 6:00 et 23:00.
+
+00:06:43.967 --> 00:07:13.550
+À la gestion du bâtiment, Z9, le retour
+se fait au lever et au coucher du soleil.
+
+00:07:13.600 --> 00:07:17.283
+Pour finir, enregistrez tout avec Save.
+
+00:07:17.367 --> 00:07:24.250
+C’est terminé. Chaque espace a son programme
+et chacun peut toujours commander ses stores.

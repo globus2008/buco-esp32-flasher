@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:11.750
+Video nadväzuje na predchádzajúce diely: firmvér je
+nahraný, zóny definované, vietor a slnko nastavené.
+
+00:00:11.800 --> 00:00:15.150
+Teraz nastavíme časovú automatiku.
+
+00:00:15.233 --> 00:00:22.650
+Budovu máme rozdelenú do 13 zón.
+Dôvody poznáme z videa Installation.
+
+00:00:22.700 --> 00:00:31.483
+Pre prízemie platia dva z nich: iné
+využitie priestoru a iná výška žalúzií.
+
+00:00:31.567 --> 00:00:40.983
+Na poschodiach sú kancelárie. So západom slnka žalúzie
+zídu, aby nikto nevidel dnu, a ráno vyjdú hore.
+
+00:00:41.033 --> 00:00:49.483
+V zóne Z9 je správa budovy. Do jej priestorov
+nemá byť vidieť, žalúzie preto zostanú dole.
+
+00:00:49.533 --> 00:00:57.883
+Obchody potrebujú opak. Osvetlený výklad má v
+noci priťahovať kupujúcich, žalúzie budú hore.
+
+00:00:57.933 --> 00:01:05.417
+Program bude spúšťať západ a východ
+slnka. Časy sa tak počas roka menia samy.
+
+00:01:08.100 --> 00:01:14.617
+Časovač ponúka dva spôsoby. Single
+Event pošle jeden povel a tým končí.
+
+00:01:14.667 --> 00:01:21.850
+On Time a Off Time vymedzia časový úsek.
+Medzi nimi je časovač stále aktívny.
+
+00:01:21.900 --> 00:01:27.650
+V noci príde silný vietor a ochrana vytiahne obe žalúzie hore.
+
+00:01:27.700 --> 00:01:37.117
+Po vetre zíde späť dole len žalúzia s aktívnym
+časovačom. Preto volíme On Time a Off Time.
+
+00:01:37.200 --> 00:01:43.617
+Začneme kanceláriami, zónou Z1.
+Funkciu zapnite pomocou Enable.
+
+00:01:43.667 --> 00:01:48.950
+Prvý povel bude On Time. Zvoľte Dusk, teda západ slnka.
+
+00:01:49.000 --> 00:01:55.383
+Žalúzia zíde na 100 % a lamely sa zavrú na 90°.
+
+00:01:55.433 --> 00:02:00.617
+Druhý povel bude Off Time v čase Dawn, teda s východom slnka.
+
+00:02:00.667 --> 00:02:07.083
+Zvoľte Standard Position. Predvolená
+je 0 % a 0°, žalúzia teda vyjde hore.
+
+00:02:07.133 --> 00:02:20.283
+Pondelok skopírujte tlačidlom COPY do ostatných dní.
+
+00:02:20.367 --> 00:02:48.750
+V obchode, v zóne Z10, zvoľte Standard Position pre On
+Time aj Off Time. Časovač drží žalúzie celú noc hore.
+
+00:02:51.433 --> 00:03:09.017
+Program skopírujte zo Z1 do ostatných kancelárií a do Z9.
+
+00:03:09.067 --> 00:03:22.417
+Potom zo Z10 do ostatných obchodov.
+
+00:03:22.467 --> 00:03:33.417
+Skopírovalo sa aj Enable. Skontrolujte,
+či je funkcia zapnutá v každej zóne.
+
+00:03:33.500 --> 00:03:44.317
+V zóne Z9 sa žalúzie ráno vyťahovať nemajú.
+Zmeňte preto jej Standard Position na 100 % a 0°.
+
+00:03:44.367 --> 00:03:53.017
+Ráno sa len otvoria lamely. Rovnakú polohu teraz
+použije aj slnečná automatika, keď slnko zájde.
+
+00:03:53.067 --> 00:03:57.317
+Nastavenie uložte.
+
+00:04:00.000 --> 00:04:10.550
+Slnečná automatika chráni budovu pred prehriatím. Ľudia
+v kanceláriách však chcú žalúzie ovládať aj sami.
+
+00:04:10.600 --> 00:04:20.250
+Kompromisom je režim Comfort. Len čo stlačíte miestne
+tlačidlo, slnko ani časovač už týmito žalúziami nehýbu.
+
+00:04:20.300 --> 00:04:25.650
+Ochrana proti vetru zareaguje vždy, bez výnimky.
+
+00:04:25.733 --> 00:04:33.583
+Na stránke Energy - Mode zvoľte
+Comfort. Režim sa odošle ihneď.
+
+00:04:33.633 --> 00:04:48.283
+Rovnako nastavte aj všetky ostatné zóny.
+
+00:04:48.333 --> 00:04:56.550
+Ostatné tri režimy opisuje pomocník.
+Otvorte ho tlačidlom s otáznikom.
+
+00:04:59.533 --> 00:05:07.417
+Žalúzie sa musia aj vrátiť do automatického
+režimu. Na to slúži Reset to Auto.
+
+00:05:07.500 --> 00:05:19.783
+Kancelárie pracujú spravidla od 7:00 do
+17:00. Návrat nastavte na 6:00 a 18:00.
+
+00:05:19.833 --> 00:05:33.650
+S voľbou Update Position/Angle žalúzia
+hneď zaujme polohu, ktorá práve platí.
+
+00:05:33.700 --> 00:06:03.950
+Skopírujte to do ostatných dní a potom do kancelárií Z2 až Z8.
+
+00:06:04.033 --> 00:06:43.917
+Obchody majú otvorené dlhšie. Návrat nastavte na 6:00 a 23:00.
+
+00:06:43.967 --> 00:07:13.550
+V správe budovy, v zóne Z9, sa žalúzie
+vrátia s východom a západom slnka.
+
+00:07:13.600 --> 00:07:17.283
+Nakoniec všetko uložte tlačidlom Save.
+
+00:07:17.367 --> 00:07:24.250
+Hotovo. Každý priestor má svoj program a
+ľudia môžu žalúzie ďalej ovládať sami.

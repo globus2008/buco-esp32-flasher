@@ -1,0 +1,144 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:11.750
+Ten film jest kontynuacją poprzednich: firmware jest
+wgrany, strefy zdefiniowane, wiatr i słońce ustawione.
+
+00:00:11.800 --> 00:00:15.150
+Teraz ustawimy automatykę czasową.
+
+00:00:15.233 --> 00:00:22.650
+Budynek jest podzielony na 13 stref.
+Powody znamy z filmu Installation.
+
+00:00:22.700 --> 00:00:31.483
+Dwa z nich dotyczą parteru: inne przeznaczenie
+pomieszczeń i inna wysokość żaluzji.
+
+00:00:31.567 --> 00:00:40.983
+Na piętrach są biura. O zachodzie słońca żaluzje zjeżdżają,
+aby nikt nie zaglądał do środka, a rano wyjeżdżają w górę.
+
+00:00:41.033 --> 00:00:49.483
+Strefa Z9 to administracja budynku. Nikt nie powinien
+zaglądać do jej pomieszczeń, więc żaluzje zostają na dole.
+
+00:00:49.533 --> 00:00:57.883
+Sklepy potrzebują czegoś odwrotnego. Oświetlona witryna
+ma w nocy przyciągać klientów, żaluzje są więc na górze.
+
+00:00:57.933 --> 00:01:05.417
+Program uruchamia zachód i wschód słońca. Dzięki
+temu godziny same zmieniają się w ciągu roku.
+
+00:01:08.100 --> 00:01:14.617
+Timer oferuje dwa sposoby. Single Event
+wysyła jedno polecenie i to wszystko.
+
+00:01:14.667 --> 00:01:21.850
+On Time i Off Time wyznaczają okres.
+Pomiędzy nimi timer jest cały czas aktywny.
+
+00:01:21.900 --> 00:01:27.650
+W nocy przychodzi silny wiatr i ochrona podnosi obie żaluzje.
+
+00:01:27.700 --> 00:01:37.117
+Po wietrze zjeżdża z powrotem tylko żaluzja z aktywnym
+timerem. Dlatego wybieramy On Time i Off Time.
+
+00:01:37.200 --> 00:01:43.617
+Zaczynamy od biur, od strefy Z1.
+Włącz funkcję za pomocą Enable.
+
+00:01:43.667 --> 00:01:48.950
+Pierwsze polecenie to On Time.
+Wybierz Dusk, czyli zachód słońca.
+
+00:01:49.000 --> 00:01:55.383
+Żaluzja zjeżdża na 100 %, a lamele zamykają się na 90°.
+
+00:01:55.433 --> 00:02:00.617
+Drugie polecenie to Off Time o Dawn, czyli o wschodzie słońca.
+
+00:02:00.667 --> 00:02:07.083
+Wybierz Standard Position. Domyślnie to
+0 % i 0°, żaluzja wyjeżdża więc w górę.
+
+00:02:07.133 --> 00:02:20.283
+Skopiuj poniedziałek na pozostałe dni przyciskiem COPY.
+
+00:02:20.367 --> 00:02:48.750
+Dla sklepu w strefie Z10 wybierz Standard Position dla On Time
+i Off Time. Timer przez całą noc trzyma żaluzje na górze.
+
+00:02:51.433 --> 00:03:09.017
+Skopiuj program z Z1 do pozostałych biur i do Z9.
+
+00:03:09.067 --> 00:03:22.417
+Potem z Z10 do pozostałych sklepów.
+
+00:03:22.467 --> 00:03:33.417
+Skopiowało się też Enable. Sprawdź, czy
+funkcja jest włączona w każdej strefie.
+
+00:03:33.500 --> 00:03:44.317
+W strefie Z9 żaluzje rano nie powinny się podnosić.
+Zmień jej Standard Position na 100 % i 0°.
+
+00:03:44.367 --> 00:03:53.017
+Rano otwierają się tylko lamele. Tej samej pozycji używa
+teraz także automatyka słoneczna, gdy słońce zajdzie.
+
+00:03:53.067 --> 00:03:57.317
+Zapisz ustawienia.
+
+00:04:00.000 --> 00:04:10.550
+Automatyka słoneczna chroni budynek przed przegrzaniem.
+Ludzie w biurach chcą jednak także sami sterować żaluzjami.
+
+00:04:10.600 --> 00:04:20.250
+Kompromisem jest tryb Comfort. Gdy naciśniesz przycisk
+lokalny, słońce i timer nie poruszają już tymi żaluzjami.
+
+00:04:20.300 --> 00:04:25.650
+Ochrona przed wiatrem działa zawsze, bez wyjątku.
+
+00:04:25.733 --> 00:04:33.583
+Na stronie Energy - Mode wybierz
+Comfort. Tryb jest wysyłany od razu.
+
+00:04:33.633 --> 00:04:48.283
+Tak samo ustaw wszystkie pozostałe strefy.
+
+00:04:48.333 --> 00:04:56.550
+Pozostałe trzy tryby opisuje pomoc.
+Otwórz ją znakiem zapytania.
+
+00:04:59.533 --> 00:05:07.417
+Żaluzje muszą też wrócić do automatyki.
+Do tego służy Reset to Auto.
+
+00:05:07.500 --> 00:05:19.783
+Biura pracują zwykle od 7:00 do
+17:00. Ustaw powrót na 6:00 i 18:00.
+
+00:05:19.833 --> 00:05:33.650
+Z opcją Update Position/Angle żaluzja od razu
+przyjmuje pozycję, która teraz obowiązuje.
+
+00:05:33.700 --> 00:06:03.950
+Skopiuj to na pozostałe dni, a potem do biur od Z2 do Z8.
+
+00:06:04.033 --> 00:06:43.917
+Sklepy są otwarte dłużej. Ustaw powrót na 6:00 i 23:00.
+
+00:06:43.967 --> 00:07:13.550
+W administracji budynku, Z9, żaluzje
+wracają o wschodzie i zachodzie słońca.
+
+00:07:13.600 --> 00:07:17.283
+Na koniec zapisz wszystko przyciskiem Save.
+
+00:07:17.367 --> 00:07:24.250
+Gotowe. Każda przestrzeń ma swój program, a
+ludzie nadal mogą sami sterować żaluzjami.

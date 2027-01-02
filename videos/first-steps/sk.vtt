@@ -1,0 +1,180 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.283
+BuCo ESP32 beží na prístroji EQSP32.
+Kúpte ho priamo u výrobcu na erqos.com.
+
+00:00:09.333 --> 00:00:13.617
+V ponuke otvorte „Products“.
+
+00:00:13.667 --> 00:00:20.483
+Vyberte EQSP32RE, verziu s dvoma portmi RS485.
+Ak ešte nie je v obchode, zvoľte EQSP32CE.
+
+00:00:20.533 --> 00:00:31.550
+Vložte ho do košíka a košík otvorte.
+
+00:00:31.600 --> 00:00:34.250
+V košíku je jeden kus.
+
+00:00:34.300 --> 00:00:44.883
+Zvoľte „Postal Shipping | EU Warehouse“
+a kliknite na „Proceed to Checkout“.
+
+00:00:44.933 --> 00:00:52.517
+Vyplňte „Billing Details“. Údaje v tomto videu sú vymyslené.
+
+00:00:52.567 --> 00:01:05.683
+Dôležité: do „Order notes“ napíšte, že
+objednávate verziu EQSP32RE s 2 portmi RS485.
+
+00:01:05.733 --> 00:01:13.050
+Zvoľte spôsob platby, objednávku odošlite a
+zaplaťte. Platenie už toto video neukazuje.
+
+00:01:15.733 --> 00:01:23.217
+Keď EQSP32 príde, prepojte jeho konektor USB-C
+s počítačom USB káblom, ktorý prenáša aj dáta.
+
+00:01:23.267 --> 00:01:28.850
+Napájanie 24 V nie je na nahratie
+firmvéru potrebné. Stačí USB kábel.
+
+00:01:28.933 --> 00:01:36.350
+V Google Chrome alebo Microsoft Edge otvorte stránku
+BuCo ESP32 a prejdite na „Install firmware“.
+
+00:01:36.400 --> 00:01:43.650
+Prečítajte si vyhlásenie až do konca a
+potvrďte ho. Až potom možno inštalovať.
+
+00:01:43.700 --> 00:01:50.650
+Spustite inštaláciu, vyberte USB sériový port
+prístroja EQSP32 a kliknite na „Connect“.
+
+00:01:50.700 --> 00:02:00.450
+Kliknite na „Install BUCO ESP32“, potom na „Next“
+a „Install“. „Erase device“ nechajte nezaškrtnuté.
+
+00:02:00.500 --> 00:02:10.883
+Inštalácia trvá niekoľko minút. Neodpájajte kábel
+a nechajte toto okno po celý čas viditeľné.
+
+00:02:10.933 --> 00:02:15.983
+Firmvér je nahratý. Teraz môžete USB kábel odpojiť.
+
+00:02:18.667 --> 00:02:25.017
+Ako BuCo ESP32 zapojiť? Záložka „Wiring
+diagram“ nakreslí schému podľa vašich odpovedí.
+
+00:02:25.067 --> 00:02:29.417
+Náš príklad: káblové motory (WT) s napájaním 230 V AC.
+
+00:02:29.467 --> 00:02:35.483
+Káble motorov vedú do stropu, k Motor
+Controllerom vždy pre 4 motory.
+
+00:02:35.533 --> 00:02:43.350
+Zadajte počet žalúzií a podlaží. Vo výkrese stačí
+jeden Motor Controller, ostatné sa zapájajú rovnako.
+
+00:02:43.400 --> 00:02:49.650
+Pre vietor, slnko, dážď a teplotu stránka
+zvolí snímač animeo Compact Sensor.
+
+00:02:49.700 --> 00:02:56.850
+Vyplňte názov projektu a meno autora.
+
+00:02:56.900 --> 00:03:13.750
+Výkres ukazuje každú svorku a kábel aj
+zoznam výrobkov s objednávacími číslami.
+
+00:03:13.800 --> 00:03:20.517
+Kliknite na „Print / save as PDF“ a výkres
+uložte. Pre AutoCAD je k dispozícii súbor DXF.
+
+00:03:20.600 --> 00:03:26.583
+Uložený súbor otvoríte priamo zo svojho počítača.
+
+00:03:30.267 --> 00:03:33.683
+Čo znamenajú značky vo výkrese?
+
+00:03:33.733 --> 00:03:38.383
+Zdroj 24 V DC napája EQSP32 a meteorologický snímač.
+
+00:03:38.433 --> 00:03:45.450
+EQSP32 s BuCo ESP32. Toto zapojenie potrebuje oba
+porty RS485 verzie EQSP32RE; EQSP32CE má len jeden.
+
+00:03:45.500 --> 00:03:51.550
+Snímač animeo Compact Sensor meria na
+streche slnko, vietor, dážď a teplotu.
+
+00:03:51.600 --> 00:03:58.117
+Motor Controller spína 4 motory. Povely
+dostáva z BuCo ESP32 po zbernici IB+.
+
+00:03:58.167 --> 00:04:04.383
+Patria k nemu motory žalúzií a pre
+každý z nich tlačidlo Smoove Uno WT.
+
+00:04:04.433 --> 00:04:11.850
+V budove: zdroj a EQSP32 v rozvádzači, Motor
+Controller nad podhľadom, snímač na streche.
+
+00:04:11.900 --> 00:04:18.783
+230 V vedie k zdroju a k Motor Controlleru.
+Zapojiť ho smie len kvalifikovaný elektrikár!
+
+00:04:18.833 --> 00:04:26.117
+24 V DC vedie do EQSP32 a k snímaču. Snímač
+posiela hodnoty po RS485 (svorky 485A a 485B).
+
+00:04:26.167 --> 00:04:32.183
+Zo svoriek CANH a CANL vedie zbernica IB+
+k Motor Controlleru a ďalej k ďalším.
+
+00:04:32.233 --> 00:04:39.183
+Každé tlačidlo a každý motor má
+vlastný kábel k Motor Controlleru.
+
+00:04:39.233 --> 00:04:46.883
+Toto bola malá, zjednodušená inštalácia. V skutočných
+budovách je Motor Controllerov viac, zapájajú sa rovnako.
+
+00:04:49.667 --> 00:04:56.917
+K BuCo ESP32 vedú dve cesty. Prvá: pripojte
+počítač alebo telefón k Wi-Fi sieti „BuCo-ESP32“.
+
+00:04:56.967 --> 00:05:01.450
+Potom v prehliadači otvorte adresu http://192.168.4.1.
+
+00:05:01.500 --> 00:05:09.017
+Druhá: pripojte EQSP32 sieťovým káblom k
+routeru. Jeho DHCP server mu pridelí IP adresu.
+
+00:05:09.067 --> 00:05:15.417
+Túto adresu musíte poznať. Router ju
+ukazuje v zozname pripojených zariadení.
+
+00:05:15.467 --> 00:05:20.717
+Alebo namiesto IP adresy zadajte
+jednoducho http://buco-esp32.local/.
+
+00:05:20.800 --> 00:05:26.083
+BuCo ESP32 sa ohlási. Pri prvom spustení vyberte svoj jazyk.
+
+00:05:26.133 --> 00:05:32.050
+Aj tu si prečítajte vyhlásenie a potvrďte ho.
+
+00:05:32.100 --> 00:05:37.750
+Zvoľte, čo má BuCo ESP32 ovládať. Pre
+zapojenie z tohto videa je to IB+.
+
+00:05:37.800 --> 00:05:43.083
+BuCo ESP32 beží. Základným nastavením
+vás prevedie Setup Wizard.
+
+00:05:43.133 --> 00:05:51.383
+Teraz treba BuCo ESP32 nastaviť pre vašu budovu, aby správne
+fungoval. Návody nájdete na stránke v „Documentation“.

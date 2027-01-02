@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.517
+Shadow Management keeps blinds open while their windows
+are in the shade. This video shows how to set it up.
+
+00:00:10.567 --> 00:00:18.217
+On the BuCo ESP32 page open "Building model" and choose an
+IFC file of the building. The file stays in your computer.
+
+00:00:18.267 --> 00:00:25.150
+The page finds the windows by
+itself. Drag to turn the building.
+
+00:00:25.200 --> 00:00:34.183
+Leave out what has no blinds. Here it is the
+lowest basement, the roof and the parapet.
+
+00:00:34.233 --> 00:00:40.950
+640 motors remain. It is an estimate: check
+the window types and the size limits.
+
+00:00:41.000 --> 00:00:52.917
+Choose a day and play it. Yellow windows
+have sun, green ones are in the shade.
+
+00:00:55.600 --> 00:01:02.617
+Check the position and north on the map and
+confirm them. The map is not shown in this video.
+
+00:01:02.667 --> 00:01:09.417
+Then load the buildings around from OpenStreetMap.
+Correct the heights marked as estimated.
+
+00:01:09.467 --> 00:01:30.550
+The neighbours cast shadow too. It matters
+most in winter, when the sun is low.
+
+00:01:30.600 --> 00:01:38.217
+Now let the page propose the zones. BuCo
+ESP32 has up to 32; we use 16 here.
+
+00:01:38.267 --> 00:01:46.683
+Each colour is one zone: windows with
+the same direction and similar shadow.
+
+00:01:46.733 --> 00:01:54.650
+Choose a zone to see its whole year. Yellow means
+that the sun reaches at least one of its windows.
+
+00:01:54.700 --> 00:02:01.817
+You can rename, join or divide zones. Choose
+the end product and approve the zones.
+
+00:02:01.900 --> 00:02:09.583
+“Facade views (PDF)” puts the zones on paper.
+In the print window choose Save as PDF.
+
+00:02:09.667 --> 00:02:15.717
+The document shows every facade with its windows
+and the number of motors on every storey.
+
+00:02:15.767 --> 00:02:23.717
+The number in a window is its zone. Divide the
+building into zones on site by these numbers.
+
+00:02:23.767 --> 00:02:29.950
+How to do it is shown in the video
+“Commissioning”. The link is below this video.
+
+00:02:32.633 --> 00:02:38.283
+Next, the "Wiring diagram" tab. The
+drawing changes after every answer.
+
+00:02:38.333 --> 00:02:45.650
+230 V AC motors, Motor Controllers above
+the suspended ceiling, four motors on each.
+
+00:02:45.700 --> 00:02:53.417
+Type in the number of motors: 640. With a reserve that
+makes 176 controllers. The building has several floors.
+
+00:02:53.467 --> 00:02:59.183
+One IB+ bus takes 100 controllers. The
+page therefore adds an IB/IB+ Repeater.
+
+00:02:59.233 --> 00:03:05.183
+Tick "Wind direction" and the M13 weather station is used.
+
+00:03:05.233 --> 00:03:11.717
+Four wind sensors: one is in the M13, three more
+are Soliris sensors on the inputs of BuCo ESP32.
+
+00:03:11.767 --> 00:03:16.350
+Add surge protection of the weather station.
+
+00:03:16.400 --> 00:03:34.117
+Zoom in to see every terminal. The parts are listed at the
+bottom. The drawing shows a typical part of the system.
+
+00:03:34.167 --> 00:03:40.117
+Save the drawing for AutoCAD, print it or save it as PDF.
+
+00:03:40.167 --> 00:03:46.750
+“Share link” copies a link to this drawing.
+Send it to a colleague or the customer.
+
+00:03:46.833 --> 00:03:52.650
+The link opens the same drawing with
+all answers, ready to continue.
+
+00:03:52.733 --> 00:03:58.617
+"Settings file for BuCo ESP32" joins the
+building and the wiring in one file.
+
+00:03:58.667 --> 00:04:07.250
+The window also lists what is left
+to do on site. Save the file.
+
+00:04:09.933 --> 00:04:16.283
+This is BuCo ESP32 before the import. We use
+its PC version; the unit has the same pages.
+
+00:04:16.333 --> 00:04:24.150
+Open Settings - Options - Load/Save, tab
+Computer, and press "Copy from computer".
+
+00:04:24.200 --> 00:04:30.550
+Read what will be replaced and confirm.
+The file is now stored as a backup.
+
+00:04:30.600 --> 00:04:37.517
+Go back to Backups and press Load. BuCo ESP32 restarts.
+
+00:04:37.567 --> 00:04:42.283
+All 16 zones are here with their
+names, sensors and shadow data.
+
+00:04:42.333 --> 00:04:51.150
+No function is switched on yet. Open
+Comfort - Sun and switch Sun on.
+
+00:04:51.200 --> 00:04:57.783
+Sun ON says where the blinds go when the
+sun comes: 100 % down, slats at 45 degrees.
+
+00:04:57.833 --> 00:05:04.650
+Sun OFF says what happens when the sun goes.
+With Standard Position the blinds open again.
+
+00:05:04.700 --> 00:05:10.883
+The Shadow Management screen shows
+when the sun reaches this zone today.
+
+00:05:10.933 --> 00:05:20.350
+Do the same in every zone.
+
+00:05:20.400 --> 00:05:23.050
+Then press Save.
+
+00:05:23.100 --> 00:05:32.750
+Test Mode plays a day faster. On a
+real unit it moves the real products.
+
+00:05:32.800 --> 00:05:37.817
+Load the weather of your place.
+The simulated sensors follow it.
+
+00:05:37.867 --> 00:05:44.450
+Choose the day and the time to start. We take
+a sunny 21 March, from 6 in the morning.
+
+00:05:47.133 --> 00:05:52.317
+Start the test. On the left is the
+building model, on the right BuCo ESP32.
+
+00:05:52.367 --> 00:05:59.850
+Both show the same time. For this video we set the time
+on the left to match; the two pages are not connected.
+
+00:05:59.900 --> 00:06:07.950
+The sun rises and reaches the east side
+first. It is still weak, so BuCo ESP32 waits.
+
+00:06:08.000 --> 00:06:21.083
+Now it is bright enough. After the Delay
+Time only the zones with sun close.
+
+00:06:21.133 --> 00:06:39.850
+A sun sensor cannot see the shade on a facade. Shadow
+Management knows it and leaves the shaded zones open.
+
+00:06:39.900 --> 00:06:56.717
+The sun moves on. Zones that are now in the shade open again.
+
+00:06:56.767 --> 00:07:17.350
+In the afternoon the west side has the sun.
+
+00:07:17.400 --> 00:07:34.817
+The sun is setting and the last zones open.
+
+00:07:34.867 --> 00:07:40.917
+Every zone followed its own sun, with one
+weather station for the whole building.
+
+00:07:40.967 --> 00:07:49.917
+On site: check the products, enter the run times, learn the
+motors into the zones, and switch on Wind with its limits.

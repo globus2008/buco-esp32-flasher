@@ -1,0 +1,253 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:08.283
+Tá istá budova ako vo videu „Od výkresu k hotovej inštalácii“.
+
+00:00:08.333 --> 00:00:15.617
+Má 13 zón a hotovú, otestovanú kabeláž.
+Ak ste to video nevideli, začnite ním.
+
+00:00:15.667 --> 00:00:22.383
+Typovú schému zapojenia si môžete vytvoriť sami
+v záložke „Wiring diagram“ na tejto stránke.
+
+00:00:22.467 --> 00:00:27.183
+Otvorte BuCo ESP32 v prehliadači. Najprv vyberte jazyk.
+
+00:00:27.233 --> 00:00:31.150
+Prečítajte si vyhlásenie a potvrďte ho.
+
+00:00:31.200 --> 00:00:36.917
+Typ ovládania: ukážeme si len IB+, pretože
+je z drôtových riešení najbežnejší.
+
+00:00:36.967 --> 00:00:44.450
+Spustite Setup Wizard.
+
+00:00:47.133 --> 00:00:53.217
+Zvoľte jazyk, v ktorom budete zariadenie ovládať.
+
+00:00:53.267 --> 00:01:00.017
+Dátum a čas sa načítajú z internetu. Skontrolujte,
+či časové pásmo zodpovedá miestu stavby.
+
+00:01:00.067 --> 00:01:15.850
+Poloha: kliknite na „Select on Map“ a potom na miesto
+stavby. Počíta sa z nej slnko, súmrak a úsvit.
+
+00:01:15.900 --> 00:01:23.017
+Test Zones ukázalo predchádzajúce video. Ak
+ste kabeláž ešte netestovali, urobte to tu.
+
+00:01:23.067 --> 00:01:29.850
+Ak máte na analógových vstupoch snímače,
+nastavte ich tu. Naša budova ich nemá.
+
+00:01:29.900 --> 00:01:38.017
+Na tejto stránke je preddefinovaný vstup pre tlačidlo ovládajúce
+celú inštaláciu naraz. Môžeme ho tak nechať a pokračovať.
+
+00:01:38.067 --> 00:01:53.683
+Nastavte 13 zón a pomenujte ich tak, aby ste ich spoznali.
+
+00:01:56.367 --> 00:02:04.117
+Teraz to hlavné: ktorý Motor Controller patrí do ktorej zóny.
+Pri postupe 1 musíte chodiť po budove a stláčať tlačidlá.
+
+00:02:04.167 --> 00:02:11.683
+Najprv naučíme všetky Motor Controllery do jednej zóny.
+Vyberte tú, kde ich je najviac: Z4 ich má 26 zo 67.
+
+00:02:11.733 --> 00:02:19.783
+V záložke „Learn All“ kliknite na „Start“ a potvrďte.
+Všetky Motor Controllery sú teraz v zóne Z4.
+
+00:02:19.833 --> 00:02:27.650
+Pomocou „Procedure 2: Motor Controller ID“ presunieme
+ostatné do ich zón. Všetko urobíte od stola.
+
+00:02:27.700 --> 00:02:34.517
+Stačí pôdorys s nalepenými štítkami. Pri každom
+Motor Controlleri na ňom vidíte ID aj zónu.
+
+00:02:34.567 --> 00:02:40.217
+Zóna Z2: vyberte ju hore. Potom opíšte ID z výkresu.
+
+00:02:40.267 --> 00:02:47.683
+Všetky 4 motory patria do tejto zóny. LEARN ich
+v jednom kroku odnaučí zo zóny Z4 a naučí do Z2.
+
+00:02:47.733 --> 00:02:55.617
+Druhý Motor Controller zóny Z2 je o
+poschodie vyššie. Zmení sa len ID.
+
+00:02:55.667 --> 00:03:04.083
+Zóna Z9: tu je verzia pre 2 motory, preto zvoľte „2xM“.
+
+00:03:04.133 --> 00:03:11.083
+Zapojený je len jeden motor. Nepoužitý
+výstup odškrtnite a kliknite na LEARN.
+
+00:03:11.133 --> 00:03:18.483
+Rovnako pokračujte pri ostatných. 26 Motor Controllerov
+zóny Z4 už je hotových, takže zadáte menej ID.
+
+00:03:18.533 --> 00:03:22.550
+Všetkých 67 Motor Controllerov je vo svojich zónach.
+
+00:03:22.633 --> 00:03:30.917
+BuCo ESP32 si zadané ID pamätá. Nájdete ich
+na stránke „MoCo ID“, bez úvodných núl.
+
+00:03:30.967 --> 00:03:35.783
+ID zóny Z4 tu chýbajú, pretože sme ich nezadávali.
+
+00:03:35.833 --> 00:03:43.250
+To je v poriadku. Potrebovali by ste ich tu len vtedy,
+keby ste neskôr chceli meniť zóny bez nového zadávania ID.
+
+00:03:45.933 --> 00:03:51.817
+Koncový výrobok zóny Z1: vonkajšia
+žalúzia 90°/0°. Tá už je vybraná.
+
+00:03:51.867 --> 00:04:00.383
+Používame žalúziový pohon J4 WT. Jeho Start Delay Time je
+0,2 s, preto ho tu zadáme. Iný WT motor môže mať iný čas.
+
+00:04:00.433 --> 00:04:08.217
+To isté pre zónu Z9 s vyššími žalúziami na
+prízemí. Dve zóny stačia, ostatné skopírujeme.
+
+00:04:08.300 --> 00:04:17.450
+Stopkami zmerajte dobu celej jazdy dole a hore.
+
+00:04:17.500 --> 00:04:23.917
+Bez správnych dôb chodu nebude presné
+polohovanie žalúzií v percentách.
+
+00:04:24.833 --> 00:04:28.917
+Namerané časy zadajte pri zóne Z1.
+
+00:04:28.967 --> 00:04:34.850
+Žalúzie v zóne Z9 sú vyššie, a preto idú dlhšie.
+
+00:04:34.900 --> 00:04:42.417
+Ak nemáte zmeranú dobu preklopenia lamiel
+žalúzií, môžete zatiaľ nechať predvolenú hodnotu.
+
+00:04:42.500 --> 00:04:48.517
+Teraz nastavenie zóny Z1 skopírujte
+do ostatných zón vyšších podlaží.
+
+00:04:48.567 --> 00:04:59.083
+Kopírujú sa aj doby chodu. Kopírujte preto len
+medzi zónami s rovnako vysokými žalúziami.
+
+00:04:59.133 --> 00:05:05.017
+Zóny na prízemí dostanú nastavenie zo zóny Z9.
+
+00:05:07.700 --> 00:05:12.650
+Teraz všetko odošlite do Motor
+Controllerov: „Whole Installation“.
+
+00:05:12.700 --> 00:05:17.950
+Zaškrtnite „Move to upper end
+limit“. Všetky žalúzie vyjdú hore.
+
+00:05:18.000 --> 00:05:25.283
+Pri 13 zónach to trvá asi 4 minúty.
+
+00:05:25.367 --> 00:05:33.017
+Ak budete chcieť nastaviť správu používateľov, môžete
+tu. Prípadne sa k nastaveniu môžete vrátiť neskôr.
+
+00:05:33.067 --> 00:05:38.583
+Uložte všetky zmeny do BuCo ESP32.
+
+00:05:38.633 --> 00:05:50.183
+Odporúčame tu vytvoriť zálohu celého nastavenia.
+
+00:05:50.233 --> 00:05:58.350
+Ak po novej inštalácii BuCo ESP32 nastavenie
+chýba, načíta sa automaticky z poslednej zálohy.
+
+00:05:58.400 --> 00:06:05.217
+Tu môžete nastaviť heslo prístupového
+bodu. Môžete sa k tomu vrátiť aj neskôr.
+
+00:06:05.267 --> 00:06:12.150
+Budova je rozdelená do zón a dá sa ovládať.
+Zatiaľ však nefunguje žiadna automatika.
+
+00:06:14.833 --> 00:06:21.883
+Späť k času naklopenia. V Zone Control
+vyberte zónu, ktorej žalúzie máte na dosah.
+
+00:06:21.933 --> 00:06:29.483
+Napríklad zadajte polohu 80 % a uhol
+45° a kliknite na „Apply Settings“.
+
+00:06:29.567 --> 00:06:35.283
+Žalúzia ide dole so zavretými lamelami a zastaví v 80 % výšky.
+
+00:06:35.333 --> 00:06:39.917
+Až potom sa lamely naklopia, tu asi na 45°.
+
+00:06:39.967 --> 00:06:46.917
+90° znamená zavreté lamely, 0°
+lamely najviac otvorené pre svetlo.
+
+00:06:46.967 --> 00:06:52.017
+Platí to pre žalúzie, ktoré idú dole so zavretými lamelami.
+
+00:06:52.067 --> 00:06:56.583
+Sú lamely asi na 45°? Čas naklopenia je správny.
+
+00:06:56.633 --> 00:07:02.917
+Je uhol menší a lamely otvorenejšie?
+Čas je príliš dlhý, skráťte ho.
+
+00:07:02.967 --> 00:07:09.617
+Je uhol väčší a lamely zatvorenejšie?
+Čas je príliš krátky, predĺžte ho.
+
+00:07:09.667 --> 00:07:14.617
+Na odhad nového času môžete použiť aj tento vzorec.
+
+00:07:14.667 --> 00:07:22.150
+Hlavné je čas primerane zmeniť a skúšku zopakovať.
+Žalúzia má mechanické vôle, presných 45° nečakajte.
+
+00:07:22.233 --> 00:07:32.050
+Naše lamely boli otvorenejšie. V Run/Tilt Times,
+záložka „Angle“, skráťte čas zóny Z9 na 1,1 s.
+
+00:07:32.100 --> 00:07:39.383
+V záložke „Send“ kliknite na „Start“. Nový čas
+sa odošle do Motor Controllerov tejto zóny.
+
+00:07:39.433 --> 00:07:49.583
+Žalúzia sa potom rozbehne hore. Čoskoro ju zastavte:
+opakované dlhé jazdy môžu aktivovať tepelnú poistku motora.
+
+00:07:49.633 --> 00:07:57.150
+Skúšku 80 % a 45° opakujte, kým uhol nesedí.
+
+00:07:57.233 --> 00:08:06.983
+Rovnaké žalúzie potrebujú rovnaký čas
+naklopenia. Zadajte ho aj pri zóne Z1.
+
+00:08:07.033 --> 00:08:19.183
+Skopírujte ho do ostatných zón ako predtým.
+Mení sa len čas naklopenia, zvyšok už tam je.
+
+00:08:19.233 --> 00:08:30.683
+Odošlite všetko do celej inštalácie. Bez „Move
+to upper end limit“ zostanú žalúzie na mieste.
+
+00:08:30.733 --> 00:08:34.817
+Nakoniec zmeny uložte.
+
+00:08:34.900 --> 00:08:41.017
+Základné nastavenie je hotové.
+Automatické funkcie ukáže ďalšie video.

@@ -1,0 +1,265 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:08.283
+Dasselbe Gebäude wie im Video „Vom
+Grundriss zur fertigen Installation“.
+
+00:00:08.333 --> 00:00:15.617
+Es hat 13 Zonen, die Verdrahtung ist fertig und getestet.
+Falls Sie das Video nicht kennen, beginnen Sie damit.
+
+00:00:15.667 --> 00:00:22.383
+Einen typischen Anschlussplan können Sie auf dieser
+Seite im Tab „Wiring diagram“ selbst erstellen.
+
+00:00:22.467 --> 00:00:27.183
+Öffnen Sie BuCo ESP32 im Browser.
+Wählen Sie zuerst die Sprache.
+
+00:00:27.233 --> 00:00:31.150
+Lesen Sie die Erklärung und bestätigen Sie sie.
+
+00:00:31.200 --> 00:00:36.917
+Steuerungsart: Wir zeigen nur IB+, die
+häufigste der verdrahteten Lösungen.
+
+00:00:36.967 --> 00:00:44.450
+Starten Sie den Setup Wizard.
+
+00:00:47.133 --> 00:00:53.217
+Wählen Sie die Sprache, in der Sie das Gerät bedienen.
+
+00:00:53.267 --> 00:01:00.017
+Datum und Uhrzeit kommen aus dem Internet. Prüfen
+Sie, ob die Zeitzone zum Ort des Gebäudes passt.
+
+00:01:00.067 --> 00:01:15.850
+Standort: Klicken Sie auf „Select on Map“ und dann auf den Ort
+des Gebäudes. Daraus werden Sonne und Dämmerung berechnet.
+
+00:01:15.900 --> 00:01:23.017
+Test Zones: Das vorige Video hat es gezeigt. Haben Sie
+die Verdrahtung noch nicht getestet, tun Sie es hier.
+
+00:01:23.067 --> 00:01:29.850
+Falls Sie Sensoren an den analogen Eingängen haben,
+stellen Sie sie hier ein. Unser Gebäude hat keine.
+
+00:01:29.900 --> 00:01:38.017
+Hier ist ein Eingang für einen Taster vordefiniert, der die
+ganze Installation steuert. Wir lassen ihn so und gehen weiter.
+
+00:01:38.067 --> 00:01:53.683
+Stellen Sie 13 Zonen ein und geben Sie
+ihnen Namen, die Sie wiedererkennen.
+
+00:01:56.367 --> 00:02:04.117
+Welcher Motor Controller gehört zu welcher Zone? Bei
+Procedure 1 gehen Sie durchs Gebäude und drücken Tasten.
+
+00:02:04.167 --> 00:02:11.683
+Zuerst lernen wir alle Motor Controller in eine Zone
+ein. Wählen Sie die mit den meisten: Z4 hat 26 von 67.
+
+00:02:11.733 --> 00:02:19.783
+Klicken Sie im Tab „Learn All“ auf „Start“ und bestätigen
+Sie. Alle Motor Controller sind jetzt in Zone Z4.
+
+00:02:19.833 --> 00:02:27.650
+Mit „Procedure 2: Motor Controller ID“ verschieben wir die
+übrigen in ihre Zonen. Sie erledigen alles am Schreibtisch.
+
+00:02:27.700 --> 00:02:34.517
+Sie brauchen nur den Grundriss mit den Etiketten.
+Er zeigt ID und Zone jedes Motor Controllers.
+
+00:02:34.567 --> 00:02:40.217
+Zone Z2: Wählen Sie sie oben aus. Dann
+übernehmen Sie die ID aus dem Grundriss.
+
+00:02:40.267 --> 00:02:47.683
+Alle 4 Antriebe gehören zu dieser Zone. LEARN entfernt
+sie in einem Schritt aus Zone Z4 und lernt sie in Z2 ein.
+
+00:02:47.733 --> 00:02:55.617
+Der zweite Motor Controller der Zone Z2 ist
+ein Geschoss höher. Nur die ID ändert sich.
+
+00:02:55.667 --> 00:03:04.083
+Zone Z9: Hier ist die Version für 2
+Antriebe, wählen Sie daher „2xM“.
+
+00:03:04.133 --> 00:03:11.083
+Nur ein Antrieb ist angeschlossen. Entfernen Sie den
+Haken beim freien Ausgang und klicken Sie auf LEARN.
+
+00:03:11.133 --> 00:03:18.483
+Fahren Sie genauso fort. Die 26 Motor Controller der Zone
+Z4 sind schon fertig, Sie geben also weniger IDs ein.
+
+00:03:18.533 --> 00:03:22.550
+Alle 67 Motor Controller sind in ihren Zonen.
+
+00:03:22.633 --> 00:03:30.917
+BuCo ESP32 merkt sich die eingegebenen IDs. Sie finden
+sie auf der Seite „MoCo ID“, ohne führende Nullen.
+
+00:03:30.967 --> 00:03:35.783
+Die IDs der Zone Z4 fehlen hier,
+weil wir sie nicht eingegeben haben.
+
+00:03:35.833 --> 00:03:43.250
+Das ist in Ordnung. Sie bräuchten sie hier nur, um
+später die Zonen ohne erneute Eingabe der IDs zu ändern.
+
+00:03:45.933 --> 00:03:51.817
+Endprodukt der Zone Z1: Außenjalousie
+90°/0°. Sie ist bereits ausgewählt.
+
+00:03:51.867 --> 00:04:00.383
+Wir nutzen den Jalousieantrieb J4 WT. Seine Startverzögerung ist
+0,2 s, also geben wir sie ein. Andere WT-Antriebe können abweichen.
+
+00:04:00.433 --> 00:04:08.217
+Dasselbe für Zone Z9 mit den höheren Jalousien im
+Erdgeschoss. Zwei Zonen genügen, die anderen kopieren wir.
+
+00:04:08.300 --> 00:04:17.450
+Messen Sie mit einer Stoppuhr die Zeit der
+ganzen Fahrt nach unten und nach oben.
+
+00:04:17.500 --> 00:04:23.917
+Ohne richtige Laufzeiten halten die Jalousien
+nicht genau an der Position in Prozent.
+
+00:04:24.833 --> 00:04:28.917
+Geben Sie die gemessenen Zeiten für Zone Z1 ein.
+
+00:04:28.967 --> 00:04:34.850
+Die Jalousien in Zone Z9 sind höher und fahren deshalb länger.
+
+00:04:34.900 --> 00:04:42.417
+Wenn Sie die Wendezeit der Lamellen nicht gemessen
+haben, können Sie vorerst den Standardwert lassen.
+
+00:04:42.500 --> 00:04:48.517
+Kopieren Sie nun die Einstellungen der Zone
+Z1 in die anderen Zonen der oberen Geschosse.
+
+00:04:48.567 --> 00:04:59.083
+Auch die Laufzeiten werden kopiert. Kopieren Sie
+daher nur zwischen Zonen mit gleich hohen Jalousien.
+
+00:04:59.133 --> 00:05:05.017
+Die Zonen im Erdgeschoss erhalten
+die Einstellungen der Zone Z9.
+
+00:05:07.700 --> 00:05:12.650
+Senden Sie nun alles an die Motor
+Controller: „Whole Installation“.
+
+00:05:12.700 --> 00:05:17.950
+Haken Sie „Move to upper end limit“
+an. Alle Jalousien fahren nach oben.
+
+00:05:18.000 --> 00:05:25.283
+Bei 13 Zonen dauert das etwa 4 Minuten.
+
+00:05:25.367 --> 00:05:33.017
+Wenn Sie eine Benutzerverwaltung möchten, können Sie sie
+hier einrichten. Sie können auch später darauf zurückkommen.
+
+00:05:33.067 --> 00:05:38.583
+Speichern Sie alle Änderungen in BuCo ESP32.
+
+00:05:38.633 --> 00:05:50.183
+Wir empfehlen, hier eine Sicherung
+aller Einstellungen anzulegen.
+
+00:05:50.233 --> 00:05:58.350
+Fehlen nach einer Neuinstallation von BuCo ESP32 die Einstellungen,
+werden sie automatisch aus der letzten Sicherung geladen.
+
+00:05:58.400 --> 00:06:05.217
+Hier können Sie ein Passwort für den Access Point
+setzen. Sie können auch später darauf zurückkommen.
+
+00:06:05.267 --> 00:06:12.150
+Das Gebäude ist in Zonen aufgeteilt und lässt sich
+steuern. Automatische Funktionen arbeiten noch nicht.
+
+00:06:14.833 --> 00:06:21.883
+Zurück zur Wendezeit. Wählen Sie in Zone Control
+eine Zone, deren Jalousien Sie aus der Nähe sehen.
+
+00:06:21.933 --> 00:06:29.483
+Geben Sie zum Beispiel Position 80 % und Winkel
+45° ein und klicken Sie auf „Apply Settings“.
+
+00:06:29.567 --> 00:06:35.283
+Die Jalousie fährt mit geschlossenen Lamellen
+nach unten und hält bei 80 % der Höhe.
+
+00:06:35.333 --> 00:06:39.917
+Erst dann wenden sich die Lamellen, hier auf etwa 45°.
+
+00:06:39.967 --> 00:06:46.917
+90° bedeutet geschlossene Lamellen, 0°
+ganz für das Licht geöffnete Lamellen.
+
+00:06:46.967 --> 00:06:52.017
+Das gilt für Jalousien, die mit
+geschlossenen Lamellen nach unten fahren.
+
+00:06:52.067 --> 00:06:56.583
+Stehen die Lamellen bei etwa 45°? Dann stimmt die Wendezeit.
+
+00:06:56.633 --> 00:07:02.917
+Ist der Winkel kleiner und sind die Lamellen
+offener? Die Zeit ist zu lang, verkürzen Sie sie.
+
+00:07:02.967 --> 00:07:09.617
+Ist der Winkel größer und sind die Lamellen
+geschlossener? Die Zeit ist zu kurz, verlängern Sie sie.
+
+00:07:09.667 --> 00:07:14.617
+Zur Schätzung der neuen Zeit können
+Sie auch diese Formel verwenden.
+
+00:07:14.667 --> 00:07:22.150
+Zeit angemessen ändern und erneut testen. Jalousien haben
+mechanisches Spiel, erwarten Sie keine genauen 45°.
+
+00:07:22.233 --> 00:07:32.050
+Unsere Lamellen waren offener. Verkürzen Sie in Run/Tilt
+Times, Tab „Angle“, die Zeit der Zone Z9 auf 1,1 s.
+
+00:07:32.100 --> 00:07:39.383
+Klicken Sie im Tab „Send“ auf „Start“. Die neue
+Zeit geht an die Motor Controller dieser Zone.
+
+00:07:39.433 --> 00:07:49.583
+Die Jalousie fährt nun nach oben. Stoppen Sie sie bald:
+Wiederholte lange Fahrten können den Thermoschutz auslösen.
+
+00:07:49.633 --> 00:07:57.150
+Testen Sie 80 % und 45° erneut, bis der Winkel stimmt.
+
+00:07:57.233 --> 00:08:06.983
+Gleiche Jalousien brauchen die gleiche
+Wendezeit. Geben Sie sie auch für Zone Z1 ein.
+
+00:08:07.033 --> 00:08:19.183
+Kopieren Sie sie wie zuvor in die anderen Zonen. Nur
+die Wendezeit ändert sich, der Rest ist schon da.
+
+00:08:19.233 --> 00:08:30.683
+Senden Sie alles an die ganze Installation. Ohne „Move
+to upper end limit“ bleiben die Jalousien stehen.
+
+00:08:30.733 --> 00:08:34.817
+Speichern Sie zum Schluss die Änderungen.
+
+00:08:34.900 --> 00:08:41.017
+Die Grundeinstellungen sind fertig. Die
+automatischen Funktionen zeigt das nächste Video.

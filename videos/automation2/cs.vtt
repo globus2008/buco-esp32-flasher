@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:11.750
+Video navazuje na předchozí díly: firmware je nahraný,
+zóny jsou definované, vítr a slunce nastavené.
+
+00:00:11.800 --> 00:00:15.150
+Nyní se budeme věnovat nastavení časové automatiky.
+
+00:00:15.233 --> 00:00:22.650
+Budovu máme rozdělenou do 13 zón. Důvody
+pro dělení známe z videa Installation.
+
+00:00:22.700 --> 00:00:31.483
+Pro 1.NP platí dva z nich: jiné
+užití prostoru a jiná výška žaluzií.
+
+00:00:31.567 --> 00:00:40.983
+V patrech jsou kanceláře. Se západem slunce žaluzie
+sjedou, aby nikdo neviděl dovnitř, a ráno vyjedou.
+
+00:00:41.033 --> 00:00:49.483
+V zóně Z9 je správa budovy a ostraha. Do jejího
+zázemí nemá být vidět, žaluzie proto zůstanou dole.
+
+00:00:49.533 --> 00:00:57.883
+Obchody potřebují opak. Osvětlená výloha má v
+noci přitahovat kupující, žaluzie budou nahoře.
+
+00:00:57.933 --> 00:01:05.417
+Spouštět program bude západ a východ
+slunce. Časy se tak během roku mění samy.
+
+00:01:08.100 --> 00:01:14.617
+Časovač nabízí dva způsoby. Single Event
+pošle v daný čas jeden povel a tím končí.
+
+00:01:14.667 --> 00:01:21.850
+On Time a Off Time vymezí časový úsek.
+Mezi nimi je časovač stále aktivní.
+
+00:01:21.900 --> 00:01:27.650
+V noci přijde silný vítr a ochrana vytáhne obě žaluzie nahoru.
+
+00:01:27.700 --> 00:01:37.117
+Po větru sjede zpět dolů jen žaluzie s aktivním
+časovačem. Proto volíme On Time a Off Time.
+
+00:01:37.200 --> 00:01:43.617
+Začneme kancelářemi, zónou Z1. Funkci zapněte pomocí Enable.
+
+00:01:43.667 --> 00:01:48.950
+První příkaz bude On Time. Čas
+nastavte na Dusk, tedy západ slunce.
+
+00:01:49.000 --> 00:01:55.383
+Žaluzie sjede na 100 % a lamely se zavřou na 90°.
+
+00:01:55.433 --> 00:02:00.617
+Druhý příkaz bude Off Time v čase
+Dawn, tedy s východem slunce.
+
+00:02:00.667 --> 00:02:07.083
+Zvolte Standard Position. Výchozí je
+0 % a 0°, žaluzie tedy vyjede nahoru.
+
+00:02:07.133 --> 00:02:20.283
+Pondělí zkopírujte tlačítkem COPY do ostatních dnů.
+
+00:02:20.367 --> 00:02:48.750
+V obchodě, v zóně Z10, zvolte Standard Position pro On
+Time i Off Time. Časovač drží žaluzie celou noc nahoře.
+
+00:02:51.433 --> 00:03:09.017
+Časový program zkopírujte ze Z1
+do ostatních kanceláří a do Z9.
+
+00:03:09.067 --> 00:03:22.417
+Potom ze Z10 do ostatních obchodů.
+
+00:03:22.467 --> 00:03:33.417
+Zkopírovalo se i zapnutí funkce. Zkontrolujte,
+že je Enable zaškrtnuté v každé zóně.
+
+00:03:33.500 --> 00:03:44.317
+V zóně Z9 se žaluzie ráno vytahovat nemají. Změňte
+proto její Standard Position na 100 % a 0°.
+
+00:03:44.367 --> 00:03:53.017
+Ráno se jen otevřou lamely. Stejnou polohu teď
+použije i sluneční automatika, když slunce zajde.
+
+00:03:53.067 --> 00:03:57.317
+Nastavení uložte.
+
+00:04:00.000 --> 00:04:10.550
+Sluneční automatika chrání budovu před přehřátím.
+Lidé v kancelářích ale chtějí žaluzie ovládat i sami.
+
+00:04:10.600 --> 00:04:20.250
+Kompromisem je komfortní režim. Jakmile stisknete místní
+tlačítko, slunce ani časovač už s těmito žaluziemi nehýbou.
+
+00:04:20.300 --> 00:04:25.650
+Ochrana proti větru zareaguje vždy, bez výjimky.
+
+00:04:25.733 --> 00:04:33.583
+Na stránce Energy - Mode zvolte
+Comfort. Režim se odešle ihned.
+
+00:04:33.633 --> 00:04:48.283
+Stejně nastavte i všechny ostatní zóny.
+
+00:04:48.333 --> 00:04:56.550
+Ostatní tři režimy popisuje nápověda.
+Otevřete ji tlačítkem s otazníkem.
+
+00:04:59.533 --> 00:05:07.417
+Žaluzie se musí také někdy vrátit do
+automatického režimu. To zajistí Reset to Auto.
+
+00:05:07.500 --> 00:05:19.783
+Kanceláře mají provozní dobu zpravidla od 7
+do 17 hodin. Návrat nastavte na 6:00 a 18:00.
+
+00:05:19.833 --> 00:05:33.650
+S volbou Update Position/Angle žaluzie
+hned zaujme polohu, která právě platí.
+
+00:05:33.700 --> 00:06:03.950
+Zkopírujte do ostatních dnů a potom do kanceláří Z2 až Z8.
+
+00:06:04.033 --> 00:06:43.917
+Obchody mají otevřeno déle. Návrat nastavte na 6:00 a 23:00.
+
+00:06:43.967 --> 00:07:13.550
+U správy budovy v zóně Z9 se žaluzie
+vrátí s východem a západem slunce.
+
+00:07:13.600 --> 00:07:17.283
+Nakonec vše uložte tlačítkem Save.
+
+00:07:17.367 --> 00:07:24.250
+Hotovo. Každý prostor má svůj program
+a lidé mohou žaluzie dál ovládat sami.

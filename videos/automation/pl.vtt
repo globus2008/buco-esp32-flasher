@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+Ten film jest kontynuacją poprzednich: EQSP32RE
+ma już firmware, a BuCo ESP32 ma 13 stref.
+
+00:00:09.767 --> 00:00:17.950
+Z wieloma strefami łatwiej pracować, gdy każda ma swoje
+właściwości. Funkcje same wypełniają na ich podstawie wartości.
+
+00:00:18.000 --> 00:00:24.417
+Utwórz orientacje stref. Wszystkie
+osiem kierunków dodaje się naraz.
+
+00:00:24.467 --> 00:00:36.050
+Dodaj piętra 1, 2 i 3.
+
+00:00:36.133 --> 00:00:44.383
+Każdej strefie zaznacz orientację i piętro. Orientację
+odczytasz z rzutu: w którą stronę zwrócona jest elewacja.
+
+00:00:44.433 --> 00:00:48.817
+Strefa może obejmować kilka pięter, tak jak ta.
+
+00:00:48.867 --> 00:01:06.150
+Tak samo postępuj z pozostałymi strefami.
+
+00:01:08.833 --> 00:01:18.150
+Wybierz stację pogodową M13 i zapisz.
+
+00:01:18.233 --> 00:01:27.250
+M13 ma 8 czujników słońca. Zamontowana zgodnie z instrukcją, znakiem N
+na północ, ma czujnik 1 na północ, czujnik 2 na północny wschód itd.
+
+00:01:27.300 --> 00:01:33.183
+Kierunek znajdziesz w nazwie czujnika,
+na przykład M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+Na maszcie na dachu mamy czujnik wiatru i wiatrowskaz. Włącz
+Wind i Wind Direction. Jedyny czujnik przypisze się sam.
+
+00:01:44.867 --> 00:01:52.683
+Próg prędkości wiatru wybierz według zaleceń
+producenta oraz miejsca i wielkości żaluzji.
+
+00:01:52.733 --> 00:02:01.550
+Opóźnienia mogą być różne w strefach, aby nie ruszyły wszystkie
+napędy naraz. Opóźnienie włączenia dla wiatru pozostaw krótkie.
+
+00:02:01.600 --> 00:02:08.950
+Dla wiatru wiejącego na elewację
+obowiązuje osobny, niższy próg.
+
+00:02:09.000 --> 00:02:14.650
+Kąt ochrony jest już wypełniony,
+bo strefa ma podaną orientację.
+
+00:02:14.733 --> 00:02:22.250
+Azymut to kąt od północy zgodnie z ruchem wskazówek
+zegara: północ 0°, wschód 90°, południe 180°, zachód 270°.
+
+00:02:22.300 --> 00:02:29.250
+Elewacja Z1 zwrócona jest na wschód, czyli 90°.
+Na każdą stronę dodajemy 80°: od 10° do 170°.
+
+00:02:29.300 --> 00:02:43.083
+Dla wiatru z tego wycinka obowiązuje niższy próg.
+Dla pozostałych kierunków obowiązuje próg ogólny.
+
+00:02:43.133 --> 00:02:50.983
+Przy elewacji północnej kąt przechodzi przez północ,
+dlatego początek jest większy niż koniec: 280° do 80°.
+
+00:02:51.067 --> 00:02:59.950
+Tutaj ustawiasz, co ma się stać przy silnym wietrze. Zapewne
+zostawisz wartość domyślną: żaluzja chowa się bezpiecznie w kasecie.
+
+00:03:00.000 --> 00:03:16.483
+Pozostałe strefy ustawisz przez kopiowanie. Kąt ochrony nie
+jest kopiowany: każda strefa dostaje własny według orientacji.
+
+00:03:16.533 --> 00:03:27.750
+Strefa Z3 na północy ma 280° do 80°.
+
+00:03:30.433 --> 00:03:36.717
+Włącz automatykę słoneczną.
+
+00:03:36.767 --> 00:03:45.250
+Aby zimą korzystać z ciepła słońca, blokujemy automatykę słoneczną
+od października do marca. Działa od kwietnia do września.
+
+00:03:45.300 --> 00:03:50.117
+Strefa zwrócona jest na wschód,
+wybierz więc czujnik z oznaczeniem E.
+
+00:03:50.167 --> 00:04:09.650
+W każdej strefie wybierz czujnik według jej orientacji.
+
+00:04:09.700 --> 00:04:14.850
+Tutaj możesz zostawić wartości domyślne.
+
+00:04:14.900 --> 00:04:23.850
+Wybierz, co ma robić żaluzja, gdy świeci słońce. Sun Tracking
+nachyla lamele w ciągu dnia według azymutu słońca, daty i godziny.
+
+00:04:23.900 --> 00:04:28.850
+Orientacja jest już wypełniona
+na podstawie właściwości strefy.
+
+00:04:28.900 --> 00:04:37.950
+Sun Tracking wymaga dokładnie dobranego czasu nachylania, Start
+Delay Time i Backslash. Być może wolisz stałą pozycję 100 % i 45°.
+
+00:04:38.000 --> 00:04:47.017
+Gdy słońce zajdzie, żaluzje się podnoszą. Standard Position
+można zmienić w ustawieniach, domyślnie to 0 % i 0°.
+
+00:04:47.067 --> 00:04:51.850
+Ten zakres też jest wypełniony według orientacji.
+
+00:04:51.933 --> 00:05:06.283
+Słońce świeci w okna tylko z tego wycinka: orientacja elewacji
+minus 80° i plus 80°. Poza nim automatyka nie opuszcza żaluzji.
+
+00:05:06.367 --> 00:05:09.850
+Elevation Angle możesz zostawić bez zmian.
+
+00:05:09.900 --> 00:05:18.083
+Jeśli dostępny jest model 3D budynku, możesz włączyć Shadow
+Management. Temu tematowi poświęcony jest osobny film.
+
+00:05:20.767 --> 00:05:36.383
+Skopiuj ustawienia słońca do pozostałych stref.
+Wybrane czujniki i kąty każdej elewacji zostaną.
+
+00:05:36.433 --> 00:05:49.517
+Strefa Z4 ma własny czujnik i własny zakres.
+
+00:05:49.567 --> 00:05:53.683
+Na koniec wszystko zapisz.
+
+00:05:53.767 --> 00:06:00.050
+Wiatr i słońce są ustawione. Kolejne
+funkcje automatyczne pokaże następny film.

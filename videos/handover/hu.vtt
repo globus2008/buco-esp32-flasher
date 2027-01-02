@@ -1,0 +1,225 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.750
+Ez a videó az előzőek folytatása: az EQSP32RE
+firmware-e telepítve, a BuCo ESP32-ben 13 zóna van.
+
+00:00:10.800 --> 00:00:14.483
+A szél, a nap és az időzítő be van állítva.
+
+00:00:14.567 --> 00:00:23.117
+A felhasználó a földszint összes üzletét, a Z10–Z13
+zónákat egy csoportos nyomógombbal szeretné vezérelni.
+
+00:00:23.167 --> 00:00:29.283
+Ezt az Area teszi lehetővé: közösen vezérelt zónák csoportja.
+
+00:00:29.367 --> 00:00:35.117
+Az előre beállított „All Zones”
+maradjon meg, és adjon hozzá egy újat.
+
+00:00:35.167 --> 00:00:46.383
+Nevezze el, és jelölje be a Z10–Z13 zónákat.
+
+00:00:46.433 --> 00:00:50.483
+Mentse a módosítást a Save gombbal.
+
+00:00:53.167 --> 00:01:01.283
+Az üzletek kétféleképpen vezérelhetők:
+vezetékes fali nyomógombbal és telefonnal.
+
+00:01:01.367 --> 00:01:11.417
+A nyomógombbal kezdjük. A DIO11 bemenethez
+rendelje a Shops Area-t és az Up parancsot.
+
+00:01:11.467 --> 00:01:17.983
+A DIO12 ugyanezt az Area-t és a Down parancsot kapja.
+
+00:01:18.033 --> 00:01:25.417
+A DIO9 és a DIO10 továbbra is az egész épület nyomógombjáé.
+
+00:01:25.500 --> 00:01:34.517
+A bekötést ezen az oldalon, a „Wiring diagram” lapon találja.
+
+00:01:34.567 --> 00:01:44.750
+A mi rendszerünk: M13 a Supply Boxszal és két csoportos
+nyomógomb, egy az egész épülethez, egy az üzletekhez.
+
+00:01:44.800 --> 00:01:57.650
+A rajz az egész épület nyomógombját mutatja a DIO9-en és a
+DIO10-en. Az üzletekét ugyanígy kösse be a DIO11-re és a DIO12-re.
+
+00:02:00.333 --> 00:02:09.117
+Most a telefon. Az üzletek tulajdonosa saját
+fiókot kap, hogy csak a saját részét vezérelje.
+
+00:02:09.167 --> 00:02:14.917
+Az épületben elég egy ugyanarra
+a hálózatra csatlakozó telefon.
+
+00:02:14.967 --> 00:02:24.383
+Máshonnan internetkapcsolat és biztonságos VPN-hozzáférés
+kell. Ezt a hálózati rendszergazda állítja be.
+
+00:02:24.433 --> 00:02:34.917
+Nincs szükség felhőfiókra. A biztonság teljesen az épület
+tulajdonosának kezében van, ami a hackertámadások idején nagy előny.
+
+00:02:35.000 --> 00:02:49.983
+Először hozza létre a rendszergazda fiókját.
+
+00:02:50.033 --> 00:02:57.550
+A rendszergazda mindig minden funkciót
+használhat. Ez a fiók nem korlátozható.
+
+00:02:57.600 --> 00:03:03.650
+Ezután kapcsolja be a User Management funkciót.
+Mostantól mindenkinek be kell jelentkeznie.
+
+00:03:03.700 --> 00:03:13.350
+E-mail nélkül az elfelejtett jelszó nem állítható vissza.
+Ezt a fontos biztosítékot a következő lépésben állítjuk be.
+
+00:03:13.400 --> 00:03:25.183
+Adjon hozzá fiókot az üzletek
+tulajdonosának, User szerepkörrel.
+
+00:03:25.233 --> 00:03:36.450
+Adjon a fióknak hozzáférést a Z10–Z13
+zónákhoz és a Shops Area-hoz.
+
+00:03:36.500 --> 00:03:47.483
+A Functions lapon az üzemi funkciók maradjanak engedélyezve. A
+biztonságiak, például a szél, ennél a fióknál zárolva maradnak.
+
+00:03:47.533 --> 00:03:51.450
+Kattintson a „Configure Email Notification” gombra.
+
+00:03:51.533 --> 00:03:59.017
+Kapcsolja be az értesítést, és adja meg a
+címét. A BuCo ESP32 a hibákat is ide jelenti.
+
+00:03:59.067 --> 00:04:10.217
+Adja meg a levelezőkiszolgálót és a belépési
+adatokat. Ezeket az e-mail-szolgáltatójától kapja.
+
+00:04:10.267 --> 00:04:18.217
+Próbálja ki a SEND TEST EMAIL gombbal. Ehhez
+az eszköznek internet-hozzáférés kell.
+
+00:04:18.267 --> 00:04:22.383
+Ha az e-mail megérkezett, mentse a Save gombbal.
+
+00:04:25.067 --> 00:04:31.217
+Próbáljuk ki a tulajdonos fiókját telefonon.
+
+00:04:31.267 --> 00:04:35.483
+A tulajdonos csak a saját Z10–Z13 zónáit látja.
+
+00:04:35.533 --> 00:04:41.817
+A menüben nincs Settings, így semmit
+sem lehet véletlenül átállítani.
+
+00:04:41.867 --> 00:04:53.850
+Az Area Control oldalon egyetlen érintés
+leengedi az összes üzlet zsaluziáit.
+
+00:04:53.900 --> 00:05:03.350
+Egy másik érintés pedig felhúzza őket.
+
+00:05:03.400 --> 00:05:12.683
+A My Zones oldalon a tulajdonos a saját zónáiban ki- és
+bekapcsolhatja az engedélyezett funkciókat, itt a napot.
+
+00:05:12.733 --> 00:05:18.783
+A szélvédelem nincs a listán, ezért
+a tulajdonos nem kapcsolhatja ki.
+
+00:05:18.833 --> 00:05:25.183
+Minden módosítás névvel együtt az Event
+logba kerül. Most kijelentkezünk.
+
+00:05:27.867 --> 00:05:43.083
+Ismét rendszergazdaként bejelentkezve
+készítsen biztonsági mentést a BuCo ESP32-ben.
+
+00:05:43.133 --> 00:05:48.550
+Ezután másolja a számítógépére, és őrizze az eszközön kívül.
+
+00:05:48.600 --> 00:05:56.317
+A fiókok és jelszavak biztonsági okból
+nincsenek a mentésben. Az eszközben maradnak.
+
+00:05:56.400 --> 00:06:04.683
+A BuCo ESP32 a felhasználónak szóló kezelési
+útmutatót is elkészíti. Adja meg a projekt nevét.
+
+00:06:04.733 --> 00:06:11.017
+Csak az itt használt funkciókat írja
+le, az Ön által beállított értékekkel.
+
+00:06:11.067 --> 00:06:16.283
+Nyomtassa ki vagy mentse PDF-be, és adja át a felhasználónak.
+
+00:06:16.367 --> 00:06:24.617
+Ugyanez az útmutató ezen az oldalon, a „User manual”
+lapon is elkészül. Illessze be a mentés fájlját.
+
+00:06:24.667 --> 00:06:30.317
+Itt képeket is tartalmaz. A fájl a számítógépén marad.
+
+00:06:30.367 --> 00:06:39.683
+Lejjebb az általános útmutató is megtalálható. Minden
+funkciót leír, de az Ön rendszerének értékei nélkül.
+
+00:06:42.367 --> 00:06:48.717
+A beállítások elkészültek. Most ellenőrizze,
+hogy minden funkció a kívánt módon reagál-e.
+
+00:06:48.767 --> 00:06:57.183
+A Test Mode felgyorsítja a napot: egy nap 24
+percig tart. Rövidítse le a késleltetéseket is.
+
+00:06:57.233 --> 00:07:02.883
+Töltse be a helyszín időjárását. A
+szimulált érzékelők ezt követik.
+
+00:07:02.933 --> 00:07:09.650
+Válasszon egy napsütéses napot. Az előző
+este kezdünk, hogy a napnyugtát is lássuk.
+
+00:07:09.700 --> 00:07:17.050
+A teszt a valódi zsaluziákat mozgatja. Győződjön meg
+róla, hogy semmi sincs az útjukban, majd indítsa el.
+
+00:07:17.133 --> 00:07:32.050
+Napnyugta: az irodák és az épületüzemeltetés
+zsaluziái lemennek. Az üzletekéi nyitva maradnak.
+
+00:07:32.100 --> 00:07:43.750
+Napkelte: az irodák zsaluziái felmennek.
+A Z9 zónában csak a lamellák nyílnak ki.
+
+00:07:43.800 --> 00:07:52.683
+A nap a keleti oldalra süt. A késleltetés
+után csak a napos zónák mennek le.
+
+00:07:52.733 --> 00:08:02.683
+A nap délre vonul. A keleti zónák újra kinyílnak.
+
+00:08:02.733 --> 00:08:20.183
+Délután a nyugati oldal, a Z4 és a Z10 következik.
+
+00:08:20.233 --> 00:08:32.650
+Este ismét az időzítő veszi át a vezérlést.
+
+00:08:32.700 --> 00:08:39.283
+Minden művelet a Log - Event oldalon van,
+a szimulált idővel és a Test forrással.
+
+00:08:39.333 --> 00:08:47.383
+Fejezze be a tesztet a Stop Test Mode gombbal.
+Ugyanígy kipróbálhat egy szeles napot is.
+
+00:08:47.467 --> 00:08:53.817
+Ha a teszt a kívántak szerint zajlott, a telepítés kész.

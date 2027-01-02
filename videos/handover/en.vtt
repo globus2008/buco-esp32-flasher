@@ -1,0 +1,224 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:10.750
+This video follows the previous ones: the EQSP32RE
+has its firmware and BuCo ESP32 has 13 zones.
+
+00:00:10.800 --> 00:00:14.483
+Wind, sun and time automation are set.
+
+00:00:14.567 --> 00:00:23.117
+The user wants to control all shops on the ground
+floor, zones Z10 to Z13, with one group push-button.
+
+00:00:23.167 --> 00:00:29.283
+An Area makes this possible: a group
+of zones with one common control.
+
+00:00:29.367 --> 00:00:35.117
+Keep the preset area “All Zones” and add another one.
+
+00:00:35.167 --> 00:00:46.383
+Name it and tick the zones Z10 to Z13.
+
+00:00:46.433 --> 00:00:50.483
+Save the change with Save.
+
+00:00:53.167 --> 00:01:01.283
+The shops will be controlled in two ways: with a
+wired push-button on the wall and with a phone.
+
+00:01:01.367 --> 00:01:11.417
+We start with the push-button. Assign DIO11
+to the area Shops with the command Up.
+
+00:01:11.467 --> 00:01:17.983
+DIO12 gets the same area and the command Down.
+
+00:01:18.033 --> 00:01:25.417
+DIO9 and DIO10 stay preset for the
+push-button of the whole building.
+
+00:01:25.500 --> 00:01:34.517
+You find the wiring in the tab “Wiring diagram” on this page.
+
+00:01:34.567 --> 00:01:44.750
+Our installation: the M13 with its Supply Box and two group
+push-buttons, one for the whole building and one for the shops.
+
+00:01:44.800 --> 00:01:57.650
+The drawing shows the push-button of the whole building on DIO9 and
+DIO10. Connect the one of the shops in the same way to DIO11 and DIO12.
+
+00:02:00.333 --> 00:02:09.117
+Now the phone. The owner of the shops gets an account
+of their own, so that they control only their part.
+
+00:02:09.167 --> 00:02:14.917
+In the building, a phone connected
+to the same network is enough.
+
+00:02:14.967 --> 00:02:24.383
+From elsewhere, an internet connection and a secured VPN
+access are needed. The network administrator sets it up.
+
+00:02:24.433 --> 00:02:34.917
+No cloud account is used. Security is fully in the hands of the
+building’s owner, a great advantage in times of hacker attacks.
+
+00:02:35.000 --> 00:02:49.983
+First create the account of the administrator.
+
+00:02:50.033 --> 00:02:57.550
+The administrator may always use all
+functions. This account cannot be limited.
+
+00:02:57.600 --> 00:03:03.650
+Then switch User Management on. From
+now on everybody has to sign in.
+
+00:03:03.700 --> 00:03:13.350
+Without e-mail, a forgotten password can never be reset.
+This is an important safeguard, we set it in the next step.
+
+00:03:13.400 --> 00:03:25.183
+Add an account for the owner of the shops, with the role User.
+
+00:03:25.233 --> 00:03:36.450
+Give the account access to the zones
+Z10 to Z13 and to the area Shops.
+
+00:03:36.500 --> 00:03:47.483
+On the tab Functions, leave the operational functions allowed.
+Security functions, such as wind, stay locked for this account.
+
+00:03:47.533 --> 00:03:51.450
+Now click “Configure Email Notification”.
+
+00:03:51.533 --> 00:03:59.017
+Switch the notification on and enter your
+address. BuCo ESP32 also reports faults to it.
+
+00:03:59.067 --> 00:04:10.217
+Enter the mail server and its login. Your
+e-mail provider gives you these data.
+
+00:04:10.267 --> 00:04:18.217
+Try it with SEND TEST EMAIL. The
+device needs internet access for this.
+
+00:04:18.267 --> 00:04:22.383
+When the e-mail has arrived, save with Save.
+
+00:04:25.067 --> 00:04:31.217
+Let us try the account of the owner on a phone.
+
+00:04:31.267 --> 00:04:35.483
+The owner sees only the own zones Z10 to Z13.
+
+00:04:35.533 --> 00:04:41.817
+There are no Settings in the menu, so
+nothing can be changed by mistake.
+
+00:04:41.867 --> 00:04:53.850
+In Area Control, one tap lowers the blinds of all the shops.
+
+00:04:53.900 --> 00:05:03.350
+And one tap raises them again.
+
+00:05:03.400 --> 00:05:12.683
+On the page My Zones the owner may switch the allowed
+functions of the own zones off and on, here the sun.
+
+00:05:12.733 --> 00:05:18.783
+The wind protection is not listed,
+so the owner cannot switch it off.
+
+00:05:18.833 --> 00:05:25.183
+Every change is written to the Event
+log with the name. Now we sign out.
+
+00:05:27.867 --> 00:05:43.083
+Signed in as the administrator
+again, store a backup in BuCo ESP32.
+
+00:05:43.133 --> 00:05:48.550
+Then copy it to your computer and keep it outside the device.
+
+00:05:48.600 --> 00:05:56.317
+Accounts and passwords are not in the backup
+for security reasons. They stay in the device.
+
+00:05:56.400 --> 00:06:04.683
+BuCo ESP32 also creates the operating manual
+for the user. Enter the name of the project.
+
+00:06:04.733 --> 00:06:11.017
+It describes only the functions used
+here, with the values you have set.
+
+00:06:11.067 --> 00:06:16.283
+Print it or save it as a PDF and hand it over to the user.
+
+00:06:16.367 --> 00:06:24.617
+The same manual is created in the tab “User manual”
+on this page. Insert the file with the backup.
+
+00:06:24.667 --> 00:06:30.317
+Here it also contains pictures.
+The file stays in your computer.
+
+00:06:30.367 --> 00:06:39.683
+Below there is also the general manual. It describes all
+functions, but without the values of your installation.
+
+00:06:42.367 --> 00:06:48.717
+The settings are finished. Now test
+that all functions react as required.
+
+00:06:48.767 --> 00:06:57.183
+Test Mode plays a day faster: one day takes
+24 minutes. Shorten the delays as well.
+
+00:06:57.233 --> 00:07:02.883
+Load the weather of your place.
+The simulated sensors follow it.
+
+00:07:02.933 --> 00:07:09.650
+Choose a sunny day. We start in the
+evening before, to see the sunset as well.
+
+00:07:09.700 --> 00:07:17.050
+The test moves the real blinds. Make sure
+that nothing is in their way, then start it.
+
+00:07:17.133 --> 00:07:32.050
+Sunset: the blinds of the offices and of the
+building management go down. The shops stay open.
+
+00:07:32.100 --> 00:07:43.750
+Sunrise: the offices go up. In zone Z9 only the slats open.
+
+00:07:43.800 --> 00:07:52.683
+The sun shines on the east side. After the
+delay only the zones in the sun go down.
+
+00:07:52.733 --> 00:08:02.683
+The sun moves on to the south. The eastern zones open again.
+
+00:08:02.733 --> 00:08:20.183
+In the afternoon it is the turn of the west side, Z4 and Z10.
+
+00:08:20.233 --> 00:08:32.650
+In the evening the timer takes over again.
+
+00:08:32.700 --> 00:08:39.283
+Every action is in Log - Event, with
+the simulated time and the source Test.
+
+00:08:39.333 --> 00:08:47.383
+End the test with Stop Test Mode. You
+can try a windy day in the same way.
+
+00:08:47.467 --> 00:08:53.817
+If the test went as required, the installation is finished.

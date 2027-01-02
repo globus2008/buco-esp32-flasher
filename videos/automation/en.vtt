@@ -1,0 +1,143 @@
+WEBVTT
+
+00:00:02.633 --> 00:00:09.683
+This video follows the previous ones: the EQSP32RE
+has its firmware and BuCo ESP32 has 13 zones.
+
+00:00:09.767 --> 00:00:17.950
+Many zones are easier to handle when each has its properties.
+The functions then prefill their values from them.
+
+00:00:18.000 --> 00:00:24.417
+Create the zone orientations. All
+eight directions are added at once.
+
+00:00:24.467 --> 00:00:36.050
+Add floors 1, 2 and 3.
+
+00:00:36.133 --> 00:00:44.383
+Tick the orientation and floor of every zone. Read the
+orientation from the floor plan: where the facade faces.
+
+00:00:44.433 --> 00:00:48.817
+A zone can be on several floors, like this one.
+
+00:00:48.867 --> 00:01:06.150
+Continue the same way with the other zones.
+
+00:01:08.833 --> 00:01:18.150
+Select the weather station M13 and save.
+
+00:01:18.233 --> 00:01:27.250
+The M13 has 8 sun sensors. Mounted as its guide says, with the mark
+N to the north, sensor 1 faces north, sensor 2 north-east and so on.
+
+00:01:27.300 --> 00:01:33.183
+The direction is part of the sensor’s
+name, for example M13-3 Sun Sensor_E.
+
+00:01:35.867 --> 00:01:44.817
+On the roof mast we have a wind sensor and a wind vane. Turn on
+Wind and Wind Direction. The only sensor is assigned by itself.
+
+00:01:44.867 --> 00:01:52.683
+Choose the wind speed limit by the manufacturer’s
+recommendation and by the place and size of the blind.
+
+00:01:52.733 --> 00:02:01.550
+You can change the delays, for example differently in each zone, so
+that not all motors start at once. Keep the On delay for wind short.
+
+00:02:01.600 --> 00:02:08.950
+Wind blowing against the facade has its own, lower limit.
+
+00:02:09.000 --> 00:02:14.650
+The protected area is already prefilled,
+because the zone has its orientation.
+
+00:02:14.733 --> 00:02:22.250
+Azimuth is the angle from the north, clockwise:
+north 0°, east 90°, south 180°, west 270°.
+
+00:02:22.300 --> 00:02:29.250
+The facade of Z1 faces east, that is 90°.
+Add 80° to each side: from 10° to 170°.
+
+00:02:29.300 --> 00:02:43.083
+Wind from this area has the lower limit. From
+all other directions the general limit applies.
+
+00:02:43.133 --> 00:02:50.983
+The area of a north facade passes through the north,
+so its start is larger than its end: 280° to 80°.
+
+00:02:51.067 --> 00:02:59.950
+Here you set what happens in strong wind. You will probably
+keep the default: the blind goes up into the safety of its box.
+
+00:03:00.000 --> 00:03:16.483
+Set the other zones by copying. The protected area is
+not copied: each zone gets its own by its orientation.
+
+00:03:16.533 --> 00:03:27.750
+Zone Z3 in the north has 280° to 80°.
+
+00:03:30.433 --> 00:03:36.717
+Turn on the sun automation.
+
+00:03:36.767 --> 00:03:45.250
+To use solar heating in winter, we block the sun automation
+from October to March: it works from April to September.
+
+00:03:45.300 --> 00:03:50.117
+The zone faces east, so select the sensor marked E.
+
+00:03:50.167 --> 00:04:09.650
+Select the sensor by the orientation in every zone.
+
+00:04:09.700 --> 00:04:14.850
+Here you can keep the default values.
+
+00:04:14.900 --> 00:04:23.850
+Choose what the blind does in the sun. Sun Tracking tilts the slats
+during the day by the azimuth of the sun, the date and the time.
+
+00:04:23.900 --> 00:04:28.850
+The orientation is already prefilled
+from the properties of the zone.
+
+00:04:28.900 --> 00:04:37.950
+Sun Tracking needs a precisely tuned tilting time, Start Delay Time
+and Backslash. You may prefer a fixed position of 100 % and 45°.
+
+00:04:38.000 --> 00:04:47.017
+When the sun is gone, the blinds go up. The Standard Position
+can be changed in the settings, by default it is 0 % and 0°.
+
+00:04:47.067 --> 00:04:51.850
+This range is prefilled by the orientation, too.
+
+00:04:51.933 --> 00:05:06.283
+The sun reaches the windows only from this area: facade orientation
+minus 80° and plus 80°. Outside it the blinds are not lowered.
+
+00:05:06.367 --> 00:05:09.850
+You can leave the Elevation Angle as it is.
+
+00:05:09.900 --> 00:05:18.083
+If a 3D model of the building is available, you can activate
+Shadow Management. A separate video covers this topic.
+
+00:05:20.767 --> 00:05:36.383
+Copy the sun settings to the other zones. The
+selected sensors and the angles of each facade stay.
+
+00:05:36.433 --> 00:05:49.517
+Zone Z4 has its own sensor and its own range.
+
+00:05:49.567 --> 00:05:53.683
+Finally, save everything.
+
+00:05:53.767 --> 00:06:00.050
+Wind and sun are set. The next video
+shows more automatic functions.
